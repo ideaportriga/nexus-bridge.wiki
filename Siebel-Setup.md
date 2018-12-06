@@ -67,7 +67,7 @@ if (typeof (SiebelAppFacade.NexusDefaultFormAppletPR) === "undefined") {
 ```
 
 ### View PR
-* Overrides BindData, BindEvents, and ShowUI, and does not call the methods of super classes (commented out)
+* Overrides BindData, BindEvents, and ShowUI, and does not call the methods of superclasses (commented out)
 * Hides everything inside `_sweview` 
 * Injects the external application that manipulates with Siebel Data using the instances of N19Helpers
 
