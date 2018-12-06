@@ -1,12 +1,3 @@
-The initailized instances of `N19Helper` could be iterated as 
-
-```js
-var appletmap = SiebelApp.S_App.GetActiveView().GetAppletMap();
-for (var applet in appletmap) {
-  console.log(SiebelAppFacade.N19[appletmap[applet].GetName()]);
-}
-```
-
 ### SetControlValue
 
 ```js
