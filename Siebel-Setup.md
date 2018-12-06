@@ -8,7 +8,7 @@ Load the `N19Helper.js` or `N19Helper.min.js` using the Siebel manifest (Applica
 * Hides the applet's div. It would be better to remove; however PM still has some dependences on DOM, so for now, it remains. 
 * Initializes the instance of N19Helper in the Init procedure
 
-[NexusDefaultFormAppletPM.js](/../../../../PUBLIC/NexusDefaultFormAppletPM.js)
+[NexusDefaultFormAppletPM.js](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/PUBLIC/NexusDefaultFormAppletPM.js)
 ```js
 if (typeof (SiebelAppFacade.NexusDefaultFormAppletPR) === "undefined") {
 
