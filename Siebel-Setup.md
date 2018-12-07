@@ -1,10 +1,13 @@
 ## Siebel Manifest
 Load the `N19Helper.js` or `N19Helper.min.js` using the Siebel manifest (Application - Common)
 
-## Initialization
+## Siebel JS Files
+This section describes
+
+Read the [Thoughts](#thoughts) section below to learn more about possible deployment options in future. 
 
 ### Form Applet PR
-* Overrides BindData, BindEvents, and ShowUI, and does not call the methods of super classes (commented out)
+* Overrides BindData, BindEvents, and ShowUI, and does not call the methods of superclasses (commented out)
 * Hides the applet's div. It would be better to remove; however PM still has some dependences on DOM, so for now, it remains. 
 * Initializes the instance of N19Helper in the Init procedure
 
@@ -65,6 +68,7 @@ if (typeof (SiebelAppFacade.NexusDefaultFormAppletPR) === "undefined") {
     })
 }
 ```
+The List Applet Default PR is nearly the same; however, at the moment of writing, for List Applet we still need to call all methods of superclass; otherwise there are issues with setting the control values.  
 
 ### View PR
 * Overrides BindData, BindEvents, and ShowUI, and does not call the methods of superclasses (commented out)
@@ -114,8 +118,10 @@ if (typeof (SiebelAppFacade.ServiceRequestDetailViewPR) === "undefined") {
 }
 ```
 
+## Thoughts
+Do we really need to create the manifest entry for each applet in the scope? For now
 
-The initailized instances of the `N19Helper` class could be iterated as 
+The initialized instances of the `N19Helper` class could be iterated in the following way:
 
 ```js
 var appletmap = SiebelApp.S_App.GetActiveView().GetAppletMap();
@@ -123,3 +129,5 @@ for (var applet in appletmap) {
   console.log(SiebelAppFacade.N19[appletmap[applet].GetName()]);
 }
 ```
+
+## Oracle Support
