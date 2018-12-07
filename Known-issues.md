@@ -1,7 +1,7 @@
 #Known Issues and Possible Improvements
 
 ## Common issues 
-* Get rid of references of SiebelAppFacade in the code, or at least minimize its usage. Take into the account the example mentioned by Andris that the procedure that closes the popup applet expects the instance to be initialized in SiebelAppFacade.N19. **The library should not constrain the consumers how to initialize the instance of it.**
+* Get rid of references of SiebelAppFacade in the code, or at least minimize its usage. **The library should not constrain the consumers how to initialize the instance of it.**
 * The Siebel applet is appearing for a couple of seconds while loading on the slow connections. We need to investigate if it could be hidden in the template (check applet/view). In addition, to check if #_sweview > div could be hidden in the Init method of the ViewPM. It seems this is the first official point to put the custom JS. It should be investigated even if the next issue is solved, as even PR is not effective, Siebel sends server rendered HTML file.  
 * The solution still depends on having Siebel controls in DOM (even hidden). 
   * For form applets, we don't need BindData, ShowUI, and BindEvents. Init should be called, as it populates the name attribute of the controls. We keep EndLife for cleanup.
