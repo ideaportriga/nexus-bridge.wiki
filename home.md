@@ -10,4 +10,6 @@ Currently, the helper class implemented as ES6 class with all methods are public
 This Wiki describes the helper class and its methods, the class loading in Siebel, and also the common default applet/view PRs. It doesn't describe how the web application could be built or loaded. 
 
 #  Implementation Approach
-The Siebel Tools development remains the same, it means, the views and applets definitions are managed in the Siebel Tools. To make the field's value available for Nexus19, the appropriate control should be added on the applet web template in the Siebel Tools. However, for now Nexus19 doesn't respect the applet layout designed in the Siebel Tools.
+The Siebel Tools development remains the same, it means, the views and applets definitions are managed in the Siebel Tools. To make the field's value available for Nexus19, the appropriate control should be added on the applet web template in the Siebel Tools. However, for now Nexus19 doesn't respect the applet layout designed in the Siebel Tools, but everything else is respected.
+
+Each applet configured on the Siebel View is represented by the separate instance of the N19Helper class. The external application manipulates the data using the methods of the N19Helper class.
