@@ -73,7 +73,7 @@ The List Applet Default PR is nearly the same; however, at the moment of writing
 ### View PR
 * Overrides BindData, BindEvents, and ShowUI, and does not call the methods of superclasses (commented out)
 * Hides everything inside `_sweview` 
-* Injects the external application that manipulates with Siebel Data using the instances of N19Helpers
+* Injects the external application that manipulates with Siebel Data using the instances of N19Helpers (npt shown in the piece of the code below)
 
 ```js
 if (typeof (SiebelAppFacade.ServiceRequestDetailViewPR) === "undefined") {
@@ -118,9 +118,6 @@ if (typeof (SiebelAppFacade.ServiceRequestDetailViewPR) === "undefined") {
 }
 ```
 
-## Thoughts
-Do we really need to create the manifest entry for each applet in the scope? For now
-
 The initialized instances of the `N19Helper` class could be iterated in the following way:
 
 ```js
@@ -129,5 +126,12 @@ for (var applet in appletmap) {
   console.log(SiebelAppFacade.N19[appletmap[applet].GetName()]);
 }
 ```
+
+## Thoughts
+Do we really need to create the manifest entry for each applet in the scope? The approach described below is not the only way to initialize. The created instance of the class could be placed into another scope. 
+
+
+Also the initialization of the instance could be done without PR
+
 
 ## Oracle Support
