@@ -2,9 +2,9 @@
 Load the `N19Helper.js` or `N19Helper.min.js` using the Siebel manifest (Application - Common)
 
 ## Siebel JS Files
-This section describes
+This section describes the possible approach for creating the instances of the class.
 
-Read the [Thoughts](#thoughts) section below to learn more about possible deployment options in future. 
+Read the [Thoughts](#thoughts) section below to learn more about possible deployment options in the future. 
 
 ### Form Applet PR
 * Overrides BindData, BindEvents, and ShowUI, and does not call the methods of superclasses (commented out)
