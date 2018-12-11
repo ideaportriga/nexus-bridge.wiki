@@ -13,10 +13,12 @@ This Wiki describes the helper class and its methods, the class loading in Siebe
 * Creates a list of available controls with their static and dynamic properties, e.g. Name, Label, ReadOnly, Required, etc. 
 * Supports the navigation in the business component record sets, including fetching the records from the server when needed (NextRecord, NextRecordSet, PrevRecord, PrevRecordSet, PositionOnTheRow)
 * Supports the navigation between views (Drilldown, GoToView)
+* Supports the data manipulation methods (SetControlValue, WriteRecord, NewRecord, UndoRecord, DeleteRecord).
 * Supports querying the business component by id and by the search criteria supporting Siebel Query Language expressions.
 * Supports the LOV, including the static, hierarchical, based on a search specification or a state model.
 * Supports editing MVG fields (using the non-UI instantiation of the shuttle applet). 
 * Supports the picking the record (using the not-UI instantiation of the pick applet).
+
 Note: currently not tested the association of the record using the pure association applet without the MVG applet. Also, the opening a popup applet on the top of another popup applet is not supported now (e.g. when a new record is created thru popup applet on the pick applet).
 
 #  Implementation Approach
