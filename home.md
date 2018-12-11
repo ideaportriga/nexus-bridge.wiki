@@ -1,9 +1,11 @@
 # What is Nexus19
 Nexus19 is a js library that works on top of Siebel Presentation Model, decouples the Siebel Physical Renderer, and allows to build UI for Siebel using any modern JS framework. At the moment of writing, the Siebel PR still effective when used with Nexus19; however, it is not visible. There are some plans in mind to get rid of jQueryUI/PR as much as possible, maybe even skipping loading the jQueryUI files. 
 
+Actually, the helper class is more as the wrapper class around the Siebel Presentation Model that simplified for the external applications to manipulate with Siebel Data thru the Presentation Model.
+
 Currently, the helper class implemented as ES6 class with all methods are publicly visible. However, the names of some methods are prefixed with an underscore, and it means that the signature of these methods could be changed in the future or even they could become really private. 
 
-# Sample
+# Sample video
 [This video](https://www.youtube.com/watch?v=P6EAtZ0CN7k) shows HLS Case Form Applet rendered with VUE.JS instead of jQuery. On the top of the view the regular HLS Case List Applet. 
 
 # Scope
