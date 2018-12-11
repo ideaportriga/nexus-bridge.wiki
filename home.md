@@ -13,9 +13,9 @@ This Wiki describes the helper class and its methods, the class loading in Siebe
 
 # Main Capabilities
 * Creates a list of available controls with their static and dynamic properties, e.g. Name, Label, ReadOnly, Required, etc. 
-* Supports the navigation in the business component record sets, including fetching the records from the server when needed (NextRecord, NextRecordSet, PrevRecord, PrevRecordSet, PositionOnTheRow)
-* Supports the navigation between views (Drilldown, GoToView)
-* Supports the data manipulation methods (SetControlValue, WriteRecord, NewRecord, UndoRecord, DeleteRecord).
+* Supports the navigation in the business component record sets, including fetching the records from the server when needed (NextRecord, NextRecordSet, PrevRecord, PrevRecordSet, PositionOnTheRow).
+* Supports the navigation between views (Drilldown, GoToView).
+* Supports the data manipulation methods (SetControlValue, WriteRecord, NewRecord, UndoRecord, DeleteRecord). Pay attention that logic specified in the Siebel Tools and in the Siebel Application is respected during the manipulation with the Siebel Data. It means all server scripts, including applets, all business component comfiguration, DVM, state models, etc. are effective  (it is not tested with the traditional browser scripts created in the Siebel Tools). 
 * Supports querying the business component by id and by the search criteria supporting Siebel Query Language expressions.
 * Supports the LOV, including the static, hierarchical, based on a search specification or a state model.
 * Supports editing MVG fields (using the non-UI instantiation of the shuttle applet). 
