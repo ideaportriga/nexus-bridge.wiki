@@ -13,7 +13,7 @@ Read the [Thoughts](#thoughts) section below to learn more about possible deploy
 * Hides the applet's div. It would be better to remove; however PM still has some dependences on DOM, so for now, it remains. 
 * Initializes the instance of N19Helper in the Init procedure
 
-[NexusDefaultFormAppletPR.js](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/PUBLIC/NexusDefaultFormAppletPM.js)
+[NexusDefaultFormAppletPR.js](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/PUBLIC/NexusDefaultFormAppletPR.js)
 ```js
 if (typeof (SiebelAppFacade.NexusDefaultFormAppletPR) === "undefined") {
 
