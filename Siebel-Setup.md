@@ -1,3 +1,5 @@
+This description describes just one of the possible options how the instances of the helper class could be created.
+
 ## Siebel Manifest
 Load the `N19Helper.js` or `N19Helper.min.js` using the Siebel manifest (Application - Common)
 
@@ -11,7 +13,7 @@ Read the [Thoughts](#thoughts) section below to learn more about possible deploy
 * Hides the applet's div. It would be better to remove; however PM still has some dependences on DOM, so for now, it remains. 
 * Initializes the instance of N19Helper in the Init procedure
 
-[NexusDefaultFormAppletPM.js](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/PUBLIC/NexusDefaultFormAppletPM.js)
+[NexusDefaultFormAppletPR.js](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/PUBLIC/NexusDefaultFormAppletPM.js)
 ```js
 if (typeof (SiebelAppFacade.NexusDefaultFormAppletPR) === "undefined") {
 
@@ -128,10 +130,6 @@ for (var applet in appletmap) {
 ```
 
 ## Thoughts
-Do we really need to create the manifest entry for each applet in the scope? The approach described below is not the only way to initialize. The created instance of the class could be placed into another scope. 
+Please take into the account that the approach described below is not the only way to initialize the instances of the helper class, e.g. the created instance of the class could be placed into another scope, not in the SiebelAppFacade.
 
-
-Also the initialization of the instance could be done without PR
-
-
-## Oracle Support
+Also, the initialization of the instance could be done without PR, e.g. the helper class could be consumed directly by the external application and the external application can use the applet map to iterate thru the applets and create the instances of the helper class. 
