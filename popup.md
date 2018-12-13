@@ -19,8 +19,8 @@ Currently, the pure association applet is not tested with the current solution (
 
 ## Definitions
 Currently, the Nexus distinguishes the two types of the Siebel applets:
-* Standard or regular applet - the applets displayed on the Siebel view, currently supported form 
-* Popup applets - currently supported pick and shuttle applets.
+* Standard or regular applet - the applets displayed on the Siebel view, currently supported form and list applets. From the Nexus's point of view, the difference between them is minimal, and they could be managed by the same class. 
+* Popup applets - currently supported pick and shuttle applets. 
 
 ## Future Refactoring
 A new class is going to be created to distinguish the instances of the regular applets (form and list applets placed on the Siebel view) and the popup applets. 
@@ -28,7 +28,6 @@ A new class is going to be created to distinguish the instances of the regular a
 So n19helper class in the next version could be split into two different classes:
 * Base Applet class that contains the methods for the standard applet.
 * Popup Applet class that extends the Base Applet class and have the popup specific methods that intended to be invoked on the instance of the popup applet, for now, addRecords, deleteRecords, and PickRecord only.
-
 
 Also the ability to support the opening a popup applet on the top of another already popup applet could bring us to some changes in the signature of the methods.
 
@@ -44,34 +43,39 @@ This section describes only the popup specific methods, in addition to the metho
 * `pickRecord()` return Boolean. Picks the record positioned in the pick applet and closes the pick applet. Should be called for the instance of the popup applet.
 * `showMvgApplet(name, hide, cb)` returns Promise. Instantiates the shuttle applet. Should be called for the instance of the standard applet. The input parameters:
   * `name` - the name of the control that has the associated popup applet. The name as in the Siebel Tools on the applet definition.
-  * `hide` - optional boolean parameter. if true the applet will not be added into DOM. 
+  * `hide` - optional boolean parameter. If the value is true, the popup applet will not be created into DOM. 
   * `cb` - optional parameter, the function to be executed when a popup applet is instantiated. 
 
 * `showPickApplet(name, hide, cb)` returns Promise. Instantiates the pick applet. The input/output parameters the same as for the showMvgApplet method. Should be called for the instance of the standard applet
 
 * When the promise is resolved, it returns an object with the following properties:
-  * `appletName`
-  * `popupAppletN19`
-  * `assocAppletN19` - this property is optional, and exist only when 
+  * `appletName` - the Siebel Tools name of the instantiated applet.
+  * `popupAppletN19` - the instance of the helper class (n19helper) for the instantiated applet.
+  * `assocAppletN19` - this property is optional, and exist only for the shuttle applet - the instance of the helper class for the instantinated association applet.
 
 #### Private Methods
 * `_showPopupApplet(name, hide, cb)` returns Promise. This method is not intended to be called externally, as it is called by the `showMvgApplet` and `showPickApplet` methods.
 
 ### Popup Class (n19popup)
 
-This class is singleton, and 
+This class is a singleton, and the instance is responsible for:
+* overriding the Siebel code that creates the applet UI
+* resolving the promise and if instantiating the helper classes for the popup applet. 
+* "closing" the previously opened popup applet first if another popup applet is opening. Actually, it is not closing, but destroying the instance of the applet. 
+
+None of the methods are supposed to be called from the external application. The public methods of these class are expected to be called only from the instance of the helper class.
 
 #### Public Methods
+* `canOpenPopup()` returns Boolean. Checks if instantiation of the popup applet is in progress. 
+* `showPopupApplet(hide, cb, pm)` 
 
 #### Private Methods
-* `canOpenPopup()` 
-* `closePopupApplet(applet)`
-* `getPopupApplet(applet)`
-* `getPopupAppletPM(applet)`
-* `isPopupOpen()`
-* `processNewPopup()`
-* `reInitPopup()`
-* `showPopupApplet(hide, cb, pm)`
+* `closePopupApplet(applet)`. The input parameter is the instance of the applet. It is used internally to close the previously instantinated popup applet if another popup apples needs to be instantinated.
+* `getPopupApplet(appletName)`. The input parameter is the Siebel Tools applet name. Returns the instance of the applet PM.
+* `getPopupAppletPM(appletName)`. The input parameter is the Siebel Tools applet name. Returns the instance of the applet. 
+* `isPopupOpen()`. It checks if there is already instantinated popup applet, it seems we will not need this method after coming refactoring
+* `processNewPopup()`. The function that replaces 
+* `reInitPopup()`. 
 
 ### Simple Example with Pick Applet
 
@@ -98,5 +102,3 @@ if (length !== 1) {
 }
 });
 ```
-
-### 
