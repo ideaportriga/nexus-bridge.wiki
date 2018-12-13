@@ -32,6 +32,7 @@ A new class is going to be created to distinguish the instances of the regular a
   * name - the name of the control that has the associated popup applet. The name as in the Siebel Tools on the applet definition.
   * hide - optional boolean parameter. if true the applet will not be added into DOM. 
   * cb - optional parameter, the function to be executed when a popup applet is instantiated. 
+
   When promise is resolved, it returns:
   *
   *
