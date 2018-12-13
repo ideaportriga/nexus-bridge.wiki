@@ -17,7 +17,7 @@ The current solution was tested with pick applets and shuttle applets. The teste
 
 Currently, the pure association applet is not tested with the current solution (v.1.0.0). Also, the quite rare situation when the popup applet is opened on the top of another applet (e.g. when a new record is created in the opened pick applet). This functionality is planned to be implemented in the next versions. 
 
-## Coming refactoring
+## Future Refactoring
 A new class is going to be created to distinguish the instances of the regular applets (form and list applets placed on the Siebel view) and the popup applets. Also the ability to support the opening a popup applet on the top of another already popup applet could bring us to some changes in the signature of the methods.
 
 ## Functions
