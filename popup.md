@@ -23,6 +23,7 @@ A new class is going to be created to distinguish the instances of the regular a
 ## Methods
 
 ### Main Helper Class (n19helper)
+
 #### Public Methods
 * `addRecords(cb)` returns Boolean. Adds a record positioned in the association applet into the MVG applet.
 * `deleteRecords(cb)` returns Boolean. Deletes a record position in the MVG applet.
@@ -31,17 +32,28 @@ A new class is going to be created to distinguish the instances of the regular a
   * name - the name of the control that has the associated popup applet. The name as in the Siebel Tools on the applet definition.
   * hide - optional boolean parameter. if true the applet will not be added into DOM. 
   * cb - optional parameter, the function to be executed when a popup applet is instantiated. 
-* `showPickApplet(name, hide, cb)` returns Promise. Instantiates the pick applet. The parameters the same as for the showMvgApplet method.
+  When promise is resolved, it returns:
+  *
+  *
+  *
+* `showPickApplet(name, hide, cb)` returns Promise. Instantiates the pick applet. The input/output parameters the same as for the showMvgApplet method.
+
 #### Private Methods
 * `_showPopupApplet(name, hide, cb)` returns Promise. This method is not intended to be called externally, as it is called by the `showMvgApplet` and `showPickApplet` methods.
 
 ### Popup Class (n19popup)
+
 #### Public Methods
+
+#### Private Methods
 * `canOpenPopup()` 
 * `closePopupApplet(applet)`
-* `getPopupAppletPM`
-* `getPopupAppletPM`
-#### Private Methods
+* `getPopupApplet(applet)`
+* `getPopupAppletPM(applet)`
+* `isPopupOpen()`
+* `processNewPopup()`
+* `reInitPopup()`
+* `showPopupApplet(hide, cb, pm)`
 
 ### Simple Example with Pick Applet
 
