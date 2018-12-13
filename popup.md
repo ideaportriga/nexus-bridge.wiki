@@ -24,21 +24,21 @@ A new class is going to be created to distinguish the instances of the regular a
 
 ### Main Helper Class (n19helper)
 
-This section de
+This section describes only the popup specific
+This class 
 
 #### Public Methods
 * `addRecords(cb)` returns Boolean. Adds a record positioned in the association applet into the MVG applet.
 * `deleteRecords(cb)` returns Boolean. Deletes a record position in the MVG applet.
 * `pickRecord()` return Boolean. Picks the record positioned in the pick applet and closes the pick applet.
 * `showMvgApplet(name, hide, cb)` returns Promise. Instantiates the shuttle applet. The input parameters:
-  * name - the name of the control that has the associated popup applet. The name as in the Siebel Tools on the applet definition.
-  * hide - optional boolean parameter. if true the applet will not be added into DOM. 
-  * cb - optional parameter, the function to be executed when a popup applet is instantiated. 
-
-  When the promise is resolved, it returns:
-  * appletName
-  * popupAppletN19
-  * assocAppletN19
+  * `name` - the name of the control that has the associated popup applet. The name as in the Siebel Tools on the applet definition.
+  * `hide` - optional boolean parameter. if true the applet will not be added into DOM. 
+  * `cb` - optional parameter, the function to be executed when a popup applet is instantiated. 
+  * When the promise is resolved, it returns:
+    * `appletName`
+    * `popupAppletN19`
+    * `assocAppletN19`
 
 * `showPickApplet(name, hide, cb)` returns Promise. Instantiates the pick applet. The input/output parameters the same as for the showMvgApplet method.
 
