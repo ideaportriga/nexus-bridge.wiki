@@ -23,19 +23,30 @@ A new class is going to be created to distinguish the instances of the regular a
 ## Methods
 
 ### Main Helper Class (n19helper)
-* `addRecords(cb)` returns Boolean.
-* `deleteRecords(cb)` returns Boolean.
-* `pickRecord()` return Boolean.
-* `showMvgApplet(name, hide, cb)` returns Promise.
-* `showPickApplet(name, hide, cb)` returns Promise.
-* `_showPopupApplet(name, hide, cb)` returns Promise. 
+#### Public Methods
+* `addRecords(cb)` returns Boolean. Adds a record positioned in the association applet into the MVG applet.
+* `deleteRecords(cb)` returns Boolean. Deletes a record position in the MVG applet.
+* `pickRecord()` return Boolean. Picks the record positioned in the pick applet and closes the pick applet.
+* `showMvgApplet(name, hide, cb)` returns Promise. Instantiates the shuttle applet. The input parameters:
+  * name - the name of the control that has the associated popup applet. The name as in the Siebel Tools on the applet definition.
+  * hide - optional boolean parameter. if true the applet will not be added into DOM. 
+  * cb - optional parameter, the function to be executed when a popup applet is instantiated. 
+* `showPickApplet(name, hide, cb)` returns Promise. Instantiates the pick applet. The parameters the same as for the showMvgApplet method.
+#### Private Methods
+* `_showPopupApplet(name, hide, cb)` returns Promise. This method is not intended to be called externally, as it is called by the `showMvgApplet` and `showPickApplet` methods.
 
 ### Popup Class (n19popup)
-* `canOpenPopup()` returns 
+#### Public Methods
+* `canOpenPopup()` 
 * `closePopupApplet(applet)`
+* `getPopupAppletPM`
+* `getPopupAppletPM`
+#### Private Methods
 
+### Simple Example with Pick Applet
 
-### Very simple example with pick applet
+It instantinates the pick applet, checks the length of the record set, queries in the record set, and picks the record.
+
 ```js
 const obj = await n19helper.showPickApplet('Audit Employee Last Name', true, null);
 if (obj.appletName !== 'Pharma Employee Pick Applet') {
@@ -57,3 +68,5 @@ if (length !== 1) {
 }
 });
 ```
+
+### 
