@@ -20,5 +20,14 @@ Currently, the pure association applet is not tested with the current solution (
 ## Future Refactoring
 A new class is going to be created to distinguish the instances of the regular applets (form and list applets placed on the Siebel view) and the popup applets. Also the ability to support the opening a popup applet on the top of another already popup applet could bring us to some changes in the signature of the methods.
 
-## Functions
- 
+## Methods
+
+### Main Helper Class (n19helper)
+* `addRecords(cb)` returns Boolean
+* `deleteRecords(cb)` returns Boolean
+* `pickRecord()`
+* `showMvgApplet(name, hide, cb)`
+* `showPickApplet(name, hide, cb)`
+* `_showPopupApplet(name, hide, cb)` 
+
+### Popup Class (n19popup)
