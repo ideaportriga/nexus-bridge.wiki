@@ -8,7 +8,7 @@ The current solution was tested with pick applets and shuttle applets. The teste
 * Shuttle Applets (as it contains from two applets, the two instances of the helper class are created on instantiating the applet)
   * Navigating and searching in the association and MVG applets.
   * Adding a record into the multi-value group, and deleting a record from the group.
-  * Setting the value of the SSA Primary Field
+  * Setting the value of the SSA Primary Field (using the regular SetControlValue method)
   * Another Data Manipulation Methods in both applets are not tested but expected to work if the Siebel Tools customization allows them. 
 * Pick Applets
   * Navigating and searching in the pick applet.
@@ -18,34 +18,42 @@ The current solution was tested with pick applets and shuttle applets. The teste
 Currently, the pure association applet is not tested with the current solution (v.1.0.0). Also, the quite rare situation when the popup applet is opened on the top of another applet (e.g. when a new record is created in the opened pick applet). This functionality is planned to be implemented in the next versions. 
 
 ## Future Refactoring
-A new class is going to be created to distinguish the instances of the regular applets (form and list applets placed on the Siebel view) and the popup applets. Also the ability to support the opening a popup applet on the top of another already popup applet could bring us to some changes in the signature of the methods.
+A new class is going to be created to distinguish the instances of the regular applets (form and list applets placed on the Siebel view) and the popup applets. 
+This class in the next version could be split into two different classes:
+* Base Applet class that contains the methods for the standard applet.
+* Popup Applet class that extends 
+
+
+Also the ability to support the opening a popup applet on the top of another already popup applet could bring us to some changes in the signature of the methods.
 
 ## Methods
 
 ### Main Helper Class (n19helper)
 
-This section describes only the popup specific
-This class 
+This section describes only the popup specific methods, in addition to the method mentioned here, all other methods of the class work for the popup applet, e.g. methods for searching, navigation, and data manipulations. 
 
 #### Public Methods
-* `addRecords(cb)` returns Boolean. Adds a record positioned in the association applet into the MVG applet.
-* `deleteRecords(cb)` returns Boolean. Deletes a record position in the MVG applet.
-* `pickRecord()` return Boolean. Picks the record positioned in the pick applet and closes the pick applet.
-* `showMvgApplet(name, hide, cb)` returns Promise. Instantiates the shuttle applet. The input parameters:
+* `addRecords(cb)` returns Boolean. Adds a record positioned in the association applet into the MVG applet. Should be called for the instance of popup applet.
+* `deleteRecords(cb)` returns Boolean. Deletes a record position in the MVG applet. Should be called for the instance of popup applet.
+* `pickRecord()` return Boolean. Picks the record positioned in the pick applet and closes the pick applet. Should be called for the instance of popup applet.
+* `showMvgApplet(name, hide, cb)` returns Promise. Instantiates the shuttle applet. Should be called for the instance of the standard applet. The input parameters:
   * `name` - the name of the control that has the associated popup applet. The name as in the Siebel Tools on the applet definition.
   * `hide` - optional boolean parameter. if true the applet will not be added into DOM. 
   * `cb` - optional parameter, the function to be executed when a popup applet is instantiated. 
-  * When the promise is resolved, it returns:
-    - `appletName`
-    - `popupAppletN19`
-    - `assocAppletN19`
 
-* `showPickApplet(name, hide, cb)` returns Promise. Instantiates the pick applet. The input/output parameters the same as for the showMvgApplet method.
+* `showPickApplet(name, hide, cb)` returns Promise. Instantiates the pick applet. The input/output parameters the same as for the showMvgApplet method. Should be called for the instance of the standard applet
+
+* When the promise is resolved, it returns an object with the following properties:
+  * `appletName`
+  * `popupAppletN19`
+  * `assocAppletN19` - this property is optional, and exist only when 
 
 #### Private Methods
 * `_showPopupApplet(name, hide, cb)` returns Promise. This method is not intended to be called externally, as it is called by the `showMvgApplet` and `showPickApplet` methods.
 
 ### Popup Class (n19popup)
+
+This class is singleton, and 
 
 #### Public Methods
 
