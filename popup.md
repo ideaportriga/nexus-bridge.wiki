@@ -17,11 +17,17 @@ The current solution was tested with pick applets and shuttle applets. The teste
 
 Currently, the pure association applet is not tested with the current solution (v.1.0.0). Also, the quite rare situation when the popup applet is opened on the top of another applet (e.g. when a new record is created in the opened pick applet). This functionality is planned to be implemented in the next versions. 
 
+## Definitions
+Currently, the Nexus distinguishes the two types of the Siebel applets:
+* Standard or regular applet - the applets displayed on the Siebel view, currently supported form 
+* Popup applets - currently supported pick and shuttle applets.
+
 ## Future Refactoring
 A new class is going to be created to distinguish the instances of the regular applets (form and list applets placed on the Siebel view) and the popup applets. 
-This class in the next version could be split into two different classes:
+
+So n19helper class in the next version could be split into two different classes:
 * Base Applet class that contains the methods for the standard applet.
-* Popup Applet class that extends 
+* Popup Applet class that extends the Base Applet class and have the popup specific methods that intended to be invoked on the instance of the popup applet, for now, addRecords, deleteRecords, and PickRecord only.
 
 
 Also the ability to support the opening a popup applet on the top of another already popup applet could bring us to some changes in the signature of the methods.
@@ -33,9 +39,9 @@ Also the ability to support the opening a popup applet on the top of another alr
 This section describes only the popup specific methods, in addition to the method mentioned here, all other methods of the class work for the popup applet, e.g. methods for searching, navigation, and data manipulations. 
 
 #### Public Methods
-* `addRecords(cb)` returns Boolean. Adds a record positioned in the association applet into the MVG applet. Should be called for the instance of popup applet.
-* `deleteRecords(cb)` returns Boolean. Deletes a record position in the MVG applet. Should be called for the instance of popup applet.
-* `pickRecord()` return Boolean. Picks the record positioned in the pick applet and closes the pick applet. Should be called for the instance of popup applet.
+* `addRecords(cb)` returns Boolean. Adds a record positioned in the association applet into the MVG applet. Should be called for the instance of popup applet. The name is confusing as for now only one record could be added per one call, however, it is used because of the same name used in the Siebel Tools.
+* `deleteRecords(cb)` returns Boolean. Deletes a record position in the MVG applet. Should be called for the instance of popup applet. The name is confusing as for now only one record could be deleted per one call, however, it is used because of the same name used in the Siebel Tools.
+* `pickRecord()` return Boolean. Picks the record positioned in the pick applet and closes the pick applet. Should be called for the instance of the popup applet.
 * `showMvgApplet(name, hide, cb)` returns Promise. Instantiates the shuttle applet. Should be called for the instance of the standard applet. The input parameters:
   * `name` - the name of the control that has the associated popup applet. The name as in the Siebel Tools on the applet definition.
   * `hide` - optional boolean parameter. if true the applet will not be added into DOM. 
