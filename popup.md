@@ -1,23 +1,24 @@
 # Popup
-The popup applets are supported by the separate class n19popup that intended to be instantiated only once (singleton). The ProcessNewPopup Siebel function is reimplemented in order to not create the applet in the DOM, but keep creating the PM/PR instances. Even if we skip displaying the modal window, the Siebel limitation that currently could be accessible only one popup is still in place. 
+The popup applets are supported by the separate class n19popup that intended to be instantiated only once (singleton). The ProcessNewPopup Siebel function is reimplemented in order to not create the applet in the DOM, but keep creating the PM/PR instances. Even if we skip displaying the modal window, the Siebel limitation that currently could be accessible only one popup is still in place. When the external application asks the Nexus19 to instantiate the popup applet, the Nexus19 will check if the instance of another applet exists; and if the instance is found, it will be forced to close.
 
-When the instance of the helper class is created for not popup applet, this instance checks if an instance of the n19popup class already exists and creates it if it does not exist yet. Therefore, several instances of the main helper class (n19helper) could exist, but they all operate only with the one instance of the helper popup class (n19popup). 
-
-When an external application ask the Nexus to instantinate () the popup applet 
+When the instance of the helper class is created for the not popup applet, this instance checks if an instance of the n19popup class already exists and creates this instance if it does not exist yet. Therefore, several instances of the main helper class (n19helper) could exist, but they all operate only with one instance of the helper popup class (n19popup). 
 
 ## Overview
 The current solution was tested with pick applets and shuttle applets. The tested functionality:
 * Shuttle Applets (as it contains from two applets, the two instances of the helper class are created on instantiating the applet)
-  * 
+  * Navigating and searching in the association and MVG applets.
+  * Adding a record into the multi-value group, and deleting a record from the group.
+  * Setting the value of the SSA Primary Field
+  * Another Data Manipulation Methods in both applets are not tested but expected to work if the Siebel Tools customization allows them. 
 * Pick Applets
-  * Navigating and searching in the pick applet
-  * Picking a record
-  * Data Manipulation Methods are 
+  * Navigating and searching in the pick applet.
+  * Picking a record.
+  * Data Manipulation Methods are not tested but expected to work if the Siebel Tools customization allows them.
 
-Currently, the pure association applet is not tested with the current solution (v.1.0.0). Also, the quite rare situation when the popup applet is opened on the top of another applet 
+Currently, the pure association applet is not tested with the current solution (v.1.0.0). Also, the quite rare situation when the popup applet is opened on the top of another applet (e.g. when a new record is created in the opened pick applet). This functionality is planned to be implemented in the next versions. 
 
 ## Coming refactoring
-A new class is going to be created 
+A new class is going to be created to distinguish the instances of the regular applets (form and list applets placed on the Siebel view) and the popup applets. Also the ability to support the opening a popup applet on the top of another already popup applet could bring us to some changes in the signature of the methods.
 
 ## Functions
  
