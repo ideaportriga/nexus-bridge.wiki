@@ -23,11 +23,13 @@ A new class is going to be created to distinguish the instances of the regular a
 ## Methods
 
 ### Main Helper Class (n19helper)
-* `addRecords(cb)` returns Boolean
-* `deleteRecords(cb)` returns Boolean
-* `pickRecord()`
-* `showMvgApplet(name, hide, cb)`
-* `showPickApplet(name, hide, cb)`
-* `_showPopupApplet(name, hide, cb)` 
+* `addRecords(cb)` returns Boolean.
+* `deleteRecords(cb)` returns Boolean.
+* `pickRecord()` return Boolean.
+* `showMvgApplet(name, hide, cb)` returns Promise.
+* `showPickApplet(name, hide, cb)` returns Promise.
+* `_showPopupApplet(name, hide, cb)` returns Promise. 
 
 ### Popup Class (n19popup)
+* `canOpenPopup()` returns 
+* `closePopupApplet(applet)`
