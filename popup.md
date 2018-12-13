@@ -24,6 +24,8 @@ A new class is going to be created to distinguish the instances of the regular a
 
 ### Main Helper Class (n19helper)
 
+This section de
+
 #### Public Methods
 * `addRecords(cb)` returns Boolean. Adds a record positioned in the association applet into the MVG applet.
 * `deleteRecords(cb)` returns Boolean. Deletes a record position in the MVG applet.
@@ -33,10 +35,11 @@ A new class is going to be created to distinguish the instances of the regular a
   * hide - optional boolean parameter. if true the applet will not be added into DOM. 
   * cb - optional parameter, the function to be executed when a popup applet is instantiated. 
 
-  When promise is resolved, it returns:
-  *
-  *
-  *
+  When the promise is resolved, it returns:
+  * appletName
+  * popupAppletN19
+  * assocAppletN19
+
 * `showPickApplet(name, hide, cb)` returns Promise. Instantiates the pick applet. The input/output parameters the same as for the showMvgApplet method.
 
 #### Private Methods
