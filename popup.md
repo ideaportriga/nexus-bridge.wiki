@@ -36,9 +36,9 @@ This class
   * `hide` - optional boolean parameter. if true the applet will not be added into DOM. 
   * `cb` - optional parameter, the function to be executed when a popup applet is instantiated. 
   * When the promise is resolved, it returns:
-    * `appletName`
-    * `popupAppletN19`
-    * `assocAppletN19`
+    - `appletName`
+    - `popupAppletN19`
+    - `assocAppletN19`
 
 * `showPickApplet(name, hide, cb)` returns Promise. Instantiates the pick applet. The input/output parameters the same as for the showMvgApplet method.
 
