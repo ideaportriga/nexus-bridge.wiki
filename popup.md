@@ -33,3 +33,27 @@ A new class is going to be created to distinguish the instances of the regular a
 ### Popup Class (n19popup)
 * `canOpenPopup()` returns 
 * `closePopupApplet(applet)`
+
+
+### Very simple example with pick applet
+```js
+const obj = await n19helper.showPickApplet('Audit Employee Last Name', true, null);
+if (obj.appletName !== 'Pharma Employee Pick Applet') {
+  alert('Pharma Employee Pick Applet is not created');
+}
+if (Object.keys(obj).length !== 2) {
+  alert('obj length has not expected value - ' + Object.keys(obj).length);
+}
+var length = obj.popupAppletN19.getRecordSet().length;
+if (length !== 10) {
+  alert('The recordset length is not 10 as expected - ' + length);
+}
+obj.popupAppletN19.query({'Last Name': 'Abel'}, function() {
+var length = obj.popupAppletN19.getRecordSet().length;
+if (length !== 1) {
+  alert('The recordset length is not 1 as expected - ' + length);
+} else {
+  obj.popupAppletN19.pickRecord();
+}
+});
+```
