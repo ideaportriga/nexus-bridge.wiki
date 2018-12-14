@@ -6,7 +6,7 @@ The difference between the list and form applets from Nexus19 point of view:
 
 ## Main Control Attributes
 * name - as in the Siebel Tools.
-* input name - as in DOM, exampe `<input type="text" name="s_2_1_2_0"`, usually the value matches to \^s(_\d\d?)+$\
+* input name - as in DOM, exampe `<input type="text" name="s_2_1_2_0"`, usually the value matches to `/^s(_\d\d?)+$/`
 
 ## Methods
 This section does not describe all methods that could be found in the source code.
