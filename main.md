@@ -26,7 +26,7 @@ All asynchronous methods will return Promise. It is also not clear if we have th
 ## Approach to Get the Siebel Presentation Model
 There are several ways to get the output of Siebel Presentation Model in the external application:
 * `getControls()`, `getRecordSet()` or `getRawRecordSet()`, `getSelection()`
-* `getStaticLOV`
+* `getStaticLOV` and `getCurrentRecordModel(controls)`
 
 Not all attributes are available in the second approach. 
 
@@ -46,10 +46,11 @@ Some methods existing in code were added for testing/investigation purposes and 
 * `getControls()` - returns the beautified object of the controls with their dynamic and static properties, the list should be regenerated when the Siebel Presentation Model is changed because of the possible change of the dynamic properties.
 * `getRecordSet()` and `getRawRecordSet()`
 * `getSelection()`
+* `getCurrentRecord(raw)`
 * `getDynamicLOV(name)`
 * `getStaticLOV(name)`
-
 * `getRowListRowCount()` and `getNumRows()`
+* `getCurrentRecordModel(_controls)`
 
 #### Navigation Methods
 * `nextRecord()`
@@ -57,6 +58,8 @@ Some methods existing in code were added for testing/investigation purposes and 
 * `positionOnRow(index)`
 * `prevRecord()`
 * `prevRecordSet()`
+* `drilldown(controlName)`
+* `gotoView(targetViewName, targetAppletName, id)`
 
 #### Searching
 Check [here](query)
@@ -75,4 +78,6 @@ Check [here](query)
 * `_getStaticLOV(arr)` - used internally when a list of controls is beautified for returning to the external application and converts the complicated Siebel output in more understandable.
 * `_setActiveControl(name)` - sets the active control on the applet (used in the function that instantiates the popup applet).
 * `_navigate(method)` - this is just a wrapper for the InvokeMethod method of the Siebel Presentation Model. Internally checks if the method could be invoked, and returns false if the method is not allowed to invoke. This function is invoked by the public navigation methods (nextRecord, prevRecord)
-* `_getValueForControl(controlUiType, value)` - handles the differences in the formats between the external application and the Siebel, for now, it changes only the checkboxes values true/false > Y/N. Not clear do we need to support setting the null for the checkboxes. In the next version, maybe we will need to handle dates, numbers, and phone formats. Called by the `setControlValue(name, value)` and `query(obj, cb)`  methods.
+* `_getValueForControl(controlUiType, value)` - handles the differences in the formats between the external application and Siebel; for now, it changes only the checkboxes values true/false > Y/N. Not clear do we need to support setting the null for the checkboxes. In the next version, maybe we will need to handle dates, numbers, and phone formats. Called by the `setControlValue(name, value)` and `query(obj, cb)`  methods.
+* `_getControlValue()` - does opposite conversion to the `_getValueForControl` function. Called in `getCurrentRecordModel`.
+* `_getFieldToControlsMap(controls)`
