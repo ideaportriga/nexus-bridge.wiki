@@ -1,8 +1,8 @@
 ## Supported Applets
-From Nexus19 point of view, the difference between list and form applets:
+The difference between the list and form applets from Nexus19 point of view:
 * In sample Nexus Default PR we still have to call 
-* Required 
-* Some method 
+* We are not aware of the required controls (list columns) on the list applet, as for now 
+* Some methods make sense only for list applets, e.g. GotoNextSet, GotoPreviousSet, PositionOnRow. 
 
 ## Methods
 This section does not describe all methods that could be found in the source code.
