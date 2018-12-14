@@ -39,28 +39,28 @@ Some methods existing in code were added for testing/investigation purposes and 
 ### Public Methods
 
 #### Generic Methods
-
+The generic methods are mainly used to get the state of the Presentation Model and they are **highly likely** to be changed in the next version:
 * `canInvokeMethod(method)` - returns true if an asked method could be executed, used privately and publicly.
 * `getControls()` - returns the beautified object of the controls with their dynamic and static properties, the list should be regenerated when the Siebel Presentation Model is changed because of the possible change of the dynamic properties.
-* `getRecordSet()` and `getRawRecordSet()` - returns the current set of records 
-* `getSelection()`
+* `getRecordSet()` and `getRawRecordSet()` - return the current set of records fetched from the server, both returns the same record set, however the `getRawRecordSet` method returns not formatted values and also the row id value.
+* `getSelection()` - returns the index of the currently selected record in the recordset. 
 * `getCurrentRecord(raw)`
 * `getDynamicLOV(name)`
 * `getStaticLOV(name)`
 * `getRowListRowCount()` and `getNumRows()`
-* `getCurrentRecordModel(_controls)`
+* `getCurrentRecordModel(controls)`
 
 #### Navigation Methods
 * `nextRecord()`
-* `nextRecordSet()` - only for list applet
-* `positionOnRow(index)`
+* `nextRecordSet()` - makes sense only for list applet.
+* `positionOnRow(index)` - makes sense only for list applet
 * `prevRecord()`
-* `prevRecordSet()`
-* `drilldown(controlName)`
+* `prevRecordSet()` - makes sense only for list applet
+* `drilldown(controlName)` - makes sense only for list applet (in Siebel drilldown could be also on the form applets, but current helper version does not support that)
 * `gotoView(targetViewName, targetAppletName, id)`
 
 #### Searching
-Check [here](query)
+Read [here](query)
 
 #### Data Manipulations Methods
 * `newRecord(cb)` and `newRecordSync()`
