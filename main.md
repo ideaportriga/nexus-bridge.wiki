@@ -22,7 +22,7 @@ This section describes some prominent attributes of the control:
 Currently there 
 
 ## Approach to Get the Siebel Presentation Model
-There are several ways
+There are several ways to get the output of Siebel Presentation Model in the external application:
 * ``
 
 Not all attributes are available in the second approach, mainly only the "dynamic" ones. 
