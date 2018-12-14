@@ -21,16 +21,14 @@ This section describes some prominent attributes of the control:
 * `readonly`. Dynamic.
 
 # Future refactoring
-All asynchronous methods will return Promise. It is also not clear if we have the synchronous method if we have functionaly the same asynchronous method.
+All asynchronous methods will return Promise. It is also not clear if we have the synchronous method if we have functionally the same asynchronous method.
 
-## Approach to Get the Siebel Presentation Model
+## Approach to get the state of Siebel Presentation Model
 There are several ways to get the output of Siebel Presentation Model in the external application:
-* `getControls()`, `getRecordSet()` or `getRawRecordSet()`, `getSelection()`
-* `getStaticLOV` and `getCurrentRecordModel(controls)`
+* Using the `getControls()`, `getRecordSet()` or `getRawRecordSet()`, `getSelection()`, and `getCurrentRecord(raw)`  . This is quite an awkward approach that required a lot of codebase in the external application. It is currently not used, and probably some of these functions are going to be removed or converted to private methods in the next version.
+* `getStaticLOV(name)` and `getCurrentRecordModel(controls)`. This approach requires less codebase, as getCurrentRecordModel returns the values and the attributes of the control in one object, and it also accepts the template object with the names of the controls to be returned. This approach is still not the ideal, therefore the future changes are possible.
 
-Not all attributes are available in the second approach. 
-
-Both approaches should call `getDynamicLOV` 
+Both approaches should call the `getDynamicLOV(name)` to get the available values for the dynamic picklists. 
 
 We are still looking for the best approach to consume the Siebel Presentation Model by the external application; therefore, the exact output of the methods used in both approaches could be changed in the next version. There are also talks to consider the implementation of the publish/subscribe pattern to notify the subscribers about changes in Siebel Presentation Model.
 
@@ -44,7 +42,7 @@ Some methods existing in code were added for testing/investigation purposes and 
 
 * `canInvokeMethod(method)` - returns true if an asked method could be executed, used privately and publicly.
 * `getControls()` - returns the beautified object of the controls with their dynamic and static properties, the list should be regenerated when the Siebel Presentation Model is changed because of the possible change of the dynamic properties.
-* `getRecordSet()` and `getRawRecordSet()`
+* `getRecordSet()` and `getRawRecordSet()` - returns the current set of records 
 * `getSelection()`
 * `getCurrentRecord(raw)`
 * `getDynamicLOV(name)`
