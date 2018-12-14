@@ -5,13 +5,17 @@ The difference between the list and form applets from Nexus19 point of view:
 * Some methods make sense only for the list applets, e.g. GotoNextSet, GotoPreviousSet, PositionOnRow. 
 
 ## Main Control Attributes
+When we are talking about attributes, we could distinguish the two main types:
+* Dynamic Attributes
+* Static Attribtes.
+
 This section describes some prominent attributes of the control: 
 * `name` - as in the Siebel Tools.
 * `input name` - as in DOM, exampe `<input type="text" name="s_2_1_2_0"`, usually the value matches to `/^s(_\d\d?)+$/`.
 * `label` - the caption as specified in the Siebel Tools (translatable, depending on the application language).
-* `required` - see about about explanation about required.
-* `staticPick` - true when  `staticLOV`, 'lovs'
-* `boundedPick` and `pickApplet` allows to find if a list a dynamic.
+* `required` - see above about explanation about finding the required properties.
+* `staticPick` - true when the control has an associated static picklist, it means the available values are never   `staticLOV`, 'lovs'
+* `boundedPick` and `pickApplet` helps to understand that control has associated dynamic picklist (it means the available values could be different depending on the record). For such controls the `getDynamicLOV` should be called every time when the values need
 * `isPostChanges` - true when the underlying field has the Immediate Post Changes attribute. In case of the update the control that has the value of this property is true, the Presentation Model is changed.
 * `fieldName`
 * `readonly`
@@ -21,8 +25,9 @@ Currently there
 There are several ways
 * ``
 
+Not all attributes are available in the second approach, mainly only the "dynamic" ones. 
 
-There are talks to consider the implementation of the publish/subscribe pattern to notify the subscribers about changes in Siebel Presentation Model.
+We are still looking for the best approach to consume the Siebel Presentation Model by the external application; therefore, the exact output of the methods used in both approaches could be changed in the next version. There are also talks to consider the implementation of the publish/subscribe pattern to notify the subscribers about changes in Siebel Presentation Model.
 
 ## Methods
 This section does not describe all methods that could be found in the source code.
