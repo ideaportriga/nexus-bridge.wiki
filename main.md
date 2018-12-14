@@ -46,7 +46,8 @@ Some methods existing in code were added for testing/investigation purposes and 
 * `getControls()` - returns the beautified object of the controls with their dynamic and static properties, the list should be regenerated when the Siebel Presentation Model is changed because of the possible change of the dynamic properties.
 * `getRecordSet()` and `getRawRecordSet()`
 * `getSelection()`
-
+* `getDynamicLOV(name)`
+* `getStaticLOV(name)`
 
 * `getRowListRowCount()` and `getNumRows()`
 
