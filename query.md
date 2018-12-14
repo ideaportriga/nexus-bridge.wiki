@@ -1,6 +1,6 @@
-There are two query methods:
-* queryById. It accepts just the value of the row id.
-* query. The query method accepts the objects where keys are controls' names, and values are search criterion, supports also Siebel Query Language expressions, there are examples:
+## Public Methods
+* `queryById(id, cb)`. The first parameter is the value of row id of the record to be found. 
+* `query(obj, cb)`. The query method accepts the objects where keys are controls' names, and values are search criterion, supports also Siebel Query Language expressions, there are examples:
   * SiebelAppFacade.N19["HLS Case Form Applet"].query({Status: 'A*', Stage: 'A*'})
   * SiebelAppFacade.N19["HLS Case Form Applet"].query({Status: 'A*', Stage: 'A*', 'Sub Status': 'IS NOT NULL'})
   * SiebelAppFacade.N19["HLS Case Form Applet"].query({Status: 'A*', Stage: 'A*', InfoChanged: true})
@@ -8,3 +8,6 @@ There are two query methods:
   * obj.popupAppletN19.query({'Last Name': 'LIKE A* OR [First Name] LIKE A*'}) - an example of query with the OR condition.
   * Just passing {} does the empty query. It could be used to refresh the screen (but helper also provides another methods)
   
+## Private Methods
+* `_getControlInputNameForIdQuery()`. As query by id (`queryId`) uses the control to put the typed search expression as the user does searching by Id, the control should not be the checkbox (maybe also datetime doesn't work?). 
+* `_newQuery`. Called by the public query methods to invoke the new query.
