@@ -20,6 +20,9 @@ This section describes some prominent attributes of the control:
 * `fieldName`. Static.
 * `readonly`. Dynamic.
 
+# Future refactoring
+All asynchronous methods will return Promise. It is also not clear if we have the synchronous method if we have functionaly the same asynchronous method.
+
 ## Approach to Get the Siebel Presentation Model
 There are several ways to get the output of Siebel Presentation Model in the external application:
 * `getControls()`, `getRecordSet()` or `getRawRecordSet()`, `getSelection()`
@@ -46,20 +49,20 @@ Some methods existing in code were added for testing/investigation purposes and 
 * `getRowListRowCount()` and `getNumRows()`
 
 #### Navigation Methods
-nextRecord()
-nextRecordSet() - only for list applet
-positionOnRow(index)
-prevRecord()
-prevRecordSet()
-
+* `nextRecord()`
+* `nextRecordSet()` - only for list applet
+* `positionOnRow(index)`
+* `prevRecord()`
+* `prevRecordSet()`
 
 #### Searching
+Check [here](query)
 
 #### Data Manipulations Methods
-newRecord(cb) and newRecordSync()
-writeRecord(cb) and writeRecordSync()
-deleteRecordSync()
-setControlValue
+* `newRecord(cb)` and `newRecordSync()`
+* `writeRecord(cb)` and `writeRecordSync()`
+* `deleteRecordSync()`
+* `setControlValue(name, value)`
 
 ### Private Methods
 * `_getControl(name)` - returns the instance of the control by the Control Name as specified in the Siebel Tools.
@@ -68,5 +71,5 @@ setControlValue
 * `_isRequired(inputName)` - checks the array created in the constructor and returns the true if the specified input name is found in the array, for the list applet the returned value is always false.
 * `_getStaticLOV(arr)` - used internally when a list of controls is beautified for returning to the external application and converts the complicated Siebel output in more understandable.
 * `_setActiveControl(name)` - sets the active control on the applet (used in the function that instantiates the popup applet).
-* `_navigate(method)` - this is just a wrappet for the InvokeMethod method of the Siebel Presentation Model. Internally checks if the method could be invoked, and returns false if method is not allowed to invoke. 
-* _getValueForControl
+* `_navigate(method)` - this is just a wrapper for the InvokeMethod method of the Siebel Presentation Model. Internally checks if the method could be invoked, and returns false if the method is not allowed to invoke. This function is invoked by the public navigation methods (nextRecord, prevRecord)
+* `_getValueForControl(controlUiType, value)` - handles the differences in the formats between the external application and the Siebel, for now, it changes only the checkboxes values true/false > Y/N. Not clear do we need to support setting the null for the checkboxes. In the next version, maybe we will need to handle dates, numbers, and phone formats. Called by the `setControlValue(name, value)` and `query(obj, cb)`  methods.
