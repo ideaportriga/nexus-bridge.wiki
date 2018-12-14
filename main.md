@@ -25,8 +25,8 @@ All asynchronous methods will return Promise. It is also not clear if we have th
 
 ## Approach to get the state of Siebel Presentation Model
 There are several ways to get the output of Siebel Presentation Model in the external application:
-* Using the `getControls()`, `getRecordSet()` or `getRawRecordSet()`, `getSelection()`, and `getCurrentRecord(raw)`  . This is quite an awkward approach that required a lot of codebase in the external application. It is currently not used, and probably some of these functions are going to be removed or converted to private methods in the next version.
-* `getStaticLOV(name)` and `getCurrentRecordModel(controls)`. This approach requires less codebase, as getCurrentRecordModel returns the values and the attributes of the control in one object, and it also accepts the template object with the names of the controls to be returned. This approach is still not the ideal, therefore the future changes are possible.
+* Using the `getControls()`, `getRecordSet()` or `getRawRecordSet()`, `getSelection()`, and `getCurrentRecord(raw)`  . This is quite an awkward approach that required a lot of coding in the external application. It is currently not used, and probably some of these functions are going to be removed or converted to private methods in the next version.
+* `getStaticLOV(name)` and `getCurrentRecordModel(controls)`. This approach requires less code in the external application, as getCurrentRecordModel returns the values and the attributes of the control in one object, and it also accepts the template object with the names of the controls to be returned. This approach is still not the best, therefore the future changes are possible.
 
 Both approaches should call the `getDynamicLOV(name)` to get the available values for the dynamic picklists. 
 
@@ -44,16 +44,16 @@ The generic methods are mainly used to get the state of the Presentation Model a
 * `getControls()` - returns the beautified object of the controls with their dynamic and static properties, the list should be regenerated when the Siebel Presentation Model is changed because of the possible change of the dynamic properties.
 * `getRecordSet()` and `getRawRecordSet()` - return the current set of records fetched from the server, both returns the same record set, however the `getRawRecordSet` method returns not formatted values and also the row id value.
 * `getSelection()` - returns the index of the currently selected record in the recordset. 
-* `getCurrentRecord(raw)`
-* `getDynamicLOV(name)`
-* `getStaticLOV(name)`
-* `getRowListRowCount()` and `getNumRows()`
-* `getCurrentRecordModel(controls)`
+* `getCurrentRecord(raw)` - returns the currently selected record, if the raw input parameter is true, the raw record set is returned.
+* `getDynamicLOV(controlName)` - returns the available displayed values for the dynamic picklist associated to the given control. 
+* `getStaticLOV(controlName)` - returns the available displayed values for the static picklist associated to the given control.
+* `getRowListRowCount()` and `getNumRows()` - makes sense only for the list applet, returns the amount of the records that the list applet could displayed (as specified in the Siebel Tools) and the amount of the record currently visible in the list applet.
+* `getCurrentRecordModel(controls)` - returns the values and the attributes of the control in one object, and it also accepts the template object with the names of the controls to be returned. 
 
 #### Navigation Methods
 * `nextRecord()`
-* `nextRecordSet()` - makes sense only for list applet.
-* `positionOnRow(index)` - makes sense only for list applet
+* `nextRecordSet()` - makes sense only for the list applet.
+* `positionOnRow(index)` - makes sense only for the list applet
 * `prevRecord()`
 * `prevRecordSet()` - makes sense only for list applet
 * `drilldown(controlName)` - makes sense only for list applet (in Siebel drilldown could be also on the form applets, but current helper version does not support that)
