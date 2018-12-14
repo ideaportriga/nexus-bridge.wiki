@@ -51,13 +51,13 @@ The generic methods are mainly used to get the state of the Presentation Model a
 * `getCurrentRecordModel(controls)` - returns the values and the attributes of the control in one object, and it also accepts the template object with the names of the controls to be returned. 
 
 #### Navigation Methods
-* `nextRecord()`
-* `nextRecordSet()` - makes sense only for the list applet.
-* `positionOnRow(index)` - makes sense only for the list applet
-* `prevRecord()`
-* `prevRecordSet()` - makes sense only for list applet
+* `nextRecord()` - moves the selection to the next record in the record set, if needed a record is fetched from the server.
+* `nextRecordSet()` - makes sense only for the list applet. Gets the next record set.
+* `positionOnRow(index)` - makes sense only for the list applet. Position the selection on the specified row in the list applet. 
+* `prevRecord()` - moves the selection to the previous record in the record set.
+* `prevRecordSet()` - makes sense only for list applet.
 * `drilldown(controlName)` - makes sense only for list applet (in Siebel drilldown could be also on the form applets, but current helper version does not support that)
-* `gotoView(targetViewName, targetAppletName, id)`
+* `gotoView(targetViewName, targetAppletName, id)` - takes the user to another Siebel view with setting the context by the id.
 
 #### Searching
 Read [here](query)
@@ -78,4 +78,4 @@ Read [here](query)
 * `_navigate(method)` - this is just a wrapper for the InvokeMethod method of the Siebel Presentation Model. Internally checks if the method could be invoked, and returns false if the method is not allowed to invoke. This function is invoked by the public navigation methods (nextRecord, prevRecord)
 * `_getValueForControl(controlUiType, value)` - handles the differences in the formats between the external application and Siebel; for now, it changes only the checkboxes values true/false > Y/N. Not clear do we need to support setting the null for the checkboxes. In the next version, maybe we will need to handle dates, numbers, and phone formats. Called by the `setControlValue(name, value)` and `query(obj, cb)`  methods.
 * `_getControlValue()` - does opposite conversion to the `_getValueForControl` function. Called in `getCurrentRecordModel`.
-* `_getFieldToControlsMap(controls)`
+* `_getFieldToControlsMap(controls)` - the private method that is intended to support the demo in which coexist the Siebel applet and the custom rendered applet. 
