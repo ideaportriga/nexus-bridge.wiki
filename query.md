@@ -9,5 +9,5 @@
   * Just passing {} does the empty query. It could be used to refresh the screen (but helper also provides another methods)
   
 ## Private Methods
-* `_getControlInputNameForIdQuery()`. As query by id (`queryId`) uses the control to put the typed search expression as the user does searching by Id, the control should not be the checkbox (maybe also datetime doesn't work?). 
+* `_getControlInputNameForIdQuery()`. As query by id (`queryId`) uses the control to put the typed search expression as the user does searching by Id, the control should not be the checkbox (maybe also the datetime control doesn't work?). 
 * `_newQuery`. Called by the public query methods to invoke the new query.
