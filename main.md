@@ -26,9 +26,11 @@ All asynchronous methods will return Promise. It is also not clear if we have th
 ## Approach to Get the Siebel Presentation Model
 There are several ways to get the output of Siebel Presentation Model in the external application:
 * `getControls()`, `getRecordSet()` or `getRawRecordSet()`, `getSelection()`
-*
+* `getStaticLOV`
 
 Not all attributes are available in the second approach, mainly only the "dynamic" ones. 
+
+Both approaches should call `getDynamicLOV` 
 
 We are still looking for the best approach to consume the Siebel Presentation Model by the external application; therefore, the exact output of the methods used in both approaches could be changed in the next version. There are also talks to consider the implementation of the publish/subscribe pattern to notify the subscribers about changes in Siebel Presentation Model.
 
