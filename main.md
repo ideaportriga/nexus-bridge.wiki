@@ -28,7 +28,7 @@ There are several ways to get the output of Siebel Presentation Model in the ext
 * `getControls()`, `getRecordSet()` or `getRawRecordSet()`, `getSelection()`
 * `getStaticLOV`
 
-Not all attributes are available in the second approach, mainly only the "dynamic" ones. 
+Not all attributes are available in the second approach. 
 
 Both approaches should call `getDynamicLOV` 
 
