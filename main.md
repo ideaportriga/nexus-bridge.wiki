@@ -22,8 +22,17 @@ This section does not describe all methods that could be found in the source cod
 Some methods existing in code were added for testing/investigation purposes and could be removed in the next version.  
 
 ### Public Methods
+
+#### Common Methods
+
 * `canInvokeMethod(method)` - returns true if an asked method could be executed, used privately and publicly.
 * `getControls()` - returns the 
+
+#### Naviagtion
+
+#### Searching
+
+#### Data Manipulations
 
 ### Private Methods
 * `_getControl(name)` - returns the instance of the control by the Control Name as specified in the Siebel Tools.
