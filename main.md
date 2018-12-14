@@ -1,5 +1,5 @@
-## Form and List Applets.
-The difference between the list and form applets from Nexus19 point of view:
+## Form and List Applets
+The difference between the *list* and *form* applets from Nexus19 point of view:
 * In sample Nexus Default List Applet PR we still have to call the methods of the superclass, ShowUI, BindEvents, and BindData.
 * We are not aware of the required controls (list columns) on the list applet. For now, the required property cannot be found in the Presentation Model. For the form applet, we get the required properties from server rendered HTML in the constructor of the helper class.
 * Some methods make sense only for the list applets, e.g. GotoNextSet, GotoPreviousSet, PositionOnRow. 
