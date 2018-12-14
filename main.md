@@ -10,12 +10,19 @@ This section describes some prominent attributes of the control:
 * `input name` - as in DOM, exampe `<input type="text" name="s_2_1_2_0"`, usually the value matches to `/^s(_\d\d?)+$/`.
 * `label` - the caption as specified in the Siebel Tools (translatable, depending on the application language).
 * `required` - see about about explanation about required.
-* `staticPick`, `staticLOV`, 'lovs'
-* `isPostChanges`
-* `boundedPick` and `pickApplet`
+* `staticPick` - true when  `staticLOV`, 'lovs'
+* `boundedPick` and `pickApplet` allows to find if a list a dynamic.
+* `isPostChanges` - true when the underlying field has the Immediate Post Changes attribute. In case of the update the control that has the value of this property is true, the Presentation Model is changed.
 * `fieldName`
 * `readonly`
 Currently there 
+
+## Approach to Get the Siebel Presentation Model
+There are several ways
+* ``
+
+
+There are talks to consider the implementation of the publish/subscribe pattern to notify the subscribers about changes in Siebel Presentation Model.
 
 ## Methods
 This section does not describe all methods that could be found in the source code.
@@ -26,7 +33,7 @@ Some methods existing in code were added for testing/investigation purposes and 
 #### Common Methods
 
 * `canInvokeMethod(method)` - returns true if an asked method could be executed, used privately and publicly.
-* `getControls()` - returns the 
+* `getControls()` - returns the beautified object of the controls with their dynamic and static properties, the list should be regenerated in case of changing the Siebel Presentation Model.
 
 #### Naviagtion
 
