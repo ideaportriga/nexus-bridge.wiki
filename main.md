@@ -6,24 +6,24 @@ The difference between the list and form applets from Nexus19 point of view:
 
 ## Main Control Attributes
 When we are talking about attributes, we could distinguish the two main types:
-* Dynamic Attributes
-* Static Attribtes.
+* Static Attributes. It means the value never changed during application lifecycle. So these attributes could be retrieved and cached on the application start.
+* Dynamic Attributes. The value could be changed because of the current context, There is only one dynamic property in the list below - `readonly`.
 
 This section describes some prominent attributes of the control: 
-* `name` - as in the Siebel Tools.
-* `input name` - as in DOM, exampe `<input type="text" name="s_2_1_2_0"`, usually the value matches to `/^s(_\d\d?)+$/`.
-* `label` - the caption as specified in the Siebel Tools (translatable, depending on the application language).
-* `required` - see above about explanation about finding the required properties.
-* `staticPick` - true when the control has an associated static picklist, it means the available values are never   `staticLOV`, 'lovs'
-* `boundedPick` and `pickApplet` helps to understand that control has associated dynamic picklist (it means the available values could be different depending on the record). For such controls the `getDynamicLOV` should be called every time when the values need
-* `isPostChanges` - true when the underlying field has the Immediate Post Changes attribute. In case of the update the control that has the value of this property is true, the Presentation Model is changed.
-* `fieldName`
-* `readonly`
-Currently there 
+* `name` - as in the Siebel Tools. Static.
+* `input name` - as in DOM, example `<input type="text" name="s_2_1_2_0"`, usually the value matches to `/^s(_\d\d?)+$/`. Static.
+* `label` - the caption as specified in the Siebel Tools (translatable, depending on the application language). Static.
+* `required` - see above about explanation about finding the required properties. Should be Dynamic, but actually Static (see above to read more explanations about required)
+* `staticPick` - true when the control has an associated static picklist, it means the available values are never changed. Static. The output of the `getControls` method, for now, has two properties (`staticLOV` and `lovs`) that have the available values in two different formats. 
+* `boundedPick` and `pickApplet` helps to understand that control has associated dynamic picklist (it means the available values could be different depending on the record). Static. For such controls, the `getDynamicLOV` method should be called every time when the values need to be displayed for selection.
+* `isPostChanges` - true when the underlying field has the Immediate Post Changes attribute. Static. When the control that has the value of this property is true is updated, the Presentation Model could be changed, and the external application should consume it again. 
+* `fieldName`. Static.
+* `readonly`. Dynamic.
 
 ## Approach to Get the Siebel Presentation Model
 There are several ways to get the output of Siebel Presentation Model in the external application:
-* ``
+* `getControls()`, `getRecordSet()` or `getRawRecordSet()`, `getSelection()`
+*
 
 Not all attributes are available in the second approach, mainly only the "dynamic" ones. 
 
@@ -35,16 +35,31 @@ Some methods existing in code were added for testing/investigation purposes and 
 
 ### Public Methods
 
-#### Common Methods
+#### Generic Methods
 
 * `canInvokeMethod(method)` - returns true if an asked method could be executed, used privately and publicly.
-* `getControls()` - returns the beautified object of the controls with their dynamic and static properties, the list should be regenerated in case of changing the Siebel Presentation Model.
+* `getControls()` - returns the beautified object of the controls with their dynamic and static properties, the list should be regenerated when the Siebel Presentation Model is changed because of the possible change of the dynamic properties.
+* `getRecordSet()` and `getRawRecordSet()`
+* `getSelection()`
 
-#### Naviagtion
+
+* `getRowListRowCount()` and `getNumRows()`
+
+#### Navigation Methods
+nextRecord()
+nextRecordSet() - only for list applet
+positionOnRow(index)
+prevRecord()
+prevRecordSet()
+
 
 #### Searching
 
-#### Data Manipulations
+#### Data Manipulations Methods
+newRecord(cb) and newRecordSync()
+writeRecord(cb) and writeRecordSync()
+deleteRecordSync()
+setControlValue
 
 ### Private Methods
 * `_getControl(name)` - returns the instance of the control by the Control Name as specified in the Siebel Tools.
@@ -53,5 +68,5 @@ Some methods existing in code were added for testing/investigation purposes and 
 * `_isRequired(inputName)` - checks the array created in the constructor and returns the true if the specified input name is found in the array, for the list applet the returned value is always false.
 * `_getStaticLOV(arr)` - used internally when a list of controls is beautified for returning to the external application and converts the complicated Siebel output in more understandable.
 * `_setActiveControl(name)` - sets the active control on the applet (used in the function that instantiates the popup applet).
-
-
+* `_navigate(method)` - this is just a wrappet for the InvokeMethod method of the Siebel Presentation Model. Internally checks if the method could be invoked, and returns false if method is not allowed to invoke. 
+* _getValueForControl
