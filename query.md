@@ -1,4 +1,4 @@
-There are two methods:
+There are two query methods:
 * queryById. It accepts just the value of the row id.
 * query. The query method accepts the objects where keys are controls' names, and values are search criterion, supports also Siebel Query Language expressions, there are examples:
   * SiebelAppFacade.N19["HLS Case Form Applet"].query({Status: 'A*', Stage: 'A*'})
