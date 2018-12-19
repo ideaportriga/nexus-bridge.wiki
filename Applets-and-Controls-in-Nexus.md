@@ -1,3 +1,5 @@
+### [Home](Home)
+
 ## Standard and Popup Applets
 The Nexus19 distinguishes the two main types of the Siebel applets:
 * Standard or regular applet - the applets displayed on the Siebel view, currently supported form and list applets (see below). From the Nexus's point of view, the difference between them is minimal, and they could be managed by the same class. 
@@ -24,3 +26,5 @@ This section describes some prominent attributes of the control:
 * `isPostChanges` - true when the underlying field has the Immediate Post Changes attribute. Static. When the control that has the value of this property is true is updated, the Presentation Model could be changed, and the external application should consume it again. 
 * `fieldName`. Static.
 * `readonly`. Dynamic.
+
+### [Home](Home)
