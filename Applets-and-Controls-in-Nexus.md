@@ -1,3 +1,8 @@
+## Standard and Popup Applets
+The Nexus19 distinguishes the two main types of the Siebel applets:
+* Standard or regular applet - the applets displayed on the Siebel view, currently supported form and list applets (see below). From the Nexus's point of view, the difference between them is minimal, and they could be managed by the same class. 
+* Popup applets - currently supported pick and shuttle applets. As standard applets mentioned above could be the form or the list applets, however most of the popup applets expected to be the list applets.
+
 ## Form and List Applets
 The difference between the **list** and **form** applets from the Nexus19 point of view:
 * In sample Nexus Default List Applet PR we still have to call the methods of the superclass, ShowUI, BindEvents, and BindData.
@@ -5,7 +10,7 @@ The difference between the **list** and **form** applets from the Nexus19 point 
 * Some methods make sense only for the list applets, e.g., GotoNextSet, GotoPreviousSet, PositionOnRow. 
 
 ## Main Control Attributes
-When we are talking about attributes, we could distinguish the two main types:
+When we are talking about controls' attributes, we could distinguish the two main types:
 * Static Attributes. It means the value never changed during application lifecycle. So these attributes could be retrieved and cached on the application start.
 * Dynamic Attributes. The value could be changed because of the current context. There is only one dynamic property in the list below - `readonly`.
 
