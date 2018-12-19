@@ -1,5 +1,6 @@
 ### [Overview](overview)
 ### [Siebel Setup](Siebel Setup)
+### [Applets and Controls in Nexus](Applets and Controls in Nexus)
 ### Class Hiearchy
 ### [Base Class's Methods](Base Class's Methods)
 * [Methods for Query](query)
