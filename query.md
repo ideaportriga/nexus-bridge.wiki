@@ -1,3 +1,5 @@
+### [Home](Home)
+
 ## Public Methods
 * `queryById(id, cb)`. The first parameter is the value of row id of the record to be found. 
 * `query(obj, cb)`. The query method accepts the objects where keys are controls' names, and values are search criterion, supports also Siebel Query Language expressions, there are examples:
@@ -14,3 +16,5 @@ Both query methods - `queryById` and `query` returns promise, the resolved promi
 ## Private Methods
 * `_getControlInputNameForIdQuery()`. As query by id (`queryId`) uses the control to put the typed search expression as the user does searching by Id, the control should not be the checkbox (maybe also the datetime control doesn't work?). 
 * `_newQuery`. Called by the public query methods to invoke the new query.
+
+### [Home](Home)
