@@ -1,3 +1,5 @@
+### [Home](Home)
+
 ## Methods
 This section does not describe all methods that could be found in the source code.
 Some methods existing in code were added for testing/investigation purposes and could be removed in the next version.  
@@ -46,3 +48,5 @@ All data manipulation methods could change the state of the presentation model.
 * `_getValueForControl(controlUiType, value)` - handles the differences in the formats between the external application and Siebel; for now, it changes only the checkboxes values true/false > Y/N. Not clear do we need to support setting the null for the checkboxes. In the next version, maybe we will need to handle dates, numbers, and phone formats. Called by the `setControlValue(name, value)` and `query(obj, cb)`  methods.
 * `_getControlValue()` - does opposite conversion to the `_getValueForControl` function. Called in `getCurrentRecordModel`.
 * `_getFieldToControlsMap(controls)` - the private method that is intended to support the demo in which coexist the Siebel applet and the custom rendered applet. 
+
+### [Home](Home)
