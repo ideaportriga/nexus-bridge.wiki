@@ -1,33 +1,23 @@
 # Popup
-The popup applets are supported by the separate class n19popupController that intended to be instantiated only once (singleton). The ProcessNewPopup Siebel function is reimplemented in order to not create the applet in the DOM, but keep creating the PM/PR instances. Even if we skip displaying the modal window, the Siebel limitation that currently could be accessed only one popup at the same time is still in place. When the external application asks the Nexus19 to instantiate the popup applet, the Nexus19 will check if the instance of another applet exists; and if the instance is found, it will be forced to close.
+The popup applets are supported by two classes:
+* N19popupApplet that extends the base class.
+* N19popupController that intended to be instantiated only once (singleton). The ProcessNewPopup Siebel function is reimplemented in this class to skip displaying the modal popup applet, but keep creating the PM/PR instances. 
 
-When the instance of the helper class is created for the not popup applet, this instance checks if an instance of the n19popup class already exists and creates this instance if it does not exist yet. Therefore, several instances of the main helper class (n19helper) could exist, but they all operate only with one instance of the helper popup class (n19popup). 
+Please take into account that even if we skip displaying the modal window, the Siebel limitation that only one popup could be accessed at the same time is still in place. When the external application asks the Nexus19 to instantiate the popup applet, the Nexus19 will check if the instance of another applet exists; and if the instance is found, it will be forced to close.
 
 ## Overview
 The current solution was tested with pick applets and shuttle applets. The tested functionality:
 * Shuttle Applets (as it contains from two applets, the two instances of the helper class are created on instantiating the applet)
   * Navigating and searching in the association and MVG applets.
   * Adding a record into the multi-value group, and deleting a record from the group.
-  * Setting the value of the SSA Primary Field (using the regular SetControlValue method)
+  * Setting the value of the SSA Primary Field (using the regular SetControlValue method).
   * Another Data Manipulation Methods in both applets are not tested but expected to work if the Siebel Tools customization allows them. 
 * Pick Applets
   * Navigating and searching in the pick applet.
   * Picking a record.
   * Data Manipulation Methods are not tested but expected to work if the Siebel Tools customization allows them.
 
-Currently, the pure association applet is not tested with the current solution (v.1.0.0). Also, the quite rare situation when the popup applet is opened on the top of another applet (e.g. when a new record is created in the opened pick applet). This functionality is planned to be implemented in the next versions. 
-
-## Definitions
-Currently, the Nexus distinguishes the two types of the Siebel applets:
-* Standard or regular applet - the applets displayed on the Siebel view, currently supported form and list applets. From the Nexus's point of view, the difference between them is minimal, and they could be managed by the same class. 
-* Popup applets - currently supported pick and shuttle applets. 
-
-## Future Refactoring
-A new class is going to be created to distinguish the instances of the regular applets (form and list applets placed on the Siebel view) and the popup applets. 
-
-So n19helper class in the next version could be split into two different classes:
-* Base Applet class that contains the methods for the standard applet.
-* Popup Applet class that extends the Base Applet class and have the popup specific methods that intended to be invoked on the instance of the popup applet, for now, addRecords, deleteRecords, and PickRecord only.
+Currently, the pure association applet is not tested with the current solution (v.1.1.0). Also, the quite rare situation when the popup applet is opened on the top of another applet (e.g. when a new record is created in the opened pick applet). This functionality is planned to be implemented in the next versions. 
 
 Also the ability to support the opening a popup applet on the top of another already popup applet could bring us to some changes in the signature of the methods.
 
@@ -105,4 +95,4 @@ The example above and more examples with the shuttle applet could be found in th
 * changing the primary in MVG field
 * adding the values into MVG field, and also deleting
 
-Disclaimer: please take into the account that the [sample PR](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/PUBLIC/HLSCaseFormAppletPR.js) is just an example, and it doesn't implements the best approach for the implementation. Many things are skipped to keep the example simplier.
+Disclaimer: please take into the account that the [sample PR](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/PUBLIC/HLSCaseFormAppletPR.js) is just an example, and it doesn't implement the best approach for the implementation. Many things are skipped to keep the example simpler.
