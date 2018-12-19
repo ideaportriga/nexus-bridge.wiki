@@ -1,3 +1,5 @@
+### [Home](Home)
+
 # What is Nexus19
 Nexus19 is a js library that works on top of Siebel Presentation Model, decouples the Siebel Physical Renderer, and allows to build UI for Siebel using any modern JS framework. At the moment of writing, the Siebel PRs still work when used with Nexus19; however, it is not visible. There are some plans in mind to get rid of jQueryUI/PR as much as possible, maybe even skipping loading the jQueryUI files. 
 
@@ -27,3 +29,5 @@ Note: currently not tested the association of the record using the pure associat
 The Siebel Tools development remains the same, it means, the views and applets definitions are managed in the Siebel Tools. To make the field's value available for Nexus19, the appropriate control should be added on the applet web template in the Siebel Tools. However, for now, Nexus19 doesn't respect the applet layout designed in the Siebel Tools, but everything else is respected.
 
 Each applet configured on the Siebel View is represented by the separate instance of the N19Helper class. The external application manipulates the data using the methods of the N19Helper class. Note: please pay attention that the instances are not independent, and manipulating with them the standard Siebel limitations are in place, e.g., when one instance is in the process of creating a new record, manipulating with another instance could cause the implicit write record in the first instance.
+
+### [Home](Home)
