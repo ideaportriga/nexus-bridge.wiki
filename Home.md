@@ -7,6 +7,6 @@
 * [Methods for Query](query)
 
 ### [Main Class's Methods](Main class's methods)
-### [Popup Class's Methods](Popup class's methods)
+### [Popup Classes' Methods](Popup classes' methods)
 ### [How Oracle Could Help](oracle)
 ### [Known Issues and Possible Improvements](Known issues)
