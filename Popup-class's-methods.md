@@ -41,20 +41,18 @@ This section describes only the popup specific methods, in addition to the metho
 * `addRecords(cb)` returns Boolean. Adds a record positioned in the association applet into the MVG applet. Should be called for the instance of the popup applet. The name is confusing as for now only one record could be added per one call, however, it is used because of the same name used in the Siebel Tools.
 * `deleteRecords(cb)` returns Boolean. Deletes a record position in the MVG applet. Should be called for the instance of popup applet. The name is confusing as for now only one record could be deleted per one call, however, it is used because of the same name used in the Siebel Tools.
 * `pickRecord()` return Boolean. Picks the record positioned in the pick applet and closes the pick applet. Should be called for the instance of the popup applet.
-* `showMvgApplet(name, hide, cb)` returns Promise. Instantiates the shuttle applet. Should be called for the instance of the standard applet. The input parameters:
+* `showPopupApplet(name, hide, cb)` returns Promise. Instantiates the shuttle applet. Should be called for the instance of the standard applet. The input parameters:
   * `name` - the name of the control that has the associated popup applet. The name as in the Siebel Tools on the applet definition.
   * `hide` - optional boolean parameter. If the value is true, the popup applet will not be created into DOM. 
   * `cb` - optional parameter, the function to be executed when a popup applet is instantiated. 
 
-* `showPickApplet(name, hide, cb)` returns Promise. Instantiates the pick applet. The input/output parameters the same as for the showMvgApplet method. Should be called for the instance of the standard applet
-
 * When the promise is resolved, it returns an object with the following properties:
   * `appletName` - the Siebel Tools name of the instantiated applet.
-  * `popupAppletN19` - the instance of the helper class (n19helper) for the instantiated applet.
-  * `assocAppletN19` - this property is optional, and exist only for the shuttle applet - the instance of the helper class for the instantiated association applet.
+  * `popupAppletN19` - the instance of the popup applet class (n19popupApplet) for the instantiated MVG or pick applet.
+  * `assocAppletN19` - this property is optional, and exist only for the shuttle applet - the instance of popup applet class (n19popupApplet) for the instantiated association applet.
 
 #### Private Methods
-* `_showPopupApplet(name, hide, cb)` returns Promise. This method is not intended to be called externally, as it is called by the `showMvgApplet` and `showPickApplet` methods.
+
 
 ### Popup Class (n19popup)
 
