@@ -23,18 +23,32 @@ Also the ability to support the opening a popup applet on the top of another alr
 
 ## Methods
 
-### Main Helper Class (n19helper)
+### Popup Applet Class (n19popupApplet)
 
 This section describes only the popup specific methods, in addition to the method mentioned here, all other methods of the class work for the popup applet, e.g. methods for searching, navigation, and data manipulations. 
 
 #### Public Methods
-* `addRecords(cb)` returns Boolean. Adds a record positioned in the association applet into the MVG applet. Should be called for the instance of the popup applet. The name is confusing as for now only one record could be added per one call, however, it is used because of the same name used in the Siebel Tools.
-* `deleteRecords(cb)` returns Boolean. Deletes a record position in the MVG applet. Should be called for the instance of popup applet. The name is confusing as for now only one record could be deleted per one call, however, it is used because of the same name used in the Siebel Tools.
-* `pickRecord()` return Boolean. Picks the record positioned in the pick applet and closes the pick applet. Should be called for the instance of the popup applet.
-* `showPopupApplet(name, hide, cb)` returns Promise. Instantiates the shuttle applet. Should be called for the instance of the standard applet. The input parameters:
+* `addRecords(cb)` returns Boolean. Adds a record positioned in the association applet into the MVG applet. The name is confusing as for now only one record could be added per one call, however, it is used because of the same name used in the Siebel Tools.
+* `deleteRecords(cb)` returns Boolean. Deletes a record position in the MVG applet. The name is confusing as for now only one record could be deleted per one call, however, it is used because of the same name used in the Siebel Tools.
+* `pickRecord()` return Boolean. Picks the record positioned in the pick applet and closes the pick applet. 
+
+
+### Popup Controller Class (n19popupController)
+
+This class is a singleton, and the instance is responsible for:
+* overriding the Siebel code that displays the applet UI.
+* resolving the promise and creating the popup applet instances for the popup applet. 
+* "closing" the previously opened popup applet first if another popup applet is opening. Actually, it is not closing, but destroying the instance of the applet. 
+
+None of the methods are supposed to be called from the external application. The public methods of these class are expected to be called only from the instance of the main class.
+
+#### Public Methods
+* `canOpenPopup()` returns Boolean. Checks if the instantiation of the popup applet is in progress. 
+* `closePopupApplet(applet)`. The input parameter is the instance of the applet. It is used internally to close the previously instantiated popup applet if another popup applet needs to be instantiated.
+* `showPopupApplet(hide, cb, pm)` return Promise. This method instantiates the popup applet. Depending on the value of the `hide` parameter takes the Siebel flow to the path when the popup applet is displayed (Siebel original) or when the popup applet is not displayed in DOM (custom). The input parameters:
   * `name` - the name of the control that has the associated popup applet. The name as in the Siebel Tools on the applet definition.
-  * `hide` - optional boolean parameter. If the value is true, the popup applet will not be created into DOM. 
-  * `cb` - optional parameter, the function to be executed when a popup applet is instantiated. 
+  * `hide` - optional boolean parameter. If the value is true, the popup applet will not be displayed. 
+  * `cb` - optional parameter, the function to be executed when a popup applet is instantiated and the promise is resolved. 
 
 * When the promise is resolved, it returns an object with the following properties:
   * `appletName` - the Siebel Tools name of the instantiated applet.
@@ -42,25 +56,7 @@ This section describes only the popup specific methods, in addition to the metho
   * `assocAppletN19` - this property is optional, and exist only for the shuttle applet - the instance of popup applet class (n19popupApplet) for the instantiated association applet.
 
 #### Private Methods
-
-
-### Popup Class (n19popup)
-
-This class is a singleton, and the instance is responsible for:
-* overriding the Siebel code that creates the applet UI
-* resolving the promise and if instantiating the helper classes for the popup applet. 
-* "closing" the previously opened popup applet first if another popup applet is opening. Actually, it is not closing, but destroying the instance of the applet. 
-
-None of the methods are supposed to be called from the external application. The public methods of these class are expected to be called only from the instance of the helper class.
-
-#### Public Methods
-* `canOpenPopup()` returns Boolean. Checks if the instantiation of the popup applet is in progress. 
-* `showPopupApplet(hide, cb, pm)` return Promise. This method instantiates the popup applet. Depending on the value of the hide parameter takes the Siebel flow when the popup applet is created in DOM or the modified flow when the popup applet is not created in DOM. The optional parameter cb is the function to be executed when a Promise is resolved. 
-
-#### Private Methods
-* `closePopupApplet(applet)`. The input parameter is the instance of the applet. It is used internally to close the previously instantiated popup applet if another popup applet needs to be instantiated.
-* `getPopupApplet(appletName)`. The input parameter is the Siebel Tools applet name. Returns the instance of the applet PM.
-* `getPopupAppletPM(appletName)`. The input parameter is the Siebel Tools applet name. Returns the instance of the applet. 
+* `GetPopupApplet(appletName)`. The input parameter is the Siebel Tools applet name. Returns the instance of the applet.
 * `isPopupOpen()`. It checks if there is already instantiated popup applet, it seems we will not need this method after coming refactoring.
 * `processNewPopup()`. The function that overrides the Siebel function to skip the popup applet creation in DOM.
 * `reInitPopup()`. This method restores the calling the original ProcessNewPopup function.
