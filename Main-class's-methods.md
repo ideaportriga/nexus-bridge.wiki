@@ -1,3 +1,5 @@
+### [Home](Home)
+
 This class does not have a name now and currently is injected into `SiebelAppFacade` as `SiebelAppFacade.N19Helper`. It extends the base class and intended to instantiate the regular form and list Siebel applets.
 
 ## Attributes
@@ -13,3 +15,5 @@ This class does not have a name now and currently is injected into `SiebelAppFac
 
 ### Private Methods
 * `_showPopupApplet(name, hide, cb)` - does some validations and preparations, and calls the method of the popup controller class.
+
+### [Home](Home)
