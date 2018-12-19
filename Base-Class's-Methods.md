@@ -22,8 +22,6 @@ The generic methods are mainly used to get the state of the Presentation Model, 
 * `positionOnRow(index)` - makes sense only for the list applet. Position the selection on the specified row in the list applet. 
 * `prevRecord()` - moves the selection to the previous record in the record set.
 * `prevRecordSet()` - makes sense only for list applet.
-* `drilldown(controlName)` - makes sense only for list applet (in Siebel drilldown could also be on the form applets, but current helper version does not support that)
-* `gotoView(targetViewName, targetAppletName, id)` - takes the user to another Siebel view with setting the context by the id.
 
 #### Searching
 Read [here](query)
