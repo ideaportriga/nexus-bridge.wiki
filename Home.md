@@ -2,7 +2,7 @@
 ### [Siebel Setup](Siebel Setup)
 ### [Applets and Controls in Nexus](Applets and Controls in Nexus)
 ### [Approaches for getting the siebel presentation model](Approaches for getting the siebel presentation model)
-### Class Hiearchy
+### [Class Hierarchy](Class Hierarchy)
 ### [Base Class's Methods](Base Class's Methods)
 * [Methods for Query](query)
 
