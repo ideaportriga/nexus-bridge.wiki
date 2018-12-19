@@ -94,3 +94,5 @@ The example above and more examples with the shuttle applet could be found in th
 * adding the values into MVG field, and also deleting
 
 Disclaimer: please take into the account that the [sample PR](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/PUBLIC/HLSCaseFormAppletPR.js) is just an example, and it doesn't implement the best approach for the implementation. Many things are skipped to keep the example simpler.
+
+### [Home](Home)
