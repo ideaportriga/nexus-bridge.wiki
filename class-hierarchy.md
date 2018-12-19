@@ -5,3 +5,4 @@ The version 1.1.0 consists of four classes:
 * N19popupController
 
 The quasi UML Class Diagram
+<div style="width: 640px; height: 480px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:640px; height:480px" src="https://www.lucidchart.com/documents/embeddedchart/61ebf97c-267c-49a2-9015-6454c7cc6c66" id="6ZWCLPLlk62W"></iframe></div>
