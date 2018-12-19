@@ -44,7 +44,7 @@ None of the methods are supposed to be called from the external application. The
 
 #### Public Methods
 * `canOpenPopup()` returns Boolean. Checks if the instantiation of the popup applet is in progress. 
-* `closePopupApplet(applet)`. The input parameter is the instance of the applet. It is used internally to close the previously instantiated popup applet if another popup applet needs to be instantiated.
+* `closePopupApplet(applet)`. The input parameter is the instance of the applet. It is used internally to close the previously instantiated popup applet if another popup applet needs to be instantiated. Also could be called externally from the instance of the main class.
 * `showPopupApplet(hide, cb, pm)` return Promise. This method instantiates the popup applet. Depending on the value of the `hide` parameter takes the Siebel flow to the path when the popup applet is displayed (Siebel original) or when the popup applet is not displayed in DOM (custom). The input parameters:
   * `name` - the name of the control that has the associated popup applet. The name as in the Siebel Tools on the applet definition.
   * `hide` - optional boolean parameter. If the value is true, the popup applet will not be displayed. 
@@ -56,10 +56,10 @@ None of the methods are supposed to be called from the external application. The
   * `assocAppletN19` - this property is optional, and exist only for the shuttle applet - the instance of popup applet class (n19popupApplet) for the instantiated association applet.
 
 #### Private Methods
-* `GetPopupApplet(appletName)`. The input parameter is the Siebel Tools applet name. Returns the instance of the applet.
-* `isPopupOpen()`. It checks if there is already instantiated popup applet, it seems we will not need this method after coming refactoring.
-* `processNewPopup()`. The function that overrides the Siebel function to skip the popup applet creation in DOM.
-* `reInitPopup()`. This method restores the calling the original ProcessNewPopup function.
+* `GetPopupApplet(appletName)`. Static method. The input parameter is the Siebel Tools applet name. Returns the instance of the applet.
+* `IsPopupOpen()`. Static method. It checks if there is already instantiated popup applet, it seems we will not need this method after coming refactoring.
+* `processNewPopup()`. The function that overrides the Siebel function to skip the popup applet displaying.
+* `ReInitPopup()`. Static method. This method restores the calling the original ProcessNewPopup function.
 
 ### Simple Example with Pick Applet
 
