@@ -1,7 +1,7 @@
 This description describes just one of the possible options how the instances of the helper class could be created.
 
 ## Siebel Manifest
-Load the `N19Helper.js` or `N19Helper.min.js` using the Siebel manifest (Application - Common)
+Load the `N19Helper.js` or `N19Helper.min.js` using the Siebel manifest (Application - Common). See the [project's readme file](../readme.md).
 
 ## Siebel JS Files
 This section describes the possible approach for creating the instances of the class.
@@ -75,7 +75,7 @@ The List Applet Default PR is nearly the same; however, at the moment of writing
 ### View PR
 * Overrides BindData, BindEvents, and ShowUI, and does not call the methods of superclasses (commented out)
 * Hides everything inside `_sweview` 
-* Injects the external application that manipulates with Siebel Data using the instances of N19Helpers (npt shown in the piece of the code below)
+* Injects the external application that manipulates with Siebel Data using the instances of N19Helpers (not shown in the piece of the code below)
 
 ```js
 if (typeof (SiebelAppFacade.ServiceRequestDetailViewPR) === "undefined") {
