@@ -1,0 +1,21 @@
+## Form and List Applets
+The difference between the **list** and **form** applets from Nexus19 point of view:
+* In sample Nexus Default List Applet PR we still have to call the methods of the superclass, ShowUI, BindEvents, and BindData.
+* We are not aware of the required controls (list columns) on the list applet. For now, the required property cannot be found in the Presentation Model. For the form applet, we get the required properties from server rendered HTML in the constructor of the helper class.
+* Some methods make sense only for the list applets, e.g. GotoNextSet, GotoPreviousSet, PositionOnRow. 
+
+## Main Control Attributes
+When we are talking about attributes, we could distinguish the two main types:
+* Static Attributes. It means the value never changed during application lifecycle. So these attributes could be retrieved and cached on the application start.
+* Dynamic Attributes. The value could be changed because of the current context, There is only one dynamic property in the list below - `readonly`.
+
+This section describes some prominent attributes of the control: 
+* `name` - as in the Siebel Tools. Static.
+* `input name` - as in DOM, example `<input type="text" name="s_2_1_2_0"`, usually the value matches to `/^s(_\d\d?)+$/`. Static.
+* `label` - the caption as specified in the Siebel Tools (translatable, depending on the application language). Static.
+* `required` - see above about explanation about finding the required properties. Should be Dynamic, but actually Static (see above to read more explanations about required)
+* `staticPick` - true when the control has an associated static picklist, it means the available values are never changed. Static. The output of the `getControls` method, for now, has two properties (`staticLOV` and `lovs`) that have the available values in two different formats. 
+* `boundedPick` and `pickApplet` helps to understand that control has associated dynamic picklist (it means the available values could be different depending on the record). Static. For such controls, the `getDynamicLOV` method should be called every time when the values need to be displayed for selection.
+* `isPostChanges` - true when the underlying field has the Immediate Post Changes attribute. Static. When the control that has the value of this property is true is updated, the Presentation Model could be changed, and the external application should consume it again. 
+* `fieldName`. Static.
+* `readonly`. Dynamic.
