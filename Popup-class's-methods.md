@@ -102,3 +102,7 @@ if (length !== 1) {
 }
 });
 ```
+
+More examples could be found in [sample PR](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/PUBLIC/HLSCaseFormAppletPR.js):
+* changing the primary in MVG field
+* adding the values into MVG field, and also deleting
