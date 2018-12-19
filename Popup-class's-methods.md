@@ -82,27 +82,29 @@ None of the methods are supposed to be called from the external application. The
 It instantiates the pick applet, checks the length of the record set, queries in the recordset, and picks the record.
 
 ```js
-const obj = await n19helper.showPickApplet('Audit Employee Last Name', true, null);
-if (obj.appletName !== 'Pharma Employee Pick Applet') {
-  alert('Pharma Employee Pick Applet is not created');
-}
-if (Object.keys(obj).length !== 2) {
-  alert('obj length has not expected value - ' + Object.keys(obj).length);
-}
-var length = obj.popupAppletN19.getRecordSet().length;
-if (length !== 10) {
-  alert('The recordset length is not 10 as expected - ' + length);
-}
-obj.popupAppletN19.query({'Last Name': 'Abel'}, function() {
-var length = obj.popupAppletN19.getRecordSet().length;
-if (length !== 1) {
-  alert('The recordset length is not 1 as expected - ' + length);
-} else {
-  obj.popupAppletN19.pickRecord();
-}
-});
+                var obj = await n19helper.showPickApplet('Audit Employee Last Name', true, null);
+                if (obj.appletName != 'Pharma Employee Pick Applet') {
+                  alert('Pharma Employee Pick Applet is not created');
+                }
+                if (Object.keys(obj).length !== 2) {
+                  alert('obj length has not expected value - ' + Object.keys(obj).length);
+                }
+                var length = obj.popupAppletN19.getRecordSet().length;
+                if (length !== 10) {
+                  alert('The recordset length is not 10 as expected - ' + length);
+                }
+                var found = await obj.popupAppletN19.query({ 'Last Name': 'Abel' })
+                if (found !== 1) {
+                  alert('Ary on Sample DB? The recordset length is not 1 as expected - ' + found);
+                } else {
+                  obj.popupAppletN19.pickRecord();
+                  alert('PASSED');
+                }
+
 ```
 
-More examples could be found in [sample PR](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/PUBLIC/HLSCaseFormAppletPR.js):
+The example above and more examples with the shuttle applet could be found in the [sample PR](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/PUBLIC/HLSCaseFormAppletPR.js):
 * changing the primary in MVG field
 * adding the values into MVG field, and also deleting
+
+Disclaimer: please take into the account that the [sample PR](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/PUBLIC/HLSCaseFormAppletPR.js) is just an example, and it doesn't implements the best approach for the implementation. Many things are skipped to keep the example simplier.
