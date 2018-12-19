@@ -1,7 +1,7 @@
 This description describes just one of the possible options how the instances of the helper class could be created.
 
 ## Siebel Manifest
-Load the `N19Helper.js` or `N19Helper.min.js` using the Siebel manifest (Application - Common). See the [project's readme file](../../readme.md).
+Load the `N19Helper.js` or `N19Helper.min.js` using the Siebel manifest (Application - Common). See the [project's readme file](/../../readme.md).
 
 ## Siebel JS Files
 This section describes the possible approach for creating the instances of the class.
