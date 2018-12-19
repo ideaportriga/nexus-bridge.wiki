@@ -6,4 +6,4 @@ The version 1.1.0 consists of four classes:
 
 The quasi UML Class Diagram
 
-<iframe allowfullscreen frameborder="0" style="width:640px; height:480px" src="https://www.lucidchart.com/documents/embeddedchart/61ebf97c-267c-49a2-9015-6454c7cc6c66" id="6ZWCLPLlk62W"></iframe>
+![N19 Class Diagram](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/img/N19Classes.png)
