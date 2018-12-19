@@ -1,4 +1,4 @@
-(Home)[Home]
+[Home](Home)
 
 # Popup
 The popup applets are supported by two classes:
