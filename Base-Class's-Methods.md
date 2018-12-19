@@ -1,12 +1,3 @@
-## Approach to get the state of Siebel Presentation Model
-There are several ways to get the output of Siebel Presentation Model in the external application:
-* Using the `getControls()`, `getRecordSet()` or `getRawRecordSet()`, `getSelection()`, and `getCurrentRecord(raw)`  . This is quite an awkward approach that required a lot of coding in the external application. It is currently not used, and probably some of these functions are going to be removed or converted to private methods in the next version.
-* `getStaticLOV(name)` and `getCurrentRecordModel(controls)`. This approach requires less code in the external application, as getCurrentRecordModel returns the values and the attributes of the control in one object, and it also accepts the template object with the names of the controls to be returned. This approach is still not the best, therefore the future changes are possible.
-
-Both approaches should call the `getDynamicLOV(name)` to get the available values for the dynamic picklists. 
-
-We are still looking for the best approach to consume the Siebel Presentation Model by the external application; therefore, the exact output of the methods used in both approaches could be changed in the next version. There are also talks to consider the implementation of the publish/subscribe pattern to notify the subscribers about changes in Siebel Presentation Model.
-
 ## Methods
 This section does not describe all methods that could be found in the source code.
 Some methods existing in code were added for testing/investigation purposes and could be removed in the next version.  
