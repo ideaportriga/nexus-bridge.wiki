@@ -6,4 +6,4 @@ The version 1.1.0 consists of four classes:
 
 The quasi UML Class Diagram
 
-![N19 Class Diagram](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/img/N19Classes.png)
+![N19 Class Diagram](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/raw/master/img/N19Classes.png)
