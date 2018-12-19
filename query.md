@@ -7,8 +7,10 @@
   * SiebelAppFacade.N19["HLS Case Form Applet"].query({ClosedDate: '>11/15/2018'}). The date criterion accepts the Siebel formatted date. Do we need to do the date conversion inside the helper class or is it should be done in the external application?
   * obj.popupAppletN19.query({'Last Name': 'LIKE A* OR [First Name] LIKE A*'}) - an example of query with the OR condition.
   * Just passing {} does the empty query. It could be used to refresh the screen (but helper also provides another methods)
-* `requery(name)` and `refresh(name)` - method to requery and refresh the given business component on the Server. Uses the "N19 BS" Siebel Tools business service .
+* `requery(name)` and `refresh(name)` - method to requery and refresh the given business component on the Server. Uses the `N19 BS` Siebel Tools business service .
   
+Both query methods - `queryById` and `query` returns promise, the resolved promise returns the amount of the records in the recordset. 
+
 ## Private Methods
 * `_getControlInputNameForIdQuery()`. As query by id (`queryId`) uses the control to put the typed search expression as the user does searching by Id, the control should not be the checkbox (maybe also the datetime control doesn't work?). 
 * `_newQuery`. Called by the public query methods to invoke the new query.
