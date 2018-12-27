@@ -39,7 +39,9 @@ All data manipulation methods could change the state of the presentation model.
 
 ### Private Methods
 * `_getControl(name)` - returns the instance of the control by the control name as specified in the Siebel Tools.
-* `_returnControls()` - returns the object with the instances of the controls (a key is the Control Name).
+* `_returnControls()` - returns the object with the instances of the controls (a key is the Control Name as in the Siebel Tools). It calls the different methods of the Siebel Presentation Model depending on the applet type (form/list):
+  * **Form**. 
+  * **List**. 
 * `_isSkipControl(type)` - used internally when a list of controls is beautified for returning to the external application and allows to skip the controls that are not interesting to the external application, e.g., the buttons or plain text.
 * `_isRequired(inputName)` - checks the array created in the constructor and returns the true if the specified input name is found in the array, for the list applet the returned value is always false.
 * `_getStaticLOV(arr)` - used internally when a list of controls is beautified for returning to the external application and converts the complicated Siebel output in more understandable.
