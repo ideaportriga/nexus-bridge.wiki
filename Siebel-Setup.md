@@ -131,6 +131,21 @@ for (var applet in appletmap) {
 }
 ```
 
+## Modifying the Siebel Templates
+Sometimes the Siebel server-side rendered HTML could appear for a short time while loading the view. Therefore you could consider the modifying and deploying the custom web-templates for your Nexus views and applets, just wrap the existing web template with the hidden div:
+
+```HTML
+<div style='display:none;'>
+  .. the code of existing template
+</div>
+```
+
+In also give minor performance improvement for view loading.
+
+It works for applets and views templates, just take care where to put your application to keep it displayed:
+* View: _sweview > unnamed div > _svf0 > unnamed div > hidden div
+* List and Form applets: S_A[X] >  s_S_A[X]_div > hidden div
+
 ## Thoughts
 Please take into the account that the approach described below is not the only way to initialize the instances of the helper class, e.g. the created instance of the class could be placed into another scope, not in the SiebelAppFacade.
 
