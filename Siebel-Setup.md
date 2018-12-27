@@ -12,7 +12,7 @@ Read the [Thoughts](#thoughts) section below to learn more about possible deploy
 
 ### Form Applet PR
 * Overrides BindData, BindEvents, and ShowUI, and does not call the methods of superclasses (commented out)
-* Hides the applet's div. It would be better to remove; however PM still has some dependences on DOM, so for now, it remains. 
+* Hides the applet's div. It would be better to remove; however PM still has some dependences on DOM, so for now, it remains. Actually, to hide the server-rendered HTML as soon as possible, the `Init` method of the View Presentation Model could be used, as it is the first "official" point to inject our code. Another option is modifying the [Siebel Web Templates](# modifying-the-siebel-templates).
 * Initializes the instance of N19Helper in the Init procedure
 
 [NexusDefaultFormAppletPR.js](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/PUBLIC/NexusDefaultFormAppletPR.js)
