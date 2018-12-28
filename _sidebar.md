@@ -1,21 +1,21 @@
- [Overview](overview)
+[Overview](overview)
 
- [Siebel Setup](Siebel Setup)
+[Siebel Setup](Siebel Setup)
 
- [Applets and Controls in Nexus](Applets and Controls in Nexus)
+[Applets and Controls in Nexus](Applets and Controls in Nexus)
 
- [Approaches for Getting the Siebel Presentation Model](Approaches for getting the siebel presentation model)
+[Approaches for Getting the Siebel Presentation Model](Approaches for getting the siebel presentation model)
 
- [Class Hierarchy](Class Hierarchy)
+[Class Hierarchy](Class Hierarchy)
 
- [Base Class's Methods](Base Class's Methods)
- 
-	* [Methods for Query](query)
+[Base Class's Methods](Base Class's Methods)
 
- [Main Class's Methods](Main class's methods)
+* [Methods for Query](query)
 
- [Popup Classes' Methods](Popup classes' methods)
+[Main Class's Methods](Main class's methods)
 
- [How Oracle Could Help](oracle)
+[Popup Classes' Methods](Popup classes' methods)
 
- [Known Issues and Possible Improvements](Known issues)
+[How Oracle Could Help](oracle)
+
+[Known Issues and Possible Improvements](Known issues)
