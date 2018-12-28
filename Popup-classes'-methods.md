@@ -39,7 +39,7 @@ This section describes only the popup specific methods, in addition to the metho
 
 This class is a singleton, and the instance is responsible for:
 * overriding the Siebel code that displays the applet UI.
-* resolving the promise and creating the popup applet instances for the popup applet. 
+* resolving the promise and creating the popup applet instances for the popup applet. Please take into account that the external application becomes responsible for ["closing" the popup applet](#closing-the-popup-applet)
 * "closing" the previously opened popup applet first if another popup applet is opening. Actually, it is not closing, but destroying the instance of the applet. 
 
 None of the methods are supposed to be called from the external application. The public methods of these class are expected to be called only from the instance of the main class.
@@ -68,25 +68,24 @@ None of the methods are supposed to be called from the external application. The
 It instantiates the pick applet, checks the length of the record set, queries in the recordset, and picks the record.
 
 ```js
-                var obj = await n19helper.showPickApplet('Audit Employee Last Name', true, null);
-                if (obj.appletName != 'Pharma Employee Pick Applet') {
-                  alert('Pharma Employee Pick Applet is not created');
-                }
-                if (Object.keys(obj).length !== 2) {
-                  alert('obj length has not expected value - ' + Object.keys(obj).length);
-                }
-                var length = obj.popupAppletN19.getRecordSet().length;
-                if (length !== 10) {
-                  alert('The recordset length is not 10 as expected - ' + length);
-                }
-                var found = await obj.popupAppletN19.query({ 'Last Name': 'Abel' })
-                if (found !== 1) {
-                  alert('Ary on Sample DB? The recordset length is not 1 as expected - ' + found);
-                } else {
-                  obj.popupAppletN19.pickRecord();
-                  alert('PASSED');
-                }
-
+var obj = await n19helper.showPickApplet('Audit Employee Last Name', true, null);
+if (obj.appletName != 'Pharma Employee Pick Applet') {
+  alert('Pharma Employee Pick Applet is not created');
+}
+if (Object.keys(obj).length !== 2) {
+  alert('obj length has not expected value - ' + Object.keys(obj).length);
+}
+var length = obj.popupAppletN19.getRecordSet().length;
+if (length !== 10) {
+  alert('The recordset length is not 10 as expected - ' + length);
+}
+var found = await obj.popupAppletN19.query({ 'Last Name': 'Abel' })
+if (found !== 1) {
+  alert('Ary on Sample DB? The recordset length is not 1 as expected - ' + found);
+} else {
+  obj.popupAppletN19.pickRecord();
+  alert('PASSED');
+ }
 ```
 
 The example above and more examples with the shuttle applet could be found in the [sample PR](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/PUBLIC/HLSCaseFormAppletPR.js):
@@ -94,5 +93,7 @@ The example above and more examples with the shuttle applet could be found in th
 * adding the values into MVG field, and also deleting
 
 Disclaimer: please take into the account that the [sample PR](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/PUBLIC/HLSCaseFormAppletPR.js) is just an example, and it doesn't implement the best approach for the implementation. Many things are skipped to keep the example simpler.
+
+### Closing the Popup Applet
 
 ### [Home](Home)
