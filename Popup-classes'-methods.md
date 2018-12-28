@@ -101,6 +101,6 @@ The popup could be implicitly or explicitly closed:
 * When the external application explicitly "opens" another popup applet.
 * When the external application calls some action that causes the implicit closing the applet, e.g. navigating to another record. However, in such scenario, the external application could assume that the popup applet still instantiated that does not make any sense when a record is changed. But the external application still has references to the instantiated Nexus19 class, and this instance still has the references to the instances of the corresponding Siebel Presentation Model and Siebel Applet. However it doesn't work as expected if the applet was already closed, e.g. `GetControls` returns `null`. It is not clear now if it is going to be an issue and if we need to handle it. Therefore no changes at this moment, but the following could be done:
   * pm.AttachNotificationHandler for generic notifications (consts.get('SWE_PROP_BC_NOTI_GENERIC')) of the ClosePopup type (consts.get('SWE_PROP_NOTI_TYPE')). Not a good option, as we need to reattach this notification handler when the instance of the Siebel Presentation Model is destroyed. The same applies if we add method for the InvokeMethpd to handle the CloseApplet.
-  * 
+  * Override SiebelApp.S_App.BusComp.prototype.HandleServerNotifications (called from the `Ct` function) or SiebelApp.S_App.constructor.prototype.DelegateResponse to check if there is a JSSPropertySet in childArray: where propArray has type is equal to ClosePopup.
 
 ### [Home](Home)
