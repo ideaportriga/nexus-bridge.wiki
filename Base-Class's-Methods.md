@@ -21,6 +21,17 @@ The generic methods are mainly used to get the state of the Presentation Model, 
 * `getNumRows()` - returns the total amount of the records currently fetched from the server. 
 * `getCurrentRecordModel(controls)` - returns the values and the attributes of the control in one object, and it also accepts the template object with the names of the controls to be returned. 
 
+##### Potentially Useful Siebel Presentation Model Methods and Properties
+
+* `ExecuteMethod("GetWSStartRowNum")` - returns the index in the recordset of the first record displayed in the list applet. If there is a typical list view (the list and form applets are on the same business component), the returned value could be different when called for the list and the form applet (depending on amount of the rows displayed in the list applet). 
+* `Get("GetWSEndRowNum")` - returns the index in the recordset of the first record displayed in the list applet. If there is a typical list view (the list and form applets are on the same business component), the returned value could be different when called for the list and the form applet (depending on amount of the rows displayed in the list applet). 
+* `Get("IsNumRowsKnown")` - returns Boolean; true if all records were fetched from the server. 
+
+So basically the structure of Siebel Row Counter: **41 - 50 of 50+**
+```js
+  `${pm.ExecuteMethod("GetWSStartRowNum")} - ${pm.Get("GetWSEndRowNum")} of ${getNumRows()}${Get("IsNumRowsKnown") ? '' : '+'} `
+```
+
 #### Navigation Methods
 * `nextRecord()` - moves the selection to the next record in the record set, if needed a record is fetched from the server.
 * `nextRecordSet()` - makes sense only for the list applet. Gets the next record set.
