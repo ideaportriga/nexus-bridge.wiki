@@ -33,10 +33,10 @@ So basically the structure of Siebel Row Counter: **41 - 50 of 50+**
 ```
 
 #### Navigation Methods
-* `nextRecord()` - moves the selection to the next record in the record set, if needed a record is fetched from the server.
+* `nextRecord()` - moves the selection to the next record in the record set, if needed, a record is fetched from the server.
 * `nextRecordSet()` - makes sense only for the list applet. Gets the next record set.
 * `positionOnRow(index)` - makes sense only for the list applet. Position the selection on the specified row in the list applet. 
-* `prevRecord()` - moves the selection to the previous record in the record set.
+* `prevRecord()` - moves the selection to the previous record in the record set. It works only for the form applets; for the list applets the `positionOnRow` should be used.
 * `prevRecordSet()` - makes sense only for list applet.
 
 #### Search Methods
