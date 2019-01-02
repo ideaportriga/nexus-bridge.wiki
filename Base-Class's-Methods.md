@@ -17,7 +17,7 @@ The generic methods are mainly used to get the state of the Presentation Model, 
 * `getCurrentRecord(raw)` - returns the currently selected record, if the raw input parameter is true, the raw record set is returned.
 * `getDynamicLOV(controlName)` - returns the available displayed values for the dynamic picklist associated to the given control. 
 * `getStaticLOV(controlName)` - returns the available displayed values for the static picklist associated to the given control.
-* `getRowListRowCount()` - makes sense only for the list applet, returns the amount of the records that the list applet could display (as specified in the Siebel Tools).
+* `getRowListRowCount()` - returns the amount of the records that the list applet could display (as specified in the Siebel Tools - HTML Number of Rows or default value is taken when the property does not have a value). Could be changed by clicking the Show More/Show Less. For form applets the returned value is always 1.
 * `getNumRows()` - returns the total amount of the records currently fetched from the server. 
 * `getCurrentRecordModel(controls)` - returns the values and the attributes of the control in one object, and it also accepts the template object with the names of the controls to be returned. 
 
