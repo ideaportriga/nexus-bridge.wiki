@@ -11,7 +11,9 @@ The generic methods are mainly used to get the state of the Presentation Model, 
 * `canInvokeMethod(method)` - returns true if an asked method could be executed, used privately and publicly.
 * `getControls()` - returns the beautified object of the controls with their dynamic and static properties, the list should be regenerated when the Siebel Presentation Model is changed because of the possible change of the dynamic properties.
 * `getRecordSet()` and `getRawRecordSet()` - return the current set of records fetched from the server, both returns the same record set, however the `getRawRecordSet` method returns not formatted values and also the row id value.
-* `getSelection()` - returns the index of the currently selected record in the recordset. 
+* `getSelection()` - returns the zero-based index of the currently selected record; if no records, it returns -1. Please pay attention that the returned value doesn't correspond to the record index in the recordset fetched from the server:
+  * If the current view is a typical list view (where the list and form applet are based on the same business component), the getSelection method for both applets returns the zero-based index of the record selected in the list applet, e.g. if the recordset fetched to 91st record, and this 91st record is displayed in the list applet on the first row and this first record is highlighted => the getSelection method returns **0** for both applets. If the second row is highlighted => the getSelection method returns **1** for both applets.
+  * If the current view is a typical detail view (where the form applet is based on the parent business component, and the list applet is based on the child business component), the getSelection for the parent form applet always returns 0.   
 * `getCurrentRecord(raw)` - returns the currently selected record, if the raw input parameter is true, the raw record set is returned.
 * `getDynamicLOV(controlName)` - returns the available displayed values for the dynamic picklist associated to the given control. 
 * `getStaticLOV(controlName)` - returns the available displayed values for the static picklist associated to the given control.
