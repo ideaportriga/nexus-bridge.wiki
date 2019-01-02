@@ -28,7 +28,7 @@ The generic methods are mainly used to get the state of the Presentation Model, 
 * `prevRecord()` - moves the selection to the previous record in the record set.
 * `prevRecordSet()` - makes sense only for list applet.
 
-#### Searching
+#### Search Methods
 Read [here](query)
 
 #### Data Manipulations Methods
