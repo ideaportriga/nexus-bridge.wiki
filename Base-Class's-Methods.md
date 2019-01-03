@@ -35,7 +35,7 @@ So basically the structure of Siebel Row Counter: **41 - 50 of 50+**
 #### Navigation Methods
 * `nextRecord()` - moves the selection to the next record in the record set, if needed, a record is fetched from the server.
 * `nextRecordSet()` - makes sense only for the list applet. Gets the next record set.
-* `positionOnRow(index)` - makes sense only for the list applet. The input parameter is zero-based index of the list applet row. Position the selection on the specified row in the list applet (it is not supposed to scroll the list applet, just to change the highlighed row in the list applet). Returns true if positioning was successfull. It is possible to position on the already selected record, and it triggers the server call and returns true.  
+* `positionOnRow(index)` - makes sense only for the list applet. The input parameter is zero-based index of the list applet row. Position the selection on the specified row in the list applet (it is not supposed to scroll the list applet, just to change the highlighed row in the list applet). Returns true if positioning was successfull. It is possible to position on the already selected record, and it triggers the server call and returns true.  Note that for now positionOnRow could return false if a picklist field is focused. 
 * `prevRecord()` - moves the selection to the previous record in the record set. It works only for the form applets; for the list applets the `positionOnRow` should be used.
 * `prevRecordSet()` - makes sense only for list applet.
 
