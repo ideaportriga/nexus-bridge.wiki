@@ -24,14 +24,18 @@ The example of the output
 ```js
 {
   "9SIA-83L7P": {
-    "Organization": [
-      []
-    ],
+    "Organization": [],
     "Sales Rep": [
-      ["Active First Name": "Ted", "Active Last Name": "Arnold", "Active Login Name": "TARNOLD", Id: "7SIA-5DZZ2", "SSA Primary Field": true],
-      [],
-      [],
-      []
+      {
+        "Active First Name": "Ted", 
+        "Active Last Name": "Arnold", 
+        "Active Login Name": "TARNOLD", 
+        Id: "7SIA-5DZZ2", 
+        "SSA Primary Field": true
+      },
+      {
+        ...
+      }
     ],
     "Benefit Plan": []
   }
