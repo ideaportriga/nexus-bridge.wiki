@@ -28,7 +28,7 @@ The example of the output
       []
     ],
     "Sales Rep": [
-      [],
+      ["Active First Name": "Ted", "Active Last Name": "Arnold", "Active Login Name": "TARNOLD", Id: "7SIA-5DZZ2", "SSA Primary Field": true],
       [],
       [],
       []
