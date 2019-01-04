@@ -9,6 +9,10 @@ Does the requery on the specified by the `name` input parameter business compone
 ## Method ReturnMVGField
 This method should be called using the `getMVF` method of the Nexus19 class that returns the promise.
 
+There are two input parameters
+1. Array of the ID
+2. Object where keys are the control names, and values the array of the fields names to be returned to which Id and SSA Primary Field is added.
+
 The example of the calling the `getMVF` method 
 ```js
 const ret = await n19helper.getMVF(
@@ -41,4 +45,4 @@ The example of the output
   }
 }
 ```
-
+For now, only `SSA Primary Field` is converted Y/N => true/false and otherwise.
