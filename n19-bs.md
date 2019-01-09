@@ -12,6 +12,7 @@ This method should be called using the `getMVF` method of the Nexus19 class that
 There are two input parameters
 1. Array of the ID
 2. Object where keys are the control names, and values the array of the fields names to be returned to which Id and SSA Primary Field is added.
+3. Optional boolean parameter - useActiveBO. If true, the first parameter is ignored.
 
 The example of the calling the `getMVF` method 
 ```js
