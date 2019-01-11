@@ -10,13 +10,15 @@
 
 [Class Hierarchy](Class Hierarchy)
 
-[Base Class's Methods](Base Class's Methods)
+Available Methods
 
-* [Methods for Query](query)
+  * [Abstract Base Class's Methods](Base Class's Methods)
 
-[Main Class's Methods](Main class's methods)
+    * [Methods for Query](query)
 
-[Popup Classes' Methods](Popup classes' methods)
+[Regular List/Form Applets Classes' Methods](Main class's methods)
+
+[Popup Applets Classes' Methods](Popup classes' methods)
 
 [How Oracle Could Help](oracle)
 
