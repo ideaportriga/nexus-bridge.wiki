@@ -72,7 +72,7 @@ if (typeof (SiebelAppFacade.NexusDefaultFormAppletPR) === "undefined") {
     })
 }
 ```
-The List Applet Default PR is nearly the same; however, at the moment of writing, for List Applet we still need to call all methods of superclass; otherwise there are issues with setting the control values.  
+The List Applet Default PR is nearly the same; however, at the moment of writing, for List Applet we still need to call all methods of superclass; otherwise there are issues with setting the control values. One of the observed behaviors when the methods of the superclass were not called: trying to set the invalid value for the control based on the bounded pick list, the procedure returned `true`, but the value was not set. 
 
 ### View PR
 * Overrides BindData, BindEvents, and ShowUI, and does not call the methods of superclasses (commented out)
