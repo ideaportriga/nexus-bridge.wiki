@@ -52,7 +52,7 @@ All data manipulation methods could change the state of the presentation model.
 * `writeRecord(cb)` return the promise. The optional input parameter is a callback function. 
 * `writeRecordSync()`
 * `deleteRecordSync()`
-* `setControlValue(name, value)` method that updates the "shadowed" control to trigger the update the instance of the business component. If the field has the Immediate Post Change property set in the Siebel Tools, the message is sent to the server, and the presentation model could be changed. 
+* `setControlValue(name, value)` method that updates the "shadowed" control to trigger the update the instance of the business component. If the field has the Immediate Post Change property set in the Siebel Tools, the message is sent to the server, and the presentation model could be changed. There is also the private method `_setFieldValue` that works a little bit different (see below). 
 
 ### Private Methods
 * `_getControl(name)` - returns the instance of the control by the control name as specified in the Siebel Tools.
