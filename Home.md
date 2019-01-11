@@ -5,10 +5,10 @@
 ### [Applets and Controls in Nexus](Applets and Controls in Nexus)
 ### [Approaches for Getting the Siebel Presentation Model](Approaches for getting the siebel presentation model)
 ### [Class Hierarchy](Class Hierarchy)
-### [Base Class's Methods](Base Class's Methods)
+### [Abstract Base Class's Methods](Base Class's Methods)
 * [Methods for Query](query)
 
-### [Main Class's Methods](Main class's methods)
-### [Popup Classes' Methods](Popup classes' methods)
+### [Regular List/Form Applets Classes' Methods](Main class's methods)
+### [Popup Applets Classes' Methods](Popup classes' methods)
 ### [How Oracle Could Help](oracle)
 ### [Known Issues and Possible Improvements](Known issues)
