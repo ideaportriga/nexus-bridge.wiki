@@ -16,9 +16,9 @@ Available Methods
 
     * [Methods for Query](query)
 
-[Regular List/Form Applets Classes' Methods](Main class's methods)
+  * [Regular List/Form Applets Classes' Methods](Main class's methods)
 
-[Popup Applets Classes' Methods](Popup classes' methods)
+  * [Popup Applets Classes' Methods](Popup classes' methods)
 
 [How Oracle Could Help](oracle)
 
