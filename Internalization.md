@@ -1,4 +1,4 @@
-1) LOV
-2) Phone formats
-3) Date Formats
-4) Decimal Separator
+* LOV
+* Phone formats
+* **Date Formats** - the `setControlValue` method accepts the dates as formatted values.
+* Decimal Separator

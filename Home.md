@@ -10,5 +10,6 @@
   * [Methods for Query](query)
 * [Regular List/Form Applets Classes' Methods](Main class's methods)
 * [Popup Applets Classes' Methods](Popup classes' methods)
+### [Internalization](Internalization)
 ### [How Oracle Could Help](oracle)
 ### [Known Issues and Possible Improvements](Known issues)
