@@ -14,11 +14,13 @@ Available Methods
 
   * [Abstract Base Class's Methods](Base Class's Methods)
     * [Methods for Query](query)
-	* 
+	  * 
 
   * [Regular List/Form Applets Classes' Methods](Main class's methods)
 
   * [Popup Applets Classes' Methods](Popup classes' methods)
+
+[Internalization](internalization)
 
 [How Oracle Could Help](oracle)
 
