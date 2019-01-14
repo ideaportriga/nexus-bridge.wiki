@@ -9,6 +9,7 @@ Some methods existing in code were added for testing/investigation purposes and 
 #### Generic Methods
 The generic methods are mainly used to get the state of the Presentation Model, and they are **highly likely** to be changed in the next version:
 * `canInvokeMethod(method)` - returns true if an asked method could be executed, used privately and publicly.
+* `invokeMethod(method)` - returns true if an asked method was successfully executed. Before the actual invocation, it also calls the `canInvokeMethod`, and if the method could be called, it returns false.  
 * `getControls()` - returns the beautified object of the controls with their dynamic and static properties, the list should be regenerated when the Siebel Presentation Model is changed because of the possible change of the dynamic properties.
 * `getRecordSet()` and `getRawRecordSet()` - return the current set of records displayed in the applet, both return the same record set, however the `getRawRecordSet` method returns not formatted values and also always returns the row id value; in the same time `getRecordSet` returns the Id value just for the form applets(?). When the list applet is displayed on the view, the methods return the records displayed in the list applet even if the methods are called for the form applet (if the form and the list applets are based on the same business component).
 * `getSelection()` - returns the zero-based index of the currently selected record; if no records, it returns -1. Please pay attention that the returned value doesn't correspond to the record index in the recordset fetched from the server:
@@ -19,7 +20,7 @@ The generic methods are mainly used to get the state of the Presentation Model, 
 * `getStaticLOV(controlName)` - returns the available displayed values for the static picklist associated to the given control.
 * `getRowListRowCount()` - returns the amount of the records that the list applet could display (as specified in the Siebel Tools - HTML Number of Rows or default value is taken when the property does not have a value). Could be changed by clicking the Show More/Show Less. For form applets the returned value is always 1.
 * `getNumRows()` - returns the total amount of the records currently fetched from the server. 
-* `getCurrentRecordModel(controls)` - returns the values and the attributes of the control in one object, and it also accepts the template object with the names of the controls to be returned. 
+* `getCurrentRecordModel(controls)` - returns the values and the attributes of the controls for the current record in one object, and it also accepts the template object with the names of the controls to be returned. 
 * `savePref(name, value)` - saves the value into the user spf-file as the `name` property. The stored value could be retrieved by `readPref(name)`. The stored value is bounded to the current view and the current applet.
 
 ##### Potentially Useful Siebel Presentation Model Methods and Properties
@@ -69,5 +70,6 @@ All data manipulation methods could change the state of the presentation model.
 * `_getFieldToControlsMap(controls)` - the private method that is intended to support the demo in which coexist the Siebel applet and the custom rendered applet. 
 * `_retrieveData(amount)`. Fetched the asked amount of records and returns the object with two values - boolean if there are more records, and the combined *raw* recordset with the asked amount of the records (the actually returned amount could be different depending on the amount of the available records, and fetch size. It doesn't care about the initial positioning of the cursor, so the calling procedure should set the cursor explicitly. It is not clear if this method is going to survive in the next version, at least its signature will be changed , for now it is used to support the Kanban demo. It is preferable and easier to increase the value of the `HTML Number Of Rows` applet property.
 * `_setFieldValue(name, value)`. It sets the field value on the instance of the business component and immediately calls the WriteRecord for the business component. The returned value is true/false. This method works a little bit different than `setControlValue`, e.g. trying to set the invalid value for the field based on the bounded picklist, the Siebel error will be thrown (when WriteRecord is called); the `setControlValue` silently returns the false. However the `setControlValue` preferably should be used to update the Siebel Data. 
+* `getFieldToControlMap` - returns the object where the keys are the fields names, and the values are controls names; the created object is cached into the `fieldToControlMap` property of the class.
 
 ### [Home](Home)
