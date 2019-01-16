@@ -5,11 +5,14 @@ This guide will help you setting up Nexus19 javascript helper class with optiona
 1. ### [Download](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/-/archive/master/n19helper-master.zip) the Nexus19 library project.
 
 1. ### Add a Nexus19 javascript helper library to your Siebel Application as follows:
-    1. Copy the `n19helper/dist/N19Helper.js` to your Siebel client\server folder e.g. `C:\Siebel\[version]\custom\`
+    1. Copy the `n19helper/dist/N19Helper.js` to your Siebel client folder e.g. `C:\Siebel\Client\public\SCRIPTS\siebel\custom\`
 <br>**Note:** *This is a compiled Nexus19 class which doesn't support IE11. You can compile the class on your own and per your needs, using Node.js - [see wiki](url).*
-    1. Using Siebel Cliet, under `Administration - Application > Manifest Files` add a new record
-       <br>**Name:** `siebel/custom/N19Helper.js`
-    1. Using Siebel Client, under `Administration - Application > Manifest Administration` 
+    1. Use Siebel Client to add the N19Helper.js reference in Siebel Open UI Manifest as follows:
+        - under `Administration - Application > Manifest Files` 
+        >- add a new record with: 
+        ><br>**Name:** `siebel/custom/N19Helper.js`
+       
+        - under `Administration - Application > Manifest Administration` 
 
        >- add a new record under **UI Objects** with: 
        >    <br>**Name:** `PLATFORM INDEPENDENT`
