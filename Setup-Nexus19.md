@@ -1,4 +1,6 @@
-*  **Pre-requisites:**  Siebel Client and Tools (e.g. with Sample database. No server side required for a quick start).
+This guide will help you setting up Nexus19 javascript helper class with optional Siebel Business Service (N19 BS)
+
+*  **Pre-requisites:** Siebel Client and Tools (e.g. with Sample database. No server side required for a quick start).
 
 1. [Download](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/-/archive/master/n19helper-master.zip) the Nexus19 library project.
 1. Add a Nexus19 javascript helper library to your Siebel Application as follows:
@@ -15,7 +17,6 @@
 <br><br>For example, if you have a Siebel Public Sector application - use Siebel Tools to find “Siebel Public Sector” Application and add a new User Property record with the following attributes:
 <br>**Name:** `ClientBusinessService[n]` where [n] is a sequential number [(see Bookshelf )](https://docs.oracle.com/cd/B40099_02/books/ToolsDevRef/ToolsDevRef_UserProps5.html)
 <br>**Value:** `N19 BS`
-
-    1. Compile SRF
+1. Compile SRF
 
 
