@@ -1,7 +1,7 @@
-The below guides will help you to setup Nexus19 with lightweight UI demos that are built using Nexus19 and a modern web framework:
-- Nexus19 Setup + Vue example quick start guide
-- Nexus19 Setup + React example quick start guide
-- Nexus19 Setup + Angular example quick start example 
+The below guides will help you to setup Nexus19 library with a lightweight UI demo built using a modern web framework:
+- [Nexus19 Setup + Vue example quick start guide](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/examples/VUE.JS%20Examples/Demo%20Example/readme.md)
+- [Nexus19 Setup + React example quick start guide](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/examples/REACT%20Examples/Demo%20Example/readme.md)
+- Nexus19 Setup + Angular example quick start guide
 
-Alternatively you can make a clean Nexus19 library setup and start building you own app:
+Alternatively, you can make a clean Nexus19 library setup and start building you own app:
 - [Nexus19 Setup](Setup Nexus19)
