@@ -30,7 +30,7 @@ This guide will help you to setup Nexus19 javascript helper class for test on yo
     1. Start/Restart Siebel Client application
     1. Type `SiebelAppFacade.N19Helper` in the Chrome Developer Tools console. You should see class description in response, meaning that Nexus19 library is setup successfully:
 <br>
-![Nexus 19 Helper Class successfull setup](/img/n19Success.png)
+![Nexus 19 Helper Class successfull setup](/img/N19Success.png)
 
 1. ### (optional) Add a Nexus19 Siebel project to your Siebel Application Repository as follows:
     1. Import the `n19helper/dist/SIF/N19 BS.sif` project to your Siebel Repository
