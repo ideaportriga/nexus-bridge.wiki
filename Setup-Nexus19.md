@@ -6,7 +6,7 @@
 1. ### [Download](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/-/archive/master/n19helper-master.zip) the Nexus19 library project.
 
 1. ### Add a Nexus19 javascript helper library to your Siebel Application
-    1. Copy the `n19helper/dist/N19Helper.js` to your Siebel client folder e.g. `C:\Siebel\Client\public\SCRIPTS\siebel\custom\`
+    1. Copy the `n19helper/dist/N19Helper.js` to your Siebel client folder e.g. `C:\Siebel\[version]\Client\public\SCRIPTS\siebel\custom\`
 <br>**Note:** *This is a compiled Nexus19 class which doesn't support IE11. You can [compile the class ](Compiling-Nexus19-Class) on your own and per your needs*
     1. Use Siebel Client to add the N19Helper.js reference in Siebel Open UI Manifest as follows:
         - under `Administration - Application > Manifest Files` 
