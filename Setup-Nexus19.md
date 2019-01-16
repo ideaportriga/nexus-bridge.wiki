@@ -2,9 +2,9 @@ This guide will help you setting up Nexus19 javascript helper class with optiona
 
 **Pre-requisites:** Siebel Client and Tools (e.g. with Sample database. No server side required for a quick start).
 
-1. [Download](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/-/archive/master/n19helper-master.zip) the Nexus19 library project.
+1. ### [Download](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/-/archive/master/n19helper-master.zip) the Nexus19 library project.
 
-1. Add a Nexus19 javascript helper library to your Siebel Application as follows:
+1. ### Add a Nexus19 javascript helper library to your Siebel Application as follows:
     1. Copy the `n19helper/dist/N19Helper.js` to your Siebel client\server folder e.g. `C:\Siebel\[version]\custom\`
 <br>**Note:** *This is a compiled Nexus19 class which doesn't support IE11. You can compile the class on your own and per your needs, using Node.js - [see wiki](url).*
     1. Using Siebel Cliet, under `Administration - Application > Manifest Files` add a new record
@@ -27,7 +27,7 @@ This guide will help you setting up Nexus19 javascript helper class with optiona
     1. Start/Restart Siebel Client application
     1. Type `SiebelAppFacade.N19Helper` in the Chrome Developer Tools console. You should see class description in response, meaning that Nexus19 library is setup successfully:
 
-1. (optional) Add a Nexus19 Siebel project to your Siebel Application Repository as follows:
+1. ### (optional) Add a Nexus19 Siebel project to your Siebel Application Repository as follows:
     1. Import the `n19helper/dist/SIF/N19 BS.sif` project to your Siebel Repository
     1. Add a `ClientBusinessService[n]` Application user property to allow the `N19 BS` business service use in you Siebel Application. 
         <br><br>    *For example, if you have a Siebel Public Sector application - use Siebel Tools to find `Siebel Public Sector` Application and add a new User Property record with the following attributes:*<br>
@@ -36,4 +36,4 @@ This guide will help you setting up Nexus19 javascript helper class with optiona
 
     1. Compile SRF
 
-1. That's it!
+1. ### That's it!
