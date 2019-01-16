@@ -1,6 +1,5 @@
-This guide will help you to setup Nexus19 javascript library for test on your local Siebel environment.
-
-**Pre-requisites:** Siebel Client and Tools (e.g. with Sample database. No server side required for a quick start).
+  >This guide will help you to setup Nexus19 javascript library for test on your local Siebel environment.
+  >**Pre-requisites:** Siebel Client and Tools (e.g. with Sample database. No server side required for a quick start).
 
 1. ### [Download](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/-/archive/master/n19helper-master.zip) the Nexus19 library project.
 
