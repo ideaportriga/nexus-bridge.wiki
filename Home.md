@@ -3,7 +3,7 @@
 ### [Setup Nexus19](Setup Nexus19)
 * [Compiling Nexus19 Class](Compiling-Nexus19-Class)
 
-### [Examples](examples)
+### [Quick Start Examples](examples)
 
 ### [N19 Business Service Methods](n19-bs)
 
