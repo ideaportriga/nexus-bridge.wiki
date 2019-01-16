@@ -27,9 +27,10 @@
        >- add a new record under **Files** with:
        >    <br>**Name:** `siebel/custom/N19Helper.js`
 
-    1. Empty browser cache and hard reload (e.g. using Chrome: press F12, then right-click a browser Refresh button and press ‘Empty Cache and Hard Reload’)
-    1. Start/Restart Siebel Client application
-    1. Type `SiebelAppFacade.N19Helper` in the Chrome Developer Tools console. You should see class description in response, meaning that Nexus19 library is setup successfully: ![Nexus 19 Helper Class successfull setup](/img/N19Success.png)
+    1. Empty browser cache and hard reload 
+    <br>*(e.g. using Chrome: press F12, then right-click a browser Refresh button and press ‘Empty Cache and Hard Reload’)*
+    1. Restart Siebel Client application
+    1. Type `SiebelAppFacade.N19Helper` in the Chrome Developer Tools console. You should see a class description in response, meaning that Nexus19 library is setup successfully: ![Nexus 19 Helper Class successfull setup](/img/N19Success.png)
 
 1. ### (optional) Add a Nexus19 Siebel Business Service to your Siebel Application Repository
     See the [N19 BS](n19-bs) business service methods description.
