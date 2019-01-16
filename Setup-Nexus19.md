@@ -7,7 +7,7 @@ This guide will help you setting up Nexus19 javascript helper class with optiona
 1. Add a Nexus19 javascript helper library to your Siebel Application as follows:
     1. Copy the `n19helper/dist/N19Helper.js` to your Siebel client\server folder e.g. `C:\Siebel\[version]\custom\`
 <br>**Note:** *This is a compiled N19 class which doesn't support IE11. You can compile the class on your own and per your needs, using Node.js - [see wiki](url).*
-    1. Using Siebel Cliet, under `Administration - Application > Manifest Files` add new record
+    1. Using Siebel Cliet, under `Administration - Application > Manifest Files` add a new record
        <br>**Name:** `siebel/custom/N19Helper.js`
     1. Using Siebel Client, under `Administration - Application > Manifest Administration` 
        - add a new record under **UI Objects** with: 
@@ -25,10 +25,10 @@ This guide will help you setting up Nexus19 javascript helper class with optiona
 1. (optional) Add a Nexus19 Siebel project to your Siebel Application Repository as follows:
     1. Import the “n19helper/dist/SIF/N19 BS.sif” project to your Siebel Repository
     1. Add a ‘ClientBusinessService[n]’ Application user property to allow the ‘N19 BS’ business service use in you Siebel Application. 
-<br><br>For example, if you have a Siebel Public Sector application - use Siebel Tools to find “Siebel Public Sector” Application and add a new User Property record with the following attributes:
-<br>**Name:** `ClientBusinessService[n]` where [n] is a sequential number [(see Bookshelf )](https://docs.oracle.com/cd/B40099_02/books/ToolsDevRef/ToolsDevRef_UserProps5.html)
-<br>**Value:** `N19 BS`
+        <br><br>    *For example, if you have a Siebel Public Sector application - use Siebel Tools to find “Siebel Public Sector” Application and add a new User Property record with the following attributes:*<br>
+            ***Name:** `ClientBusinessService[n]` where [n] is a sequential number [(see Bookshelf )](https://docs.oracle.com/cd/B40099_02/books/ToolsDevRef/ToolsDevRef_UserProps5.html)*<br>
+            ***Value:** `N19 BS`*
 
     1. Compile SRF
 
-
+1. Done!
