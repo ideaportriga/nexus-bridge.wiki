@@ -27,6 +27,6 @@ This section describes some prominent attributes of the control:
 * `isPostChanges` - true when the underlying field has the Immediate Post Changes attribute. Static. When the control that has the value of this property is true is updated, the Presentation Model could be changed, and the external application should consume it again. 
 * `fieldName`. Static.
 * `readOnly`. Dynamic.
-* `maxSize` and `maxChars`. Static. `maxChars` always return 0, so it was removed. `maxSize`
+* `maxSize` and `maxChars`. Static. `maxChars` always return 0, so it was *removed* from the `getControls` output. `maxSize` 
 
 ### [Home](Home)
