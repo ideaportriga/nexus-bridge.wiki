@@ -3,6 +3,8 @@
 ### [Setup Nexus19](Setup Nexus19)
 * [Compiling Nexus19 Class](Compiling-Nexus19-Class)
 
+* [N19 Business Service Methods](n19-bs)
+
 ### [Siebel Setup](Siebel Setup)
 * [N19 BS](n19-bs)
 
