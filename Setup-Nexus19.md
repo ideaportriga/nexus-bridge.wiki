@@ -40,4 +40,4 @@
     1. Compile SRF
 
 1. ### That's it!
-    You can also explorelightweight Nexus19 library usage examples 
+    You can also explore lightweight Nexus19 library usage examples 
