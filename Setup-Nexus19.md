@@ -1,4 +1,4 @@
-This guide will help you setting up Nexus19 javascript helper class for test on your local Siebel environment.
+This guide will help you to setup Nexus19 javascript helper class for test on your local Siebel environment.
 
 **Pre-requisites:** Siebel Client and Tools (e.g. with Sample database. No server side required for a quick start).
 
@@ -29,10 +29,11 @@ This guide will help you setting up Nexus19 javascript helper class for test on 
     1. Empty browser cache and hard reload (e.g. using Chrome: press F12, then right-click a browser Refresh button and press ‘Empty Cache and Hard Reload’)
     1. Start/Restart Siebel Client application
     1. Type `SiebelAppFacade.N19Helper` in the Chrome Developer Tools console. You should see class description in response, meaning that Nexus19 library is setup successfully:
+![Nexus 19 Helper Class successfull setup](img/N19Success.png "Nexus 19 Helper Class successfull setup")
 
 1. ### (optional) Add a Nexus19 Siebel project to your Siebel Application Repository as follows:
     1. Import the `n19helper/dist/SIF/N19 BS.sif` project to your Siebel Repository
-    1. Add a `ClientBusinessService[n]` Application user property to allow the `N19 BS` business service use in you Siebel Application. 
+    1. Add a `ClientBusinessService[n]` Application user property to allow the `N19 BS` business service use in your Siebel Application. 
         <br><br>    *For example, if you have a Siebel Public Sector application - use Siebel Tools to find `Siebel Public Sector` Application and add a new User Property record with the following attributes:*<br>
             ***Name:** `ClientBusinessService[n]` where [n] is a sequential number [(see Bookshelf )](https://docs.oracle.com/cd/B40099_02/books/ToolsDevRef/ToolsDevRef_UserProps5.html)*<br>
             ***Value:** `N19 BS`*
