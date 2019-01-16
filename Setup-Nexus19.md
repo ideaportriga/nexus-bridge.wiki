@@ -31,6 +31,7 @@
     1. Type `SiebelAppFacade.N19Helper` in the Chrome Developer Tools console. You should see class description in response, meaning that Nexus19 library is setup successfully: ![Nexus 19 Helper Class successfull setup](/img/N19Success.png)
 
 1. ### (optional) Add a Nexus19 Siebel Business Service to your Siebel Application Repository
+    See the [N19 BS](n19-bs) business service methods description.
     1. Import the `n19helper/dist/SIF/N19 BS.sif` project to your Siebel Repository
     1. Add a `ClientBusinessService[n]` Application user property to allow the `N19 BS` business service use in your Siebel Application. 
         <br><br>    *For example, if you have a Siebel Public Sector application - use Siebel Tools to find `Siebel Public Sector` Application and add a new User Property record with the following attributes:*<br>
