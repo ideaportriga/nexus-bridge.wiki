@@ -14,17 +14,19 @@ The difference between the **list** and **form** applets from the Nexus19 point 
 ## Main Control Attributes
 When we are talking about controls' attributes, we could distinguish the two main types:
 * Static Attributes. It means the value never changed during application lifecycle. So these attributes could be retrieved and cached on the application start.
-* Dynamic Attributes. The value could be changed because of the current context. There is only one dynamic property in the list below - `readonly`.
+* Dynamic Attributes. The value could be changed because of the current context. There is only one dynamic property in the list below - `readOnly`.
 
 This section describes some prominent attributes of the control: 
 * `name` - as in the Siebel Tools. Static.
-* `input name` - as in DOM, example `<input type="text" name="s_2_1_2_0"`, usually the value matches to `/^s(_\d\d?)+$/`. Static.
+* `inputName` - as in DOM, example `<input type="text" name="s_2_1_2_0"`, usually the value matches to `/^s(_\d\d?)+$/`. Static.
 * `label` - the caption as specified in the Siebel Tools (translatable, depending on the application language). Static.
 * `required` - see above about explanation about finding the required properties. Should be Dynamic, but is Static (see above to read more explanations about the `required` attribute)
-* `staticPick` - true when the control has an associated static picklist, it means the available values are never changed. Static. The output of the `getControls` method, for now, has two properties (`staticLOV` and `lovs`) that return the available values in two different formats. 
-* `boundedPick` and `pickApplet` helps to understand that control has associated dynamic picklist (it means the available values could be different depending on the record). Static. For such controls, the `getDynamicLOV` method should be called whenever the values need to be displayed for selection.
+* `staticPick` - true when the control has an associated static picklist, it means the available values are never changed. Static. The output of the `getControls` method, for now, has two different control's properties (`staticLOV` and `lovs`) that return the available values in two different formats.
+* `pickApplet` contains the name of the PickList associated to the Business Component Field for the static and dynamic picklists based on the LOV; if picklist is based on another business component, the returned value is empty. So it is not related to the Pick Applet property of the control in the Siebel Tools. *Removed* as it is not needed for the external application, and could be confusing. Static. 
+* `boundedPick` - true when the control has associated dynamic picklist (it means the available values could be different depending on the record). Static. For such controls, the `getDynamicLOV` method should be called whenever the values need to be displayed for selection. 
 * `isPostChanges` - true when the underlying field has the Immediate Post Changes attribute. Static. When the control that has the value of this property is true is updated, the Presentation Model could be changed, and the external application should consume it again. 
 * `fieldName`. Static.
-* `readonly`. Dynamic.
+* `readOnly`. Dynamic.
+* `maxSize` and `maxChars`. Static. The `maxChars` always return 0, so it was *removed* from the `getControls` output. The `maxSize` is useful for the text fields to know how many characters the user can enter for this field.
 
 ### [Home](Home)
