@@ -1,4 +1,4 @@
-This guide will help you setting up Nexus19 javascript helper class with optional Siebel Business Service (N19 BS)
+This guide will help you setting up Nexus19 javascript helper class for test on your local Siebel environment.
 
 **Pre-requisites:** Siebel Client and Tools (e.g. with Sample database. No server side required for a quick start).
 
