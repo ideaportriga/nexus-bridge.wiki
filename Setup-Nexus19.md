@@ -31,4 +31,4 @@ This guide will help you setting up Nexus19 javascript helper class with optiona
 
     1. Compile SRF
 
-1. Done!
+1. That's it!
