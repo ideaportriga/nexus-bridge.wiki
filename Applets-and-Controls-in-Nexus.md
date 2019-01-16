@@ -21,11 +21,12 @@ This section describes some prominent attributes of the control:
 * `inputName` - as in DOM, example `<input type="text" name="s_2_1_2_0"`, usually the value matches to `/^s(_\d\d?)+$/`. Static.
 * `label` - the caption as specified in the Siebel Tools (translatable, depending on the application language). Static.
 * `required` - see above about explanation about finding the required properties. Should be Dynamic, but is Static (see above to read more explanations about the `required` attribute)
-* `staticPick` - true when the control has an associated static picklist, it means the available values are never changed. Static. The output of the `getControls` method, for now, has two properties (`staticLOV` and `lovs`) that return the available values in two different formats. 
-* `boundedPick` and `pickApplet` helps to understand that control has associated dynamic picklist (it means the available values could be different depending on the record). Static. For such controls, the `getDynamicLOV` method should be called whenever the values need to be displayed for selection. Actually the `pickApplet` contains the name of the associated 
+* `staticPick` - true when the control has an associated static picklist, it means the available values are never changed. Static. The output of the `getControls` method, for now, has two different control's properties (`staticLOV` and `lovs`) that return the available values in two different formats.
+* `pickApplet` contains the name of the associated  . Static. 
+* `boundedPick` - true when the control has associated dynamic picklist (it means the available values could be different depending on the record). Static. For such controls, the `getDynamicLOV` method should be called whenever the values need to be displayed for selection. 
 * `isPostChanges` - true when the underlying field has the Immediate Post Changes attribute. Static. When the control that has the value of this property is true is updated, the Presentation Model could be changed, and the external application should consume it again. 
 * `fieldName`. Static.
 * `readOnly`. Dynamic.
-* `maxSize` and `maxChars`. Static. Always return 0.
+* `maxSize` and `maxChars`. Static. `maxChars` always return 0, so it was removed. `maxSize`
 
 ### [Home](Home)
