@@ -4,7 +4,7 @@
 
 1. ### [Download](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/-/archive/master/n19helper-master.zip) the Nexus19 library project.
 
-1. ### Add a Nexus19 javascript helper library to your Siebel Application as follows
+1. ### Add a Nexus19 javascript helper library to your Siebel Application
     1. Copy the `n19helper/dist/N19Helper.js` to your Siebel client folder e.g. `C:\Siebel\Client\public\SCRIPTS\siebel\custom\`
 <br>**Note:** *This is a compiled Nexus19 class which doesn't support IE11. You can compile the class on your own and per your needs, using Node.js - [see wiki](url).*
     1. Use Siebel Client to add the N19Helper.js reference in Siebel Open UI Manifest as follows:
@@ -30,7 +30,7 @@
     1. Start/Restart Siebel Client application
     1. Type `SiebelAppFacade.N19Helper` in the Chrome Developer Tools console. You should see class description in response, meaning that Nexus19 library is setup successfully: ![Nexus 19 Helper Class successfull setup](/img/N19Success.png)
 
-1. ### (optional) Add a Nexus19 Siebel project to your Siebel Application Repository as follows:
+1. ### (optional) Add a Nexus19 Siebel Business Service to your Siebel Application Repository
     1. Import the `n19helper/dist/SIF/N19 BS.sif` project to your Siebel Repository
     1. Add a `ClientBusinessService[n]` Application user property to allow the `N19 BS` business service use in your Siebel Application. 
         <br><br>    *For example, if you have a Siebel Public Sector application - use Siebel Tools to find `Siebel Public Sector` Application and add a new User Property record with the following attributes:*<br>
