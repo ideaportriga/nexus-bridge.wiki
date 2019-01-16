@@ -32,6 +32,7 @@ This guide will help you to setup Nexus19 javascript helper class for test on yo
 <br><div class="center">
        ![Nexus 19 Helper Class successfull setup](/img/N19Success.png)
 </div>
+
 1. ### (optional) Add a Nexus19 Siebel project to your Siebel Application Repository as follows:
     1. Import the `n19helper/dist/SIF/N19 BS.sif` project to your Siebel Repository
     1. Add a `ClientBusinessService[n]` Application user property to allow the `N19 BS` business service use in your Siebel Application. 
