@@ -51,7 +51,9 @@ Read [here](query)
 All data manipulation methods could change the state of the presentation model.
 * `newRecord(cb)` returns the promise. The optional input parameter is a callback function.
 * `newRecordSync()`
-* `writeRecord(cb)` return the promise. The optional input parameter is a callback function. 
+* `writeRecord(cb, cberr)` return the promise. There are two optional input parameters:
+  * cb
+  * cberr 
 * `writeRecordSync()`
 * `deleteRecordSync()`
 * `setControlValue(name, value)` method that updates the "shadowed" control to trigger the update the instance of the business component. If the field has the Immediate Post Change property set in the Siebel Tools, the message is sent to the server, and the presentation model could be changed. There is also the private method `_setFieldValue` that works a little bit different (see below). 
