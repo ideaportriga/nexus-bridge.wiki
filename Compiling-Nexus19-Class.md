@@ -1,3 +1,5 @@
+### [Home](Home)
+
 ### Prerequisites
 To compile the project you need `Node.js` to be installed and Nexus 19 project to be cloned.
 
@@ -20,3 +22,5 @@ npm run build
 `npm run build` uglifies the code, and does not generate the source maps. It is expected to work in IE11; however, at the moment of writing, it was not tested yet.
 
 If you do `npm run dev`, check if path is specified correctly in `package.json` (`C:\Siebel\16.0.0.0.0\Client\public\SCRIPTS\siebel\custom`).
+
+### [Home](Home)
