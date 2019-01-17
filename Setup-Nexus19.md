@@ -41,7 +41,7 @@
             ***Name:** `ClientBusinessService[n]` where [n] is a sequential number [(see Bookshelf)](https://docs.oracle.com/cd/B40099_02/books/ToolsDevRef/ToolsDevRef_UserProps5.html)*<br>
             ***Value:** `N19 BS`*
 
-    1. Compile SRF
+    1. Compile SRF(Siebel 16 and earlier) or Submit changes(Siebel 17+)
 
 1. ### That's it!
     You can also explore lightweight Nexus19 library usage [examples](Quick-Start-Examples)
