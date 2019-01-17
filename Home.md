@@ -5,7 +5,7 @@
 
 ## [Quick Start Examples](Quick-Start-Examples)
 
-## Configuring Siebel UI
+## Usage
 * ### [N19 Business Service Methods](n19-bs)
 * ### [Form and View PRs](Form-and-View-PRs)
 * ### [Applets and Controls in Nexus](Applets and Controls in Nexus)
