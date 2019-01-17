@@ -3,7 +3,7 @@
 This description describes just one of the possible options how the instances of the helper class could be created.
 
 ## Siebel Manifest
-Load the `N19Helper.js` or `N19Helper.min.js` using the Siebel manifest (Application - Common). See the [project's readme file](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/README.md).
+Load the `N19Helper.js` or `N19Helper.min.js` as described in [Nexus19 Setup](Setup Nexus19).
 
 ## Siebel JS Files
 This section describes the possible approach for creating the instances of the class.
