@@ -1,3 +1,5 @@
+### [Home](Home)
+
 This section describes the methods of the N19 BS business service.
 
 ## Method Refresh
@@ -47,3 +49,5 @@ The example of the output
 }
 ```
 For now, only `SSA Primary Field` is converted Y/N => true/false and otherwise.
+
+### [Home](Home)
