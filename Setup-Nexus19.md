@@ -7,7 +7,7 @@
 1. ### [Download](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/-/archive/master/n19helper-master.zip) the Nexus19 library project.
 
 1. ### Add a Nexus19 javascript helper library to your Siebel Application
-    1. Copy the `n19helper/dist/N19Helper.js` to your Siebel client folder e.g. `C:\Siebel\[version]\Client\public\SCRIPTS\siebel\custom\`
+    1. Copy the `n19helper-master/dist/N19Helper.js` to your Siebel client folder e.g. `C:\Siebel\[version]\Client\public\SCRIPTS\siebel\custom\`
 <br>**Note:** *This is a compiled Nexus19 class which doesn't support IE11. You can [compile the class ](Compiling-Nexus19-Class) on your own and per your needs*
     1. Use Siebel Client to add the N19Helper.js reference in Siebel Open UI Manifest as follows:
         - under `Administration - Application > Manifest Files` 
@@ -35,7 +35,7 @@
 
 1. ### (optional) Add a Nexus19 Siebel Business Service to your Siebel Application Repository
     See the [N19 BS](n19-bs) business service methods description.
-    1. Import the `n19helper/dist/SIF/N19 BS.sif` project to your Siebel Repository
+    1. Import the `n19helper-master/dist/SIF/N19 BS.sif` project to your Siebel Repository
     1. Add a `ClientBusinessService[n]` Application user property to allow the `N19 BS` business service use in your Siebel Application. 
         <br><br>    *For example, if you have a Siebel Public Sector application - use Siebel Tools to find `Siebel Public Sector` Application and add a new User Property record with the following attributes:*<br>
             ***Name:** `ClientBusinessService[n]` where [n] is a sequential number [(see Bookshelf)](https://docs.oracle.com/cd/B40099_02/books/ToolsDevRef/ToolsDevRef_UserProps5.html)*<br>
