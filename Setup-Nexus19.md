@@ -44,6 +44,6 @@
     1. Compile(Siebel IP16 and earlier) or Submit(Siebel IP17+) the imported `Nexus19` project.
 
 1. ### That's it!
-    You can also explore lightweight Nexus19 library usage [examples](Quick-Start-Examples)
+    You can also explore lightweight Nexus19 library usage [examples](Quick-Start-Examples).
 
 ### [Home](Home)
