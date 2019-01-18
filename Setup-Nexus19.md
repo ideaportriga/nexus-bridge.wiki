@@ -15,7 +15,7 @@
         ><br>**Name:** `siebel/custom/N19Helper.js`
        
         - under `Administration - Application > Manifest Administration` 
-
+          <br> (**Note**: there might be already `PLATFORM INDEPENDENT` record with multiple files defined. You need to create a new one specifically for Nexus19 files, as described below)
        >- add a new record under **UI Objects** with: 
        >    <br>**Name:** `PLATFORM INDEPENDENT`
        >    <br>**Usage Type:** `Common`
@@ -33,8 +33,8 @@
     1. Restart Siebel Client application
     1. Type `SiebelAppFacade.N19Helper` in the Chrome Developer Tools console. You should see a class description in response, meaning that Nexus19 library is setup successfully: ![Nexus 19 Helper Class successfull setup](/img/N19Success.png)
 
-1. ### (optional) Add a Nexus19 Siebel Business Service to your Siebel Application Repository
-    See the [N19 BS](n19-bs) business service methods description.
+1. ### (optional) Import a Nexus19 Siebel Business Service into your Siebel Application Repository
+    The `N19 BS` business service provides extra methods(like business component refresh; returning MVG field, etc) that can be used in applications built using Nexus19 library. See [more details here](n19-bs).
     1. Import the `n19helper-master/dist/SIF/N19 BS.sif` project to your Siebel Repository
     1. Add a `ClientBusinessService[n]` Application user property to allow the `N19 BS` business service use in your Siebel Application. 
         <br><br>    *For example, if you have a Siebel Public Sector application - use Siebel Tools to find `Siebel Public Sector` Application and add a new User Property record with the following attributes:*<br>
