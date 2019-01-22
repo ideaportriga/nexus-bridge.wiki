@@ -21,7 +21,14 @@ The generic methods are mainly used to get the state of the Presentation Model, 
 * `getStaticLOV(controlName)` - returns the available displayed values for the static picklist associated to the given control.
 * `getRowListRowCount()` - returns the amount of the records that the list applet could display (as specified in the Siebel Tools - HTML Number of Rows or default value is taken when the property does not have a value). Could be changed by clicking the Show More/Show Less. For form applets, the returned value is always 1.
 * `getNumRows()` - returns the total amount of the records currently fetched from the server. 
-* `getCurrentRecordModel(controls, methods)` - returns the values and the attributes of the controls for the current record in one object, and it also accepts the template object with the names of the controls to be returned. The `methods` input parameter is optional, and contains the object where keys are the methods names; if this parameter is passed, the `getCurrentRecordModel` sets the boolean value for each key that indicates if the method could be invoked.
+* `getCurrentRecordModel(controls, methods)` - returns the values and the attributes of the controls for the current record in one object, and it also accepts the template object with the names of the controls to be returned. The `methods` input parameter is optional, and contains the object where keys are the methods names; if this parameter is passed, the `getCurrentRecordModel` sets the boolean value for each key that indicates if the method could be invoked. The state returned in the `controls` object:
+  * 0 - No records displayed
+  * 1 - Record is being created
+  * 2 - Record is being edited
+  * 3 - Is in query mode
+  * 4 - Record is displayed
+  * 5 - Record is read-only
+
 * `savePref(name, value)` - saves the value into the user spf-file as the `name` property. The stored value could be retrieved by `readPref(name)`. The stored value is bounded to the current view and the current applet.
 
 ##### Potentially Useful Siebel Presentation Model Methods and Properties
