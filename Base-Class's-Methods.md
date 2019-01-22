@@ -19,15 +19,15 @@ The generic methods are mainly used to get the state of the Presentation Model, 
 * `getCurrentRecord(raw)` - returns the currently selected record, if the raw input parameter is true, the raw record set is returned.
 * `getDynamicLOV(controlName)` - returns the available displayed values for the dynamic picklist associated to the given control. 
 * `getStaticLOV(controlName)` - returns the available displayed values for the static picklist associated to the given control.
-* `getRowListRowCount()` - returns the amount of the records that the list applet could display (as specified in the Siebel Tools - HTML Number of Rows or default value is taken when the property does not have a value). Could be changed by clicking the Show More/Show Less. For form applets the returned value is always 1.
+* `getRowListRowCount()` - returns the amount of the records that the list applet could display (as specified in the Siebel Tools - HTML Number of Rows or default value is taken when the property does not have a value). Could be changed by clicking the Show More/Show Less. For form applets, the returned value is always 1.
 * `getNumRows()` - returns the total amount of the records currently fetched from the server. 
-* `getCurrentRecordModel(controls)` - returns the values and the attributes of the controls for the current record in one object, and it also accepts the template object with the names of the controls to be returned. 
+* `getCurrentRecordModel(controls, methods)` - returns the values and the attributes of the controls for the current record in one object, and it also accepts the template object with the names of the controls to be returned. The `methods` input parameter is optional, and contains the object where keys are the methods names; if this parameter is passed, the `getCurrentRecordModel` sets the boolean value for each key that indicates if the method could be invoked.
 * `savePref(name, value)` - saves the value into the user spf-file as the `name` property. The stored value could be retrieved by `readPref(name)`. The stored value is bounded to the current view and the current applet.
 
 ##### Potentially Useful Siebel Presentation Model Methods and Properties
 
-* `ExecuteMethod("GetWSStartRowNum")` - returns the index in the recordset of the first record displayed in the list applet. If there is a typical list view (the list and form applets are on the same business component), the returned value could be different when called for the list and the form applet (depending on amount of the rows displayed in the list applet). 
-* `Get("GetWSEndRowNum")` - returns the index in the recordset of the first record displayed in the list applet. If there is a typical list view (the list and form applets are on the same business component), the returned value could be different when called for the list and the form applet (depending on amount of the rows displayed in the list applet). 
+* `ExecuteMethod("GetWSStartRowNum")` - returns the index in the recordset of the first record displayed in the list applet. If there is a typical list view (the list and form applets are on the same business component), the returned value could be different when called for the list and the form applet (depending on the amount of the rows displayed in the list applet). 
+* `Get("GetWSEndRowNum")` - returns the index in the recordset of the first record displayed in the list applet. If there is a typical list view (the list and form applets are on the same business component), the returned value could be different when called for the list and the form applet (depending on the amount of the rows displayed in the list applet). 
 * `Get("IsNumRowsKnown")` - returns Boolean; true if all records were fetched from the server. 
 
 So basically the structure of Siebel Row Counter: **41 - 50 of 50+**
@@ -36,10 +36,10 @@ So basically the structure of Siebel Row Counter: **41 - 50 of 50+**
 ```
 
 #### Navigation Methods
-* `nextRecord()` - moves the selection to the next record in the record set, if needed, a record is fetched from the server.
-* `nextRecordSet()` - makes sense only for the list applet. Gets the next record set. It wraps the method `GotoNextSet` of the Siebel Presentation Model that returns undefined in 16.0, and true/false in 16.19.
-* `positionOnRow(index)` - makes sense only for the list applet. The input parameter is zero-based index of the list applet row. Position the selection on the specified row in the list applet (it is not supposed to scroll the list applet, just to change the highlighed row in the list applet). Returns true if positioning was successfull. It is possible to position on the already selected record, and it triggers the server call and returns true.  Note that, for now, the `positionOnRow` method could return false if a picklist field is focused (in other words when `applet.GetActiveControl()` returns truthy value, it is safer to set it to null before calling this method; so maybe it should be handled inside the helper class?). 
-* `prevRecord()` - moves the selection to the previous record in the record set. It works only for the form applets; for the list applets the `positionOnRow` should be used.
+* `nextRecord()` - moves the selection to the next record in the recordset, if needed, a record is fetched from the server.
+* `nextRecordSet()` - makes sense only for the list applet. Gets the next recordset. It wraps the method `GotoNextSet` of the Siebel Presentation Model that returns undefined in 16.0, and true/false in 16.19.
+* `positionOnRow(index)` - makes sense only for the list applet. The input parameter is the zero-based index of the list applet row. Position the selection on the specified row in the list applet (it is not supposed to scroll the list applet, just to change the highlighted row in the list applet). Returns true if the positioning was successful. It is possible to position on the already selected record, and it triggers the server call and returns true.  Note that, for now, the `positionOnRow` method could return false if a picklist field is focused (in other words when `applet.GetActiveControl()` returns truthy value, it is safer to set it to null before calling this method; so maybe it should be handled inside the helper class?). 
+* `prevRecord()` - moves the selection to the previous record in the recordset. It works only for the form applets; for the list applets, the `positionOnRow` should be used.
 * `prevRecordSet()` - makes sense only for list applet.
 
 Note: The `HTML Number Of Rows` property of the list applet allows to change the default amount of the rows that list applet displays. So to minimize the need for the scrolling the value of this property could be set to the higher value (e.g. 50).
@@ -52,8 +52,8 @@ All data manipulation methods could change the state of the presentation model.
 * `newRecord(cb)` returns the Promise. The optional input parameter is a callback function.
 * `newRecordSync()`
 * `writeRecord(cb, cberr)` returns the Promise. There are two optional input parameters:
-  * cb - function to be executed if the write record was successfull.
-  * cberr - function to be executed if the write record was not successful.
+  * cb - function to be executed if the writing the record was successful.
+  * cberr - function to be executed if the writing the record was not successful.
 * `writeRecordSync()`
 * `undoRecordSync()`
 * `deleteRecordSync()`
@@ -72,8 +72,8 @@ All data manipulation methods could change the state of the presentation model.
 * `_getValueForControl(controlUiType, value)` - handles the differences in the formats between the external application and Siebel; for now, it changes only the checkboxes values true/false > Y/N. Not clear do we need to support setting the null for the checkboxes. In the next version, maybe we will need to handle dates, numbers, and phone formats. Called by the `setControlValue(name, value)` and `query(obj, cb)`  methods.
 * `_getControlValue()` - does opposite conversion to the `_getValueForControl` function. Called in `getCurrentRecordModel`.
 * `_getFieldToControlsMap(controls)` - the private method that is intended to support the demo in which coexist the Siebel applet and the custom rendered applet. 
-* `_retrieveData(amount)`. Fetched the asked amount of records and returns the object with two values - boolean if there are more records, and the combined *raw* recordset with the asked amount of the records (the actually returned amount could be different depending on the amount of the available records, and fetch size. It doesn't care about the initial positioning of the cursor, so the calling procedure should set the cursor explicitly. It is not clear if this method is going to survive in the next version, at least its signature will be changed , for now it is used to support the Kanban demo. It is preferable and easier to increase the value of the `HTML Number Of Rows` applet property.
-* `_setFieldValue(name, value)`. It sets the field value on the instance of the business component and immediately calls the WriteRecord for the business component. The returned value is true/false. This method works a little bit different than `setControlValue`, e.g. trying to set the invalid value for the field based on the bounded picklist, the Siebel error will be thrown (when WriteRecord is called); the `setControlValue` silently returns the false. However the `setControlValue` preferably should be used to update the Siebel Data. 
+* `_retrieveData(amount)`. Fetched the asked amount of records and returns the object with two values - boolean if there are more records, and the combined *raw* recordset with the asked amount of the records (the actually returned amount could be different depending on the amount of the available records, and fetch size. It doesn't care about the initial positioning of the cursor, so the calling procedure should set the cursor explicitly. It is not clear if this method is going to survive in the next version, at least its signature will be changed, for now, it is used to support the Kanban demo. It is preferable and easier to increase the value of the `HTML Number Of Rows` applet property.
+* `_setFieldValue(name, value)`. It sets the field value on the instance of the business component and immediately calls the WriteRecord for the business component. The returned value is true/false. This method works a little bit different than `setControlValue`, e.g. trying to set the invalid value for the field based on the bounded picklist, the Siebel error will be thrown (when WriteRecord is called); the `setControlValue` silently returns the false. However, the `setControlValue` preferably should be used to update the Siebel Data. 
 * `getFieldToControlMap` - returns the object where the keys are the fields names, and the values are controls names; the created object is cached into the `fieldToControlMap` property of the class.
 
 ### [Home](Home)
