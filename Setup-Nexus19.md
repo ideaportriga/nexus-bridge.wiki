@@ -35,13 +35,15 @@
 
 1. ### (optional) Import a Nexus19 Siebel Business Service into your Siebel Application Repository
     The `N19 BS` business service provides extra methods(like business component refresh; returning MVG field, etc) that can be used in applications built using Nexus19 library. See [more details here](n19-bs).
-    1. Import the `n19helper-master/dist/SIF/N19 BS.sif` project to your Siebel Repository
+    1. Use Siebel Tools to import the `n19helper-master/dist/SIF/N19 BS.sif` project to your Siebel Repository through menu `Tools > Import from Archive`
     1. Add a `ClientBusinessService[n]` Application user property to allow the `N19 BS` business service use in your Siebel Application. 
         <br><br>    *For example, if you have a Siebel Public Sector application - use Siebel Tools to find `Siebel Public Sector` Application and add a new User Property record with the following attributes:*<br>
             ***Name:** `ClientBusinessService[n]` where [n] is a sequential number [(see Bookshelf)](https://docs.oracle.com/cd/B40099_02/books/ToolsDevRef/ToolsDevRef_UserProps5.html)*<br>
             ***Value:** `N19 BS`*
 
-    1. Compile(Siebel IP16 and earlier) or Submit(Siebel IP17+) the imported `Nexus19` project.
+    1. Compile(Siebel IP16 and earlier) or Submit(Siebel IP17+) the 
+        * imported `Nexus19` project
+        * Application object to which you've added user property
 
 1. ### That's it!
     You can also explore lightweight Nexus19 library usage [examples](Quick-Start-Examples).
