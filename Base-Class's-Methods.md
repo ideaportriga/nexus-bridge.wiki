@@ -16,7 +16,7 @@ The generic methods are mainly used to get the state of the Presentation Model, 
 * `getSelection()` - returns the zero-based index of the currently selected record; if no records, it returns -1. Please pay attention that the returned value doesn't correspond to the record index in the recordset fetched from the server:
   * If the current view is a typical list view (where the list and form applet are based on the same business component), the getSelection method for both applets returns the zero-based index of the record selected in the list applet, e.g. if the recordset fetched to 91st record, and this 91st record is displayed in the list applet on the first row and this first record is highlighted => the getSelection method returns **0** for both applets. If the second row is highlighted => the getSelection method returns **1** for both applets.
   * If the current view is a typical detail view (where the form applet is based on the parent business component, and the list applet is based on the child business component), the getSelection for the parent form applet always returns 0.   
-* `getCurrentRecord(raw)` - returns the currently selected record, if the raw input parameter is true, the raw record set is returned.
+* `getCurrentRecord(raw)` - returns the currently selected record, if the raw input parameter is true, the raw recordset is returned.
 * `getDynamicLOV(controlName)` - returns the available displayed values for the dynamic picklist associated to the given control. 
 * `getStaticLOV(controlName)` - returns the available displayed values for the static picklist associated to the given control.
 * `getRowListRowCount()` - returns the amount of the records that the list applet could display (as specified in the Siebel Tools - HTML Number of Rows or default value is taken when the property does not have a value). Could be changed by clicking the Show More/Show Less. For form applets, the returned value is always 1.
@@ -28,7 +28,7 @@ The generic methods are mainly used to get the state of the Presentation Model, 
   * 3 - Is in query mode. The `id` key in the `controls` object stores the `row id` of the record that was selected before entering the query mode.
   * 4 - Record is displayed
   * 5 - Record is read-only
-The input parameters are modified by reference, it does not match the good practices, but it seems it is performance wise when the objects are directly binded to UI.
+The input parameters are modified by reference, it does not match the good practices, but it seems it is performance wise when the objects are directly bound to UI.
 * `savePref(name, value)` - saves the value into the user spf-file as the `name` property. The stored value could be retrieved by `readPref(name)`. The stored value is bounded to the current view and the current applet.
 
 ##### Potentially Useful Siebel Presentation Model Methods and Properties
