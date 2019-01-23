@@ -28,6 +28,7 @@ The generic methods are mainly used to get the state of the Presentation Model, 
   * 3 - Is in query mode. The `id` key in the `controls` object stores the `row id` of the record that was selected before entering the query mode.
   * 4 - Record is displayed
   * 5 - Record is read-only
+The input parameters are modified by reference, it does not match the good practices, but it seems it is performance wise when the objects are directly binded to UI.
 * `savePref(name, value)` - saves the value into the user spf-file as the `name` property. The stored value could be retrieved by `readPref(name)`. The stored value is bounded to the current view and the current applet.
 
 ##### Potentially Useful Siebel Presentation Model Methods and Properties
