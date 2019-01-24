@@ -3,6 +3,7 @@
 ## Public Methods
 * `queryById(id, cb)`. The first parameter is the value of row id of the record to be found. Send the empty string or no string to make the empty query (something similar to ClearToQuery/ExecuteQuery)
 * `queryByIdSync(id)`. Accept the signle row id value or the array of the row id to be found. Returns the amount of found records.
+* 
 * `query(obj, cb)`. The query method accepts the objects where keys are controls' names, and values are search criterion, supports also Siebel Query Language expressions, there are examples:
   * SiebelAppFacade.N19["HLS Case Form Applet"].query({Status: 'A*', Stage: 'A*'})
   * SiebelAppFacade.N19["HLS Case Form Applet"].query({Status: 'A*', Stage: 'A*', 'Sub Status': 'IS NOT NULL'})
