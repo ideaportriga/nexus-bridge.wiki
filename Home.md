@@ -11,7 +11,7 @@
      * [Localization and Internationalization](Internalization)
 * ##### [Listening to Siebel Presentation Model state changes](Approaches for getting the siebel presentation model)
 * ##### [Nexus19 Siebel Business Service](n19-bs)
-## Nexus19 Library Classes
+## Classes
 * ##### [Class Hierarchy Diagram](Class Hierarchy)
 * ##### [N19baseApplet](Base Class's Methods)
      * [Methods for Query](query)
