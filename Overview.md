@@ -6,7 +6,7 @@ Nexus'19 is a JavaScript library that wraps the Siebel Open UI Presentation Mode
 # Sample video
 [This video](https://www.youtube.com/watch?v=P6EAtZ0CN7k) shows HLS Case Form Applet rendered with VUE.JS instead of jQuery. On the top of the view the regular HLS Case List Applet. 
 
-# Capabilities
+# Features
 * Creates a list of available controls with their static and dynamic properties, e.g., Name, Label, ReadOnly, Required, etc. 
 * Supports navigation through a business component record sets (NextRecord, NextRecordSet, PrevRecord, PrevRecordSet, PositionOnTheRow), and fetching the records from the server when needed.
 * Supports the navigation between views (Drilldown, GoToView).
