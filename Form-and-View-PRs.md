@@ -10,6 +10,8 @@ Currently the class definition is stored into `SiebelAppFacade.N19Helper`, and t
 1. Using the applet name: `new SiebelAppFacade.N19Helper({appletName: 'HLS Case List Applet'})`
 2. Using the instance of the applet's Presentation Model: `new SiebelAppFacade.N19Helper({pm})`
 
+We plan to publish a library as npm package, so the external application would include the Nexus library using the standard development approach. The *explicit* injection into the `SiebelAppFacade` will be removed from the main class, and to keep the backward compatibility, this injection could be done by separate class.
+
 ## Siebel JS Files
 This section describes the possible approach for creating the instances of the class.
 
