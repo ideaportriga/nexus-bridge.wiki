@@ -16,11 +16,4 @@ Nexus'19 is a JavaScript library that wraps the Siebel Open UI Presentation Mode
 * Supports editing MVG fields (using the non-UI instantiation of the shuttle applet). 
 * Supports picking of a record (using the not-UI instantiation of the pick applet).
 
-Note: currently not tested the association of the record using the pure association applet without the MVG applet. Also, the opening a popup applet on the top of another popup applet is not supported now (e.g., when a new record is created thru popup applet on the pick applet).
-
-# Implementation Approach
-The Siebel Tools development remains the same, it means, the views and applets definitions are managed in the Siebel Tools. To make the field's value available for Nexus19, the appropriate control should be added on the applet web template in the Siebel Tools. However, for now, Nexus19 doesn't respect the applet layout designed in the Siebel Tools, but everything else is respected.
-
-Each applet configured on the Siebel View is represented by the separate instance of the N19Helper class. The external application manipulates the data using the methods of the N19Helper class. Note: please pay attention that the instances are not independent, and manipulating with them the standard Siebel limitations are in place, e.g., when one instance is in the process of creating a new record, manipulating with another instance could cause the implicit write record in the first instance.
-
 ### [Home](Home)
