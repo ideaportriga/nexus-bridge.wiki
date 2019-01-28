@@ -10,4 +10,5 @@
 * The Siebel PRs still work when used with Nexus19; however, it is not visible. There are some plans in mind to get rid of jQueryUI/PR as much as possible, maybe even skipping loading the jQueryUI files.
 * Not tested: the association of the record using the pure association applet without the MVG applet. 
 * Opening a popup applet on the top of another popup applet is not supported now (e.g., when a new record is created thru popup applet on the pick applet).
+* We plan to publish a library as npm package, so the external application would include the Nexus library using the standard web development approach. The *explicit* injection into the `SiebelAppFacade` will be removed from the main class, and to keep the backward compatibility, this injection could be done by separate class.
 ### [Home](Home)
