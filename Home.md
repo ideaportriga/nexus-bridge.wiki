@@ -14,7 +14,7 @@ This wiki describes the Nexus19 v.1.1.0 classes, their methods, how to use and l
 * ##### [Listening to Siebel Presentation Model state changes](Approaches for getting the siebel presentation model)
 * ##### [Nexus19 Siebel Business Service](n19-bs)
 ## Classes
-* ##### [Class Hierarchy Diagram](Class Hierarchy)
+* ##### [Class Hierarchy Diagram](Nexus19-Classes)
 * ##### [N19baseApplet](Base Class's Methods)
      * [Methods for Query](query)
 * ##### [main](Main class's methods)
