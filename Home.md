@@ -14,7 +14,7 @@ This wiki describes the Nexus19 v.1.1.0 classes, their methods, how to use and l
 * ##### [Development Process](Development-Process)
 * ##### [Creating a Nexus19 instance](Creating-a-Nexus19-instance)
 * ##### [Applets and Controls in Nexus](Applets and Controls in Nexus)
-     * [Localization and Internationalization](Internalization)
+     * [Localization and Internationalization](Localization-and-Internationalization)
 * ##### [Listening to Siebel Presentation Model state changes](Approaches for getting the siebel presentation model)
 * ##### [Nexus19 Siebel Business Service](n19-bs)
 ## Classes
