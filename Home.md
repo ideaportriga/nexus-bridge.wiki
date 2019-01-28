@@ -19,7 +19,7 @@ This wiki describes the Nexus19 v.1.1.0 classes, their methods, how to use and l
 * ##### [Nexus19 Siebel Business Service](n19-bs)
 ## Classes
 * ##### [Class Hierarchy Diagram](Nexus19-Classes)
-* ##### [N19baseApplet](Base Class's Methods)
+* ##### [N19baseApplet](N19baseApplet-Class)
      * [Methods for Query](query)
 * ##### [main](main-class-methods)
 * ##### [N19popupApplet and N19popupController](Popup classes' methods)
