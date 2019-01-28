@@ -1,5 +1,5 @@
 The Siebel development process remains similar, in high level:
-- Configuring View and Applet(having controls added on the Applet Web Template) definitions using the Siebel Tools.
+- Configuring Views and Applets definitions (including having controls added on the Applet Web Template) using the Siebel Tools.
 - Creating Open UI Presentation Renderers for Views\Applets. 
    - Instantiate Nexus19 helper class as part of the PR.
    - Controls that are configured on the Applet Web Template are available for Nexus19 thus making field\value etc. manipulations possible.
