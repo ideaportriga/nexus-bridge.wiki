@@ -2,6 +2,10 @@
 
 This description describes just one of the possible options how the instances of the helper class could be created.
 
+## Implementation Approach
+The Siebel development process remains the same - View and Applet definitions are configured using the Siebel Tools. Each applet configured on the Siebel View is represented by the separate instance of the N19Helper class. The appropriate controls should be added on the applet web template to make their field's value available for Nexus19. 
+The applet layouts are then designed as part of the web framework application.  A custom built application then manipulates the data using the methods of the N19Helper class. Note: please pay attention that the instances are not independent, and manipulating with them the standard Siebel limitations are in place, e.g., when one instance is in the process of creating a new record, manipulating with another instance could cause the implicit write record in the first instance.
+
 ## Siebel Manifest
 Load the `N19Helper.js` or `N19Helper.min.js` as described in [Nexus19 Setup](Setup Nexus19).
 
