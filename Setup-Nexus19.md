@@ -41,7 +41,7 @@
             ***Name:** `ClientBusinessService[n]` where [n] is a sequential number [(see Bookshelf)](https://docs.oracle.com/cd/B40099_02/books/ToolsDevRef/ToolsDevRef_UserProps5.html)*<br>
             ***Value:** `N19 BS`*
 
-    1. Compile(Siebel IP16 and earlier) or Submit(Siebel IP17+) the 
+    1. Compile(Siebel IP16 and earlier) or Deliver(Siebel IP17+) the 
         * imported `Nexus19` project
         * Application object to which you've added user property
 
