@@ -149,6 +149,6 @@ It works for applets and views templates, just take care where to put your web a
 ## Thoughts
 Please take into the account that the approach described below is not the only way to initialize the instances of the helper class, e.g. the created instance of the class could be placed into another scope, not in the SiebelAppFacade.
 
-Also, the initialization of the instance could be done without PR, e.g. the helper class could be consumed directly by the external application and the external application can use the applet map to iterate thru the applets and create the instances of the helper class (using the GetPModel method of the applet instance). However, the benefit of using the applets PR is an ability to do not call the superclass' methods that gives little performance benefit. 
+Also, the initialization of the instance could be done without PR, e.g. the helper class could be consumed directly by the external application and the external application can use the applet map to iterate thru the applets and create the instances of the helper class (using the GetPModel method of the applet instance OR just the applet name). However, the benefit of using the form applets PR is an ability to do not call the superclass' methods that gives little performance benefit. 
 
 ### [Home](Home)
