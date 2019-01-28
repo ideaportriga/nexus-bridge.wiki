@@ -21,7 +21,7 @@ This wiki describes the Nexus19 v.1.1.0 classes, their methods, how to use and l
 * ##### [Class Hierarchy Diagram](Nexus19-Classes)
 * ##### [N19baseApplet](Base Class's Methods)
      * [Methods for Query](query)
-* ##### [main](Main class's methods)
+* ##### [main](main-class-methods)
 * ##### [N19popupApplet and N19popupController](Popup classes' methods)
 ## [Oracle Support(expected)](oracle)
 ## [Known Issues and Possible Improvements](Known issues)
