@@ -10,6 +10,9 @@ The difference between the **list** and **form** applets from the Nexus19 point 
 * In sample Nexus Default List Applet PR we still have to call the methods of the superclass, ShowUI, BindEvents, and BindData.
 * We are not aware of the required controls (list columns) on the list applet. For now, the required property cannot be found in the Presentation Model. For the form applet, we get the required properties from server rendered HTML in the constructor of the helper class.
 * Some methods make sense only for the list applets, e.g., GotoNextSet, GotoPreviousSet, PositionOnRow. 
+* There are some other minor distinctions that sometimes could make the difference:
+  * From our current observation, the `getRecordSet` method for the form applets returns the also the `Id` even if this field is not exposed on the applet web template.
+  * The output of the `getRecordSet` method for the form applets could be accidentally modified, it seems no issue for the list applets. For the output of the `getRawRecordSet` method, it could happen for both - for the form and the list applets.
 
 ## Main Control Attributes
 When we are talking about controls' attributes, we could distinguish the two main types:
