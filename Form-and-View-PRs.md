@@ -5,6 +5,11 @@ This description describes just one of the possible options how the instances of
 ## Siebel Manifest
 Load the `N19Helper.js` or `N19Helper.min.js` as described in [Nexus19 Setup](Setup Nexus19).
 
+## Create a new instance of the Nexus
+Currently the class definition is stored into `SiebelAppFacade.N19Helper`, and the new instance of the Nexus could be created:
+1. Using the applet name: `new SiebelAppFacade.N19Helper({appletName: 'HLS Case List Applet'})`
+2. Using the instance of the applet's Presentation Model: `new SiebelAppFacade.N19Helper({pm})`
+
 ## Siebel JS Files
 This section describes the possible approach for creating the instances of the class.
 
