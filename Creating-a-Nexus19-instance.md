@@ -1,23 +1,24 @@
 ### [Home](Home)
 
-This description describes just one of the possible options how the instances of the helper class could be created.
+We will describe several options how to create an instance of the Nexus19 helper class.
+<br>Make sure that Nexus19 library is loaded and available for application as described in [Nexus19 Setup](Setup Nexus19).
 
-## Siebel Manifest
-Load the `N19Helper.js` or `N19Helper.min.js` as described in [Nexus19 Setup](Setup Nexus19).
+## Create a new instance of the Nexus19
+The class definition is stored in `SiebelAppFacade.N19Helper`, thus the new instance of the Nexus19 could be created:
+1. using the applet name: `new SiebelAppFacade.N19Helper({appletName: 'HLS Case List Applet'})`
+2. or using the instance of the applet's Presentation Model: `new SiebelAppFacade.N19Helper({pm})`
 
-## Create a new instance of the Nexus
-Currently the class definition is stored into `SiebelAppFacade.N19Helper`, and the new instance of the Nexus could be created:
-1. Using the applet name: `new SiebelAppFacade.N19Helper({appletName: 'HLS Case List Applet'})`
-2. Using the instance of the applet's Presentation Model: `new SiebelAppFacade.N19Helper({pm})`
+Each applet configured on the Siebel View can be represented by the separate instance of the N19Helper class.
 
-We plan to publish a library as npm package, so the external application would include the Nexus library using the standard development approach. The *explicit* injection into the `SiebelAppFacade` will be removed from the main class, and to keep the backward compatibility, this injection could be done by separate class.
+The Nexus19 instances are not independent. Standard Siebel functionality is also triggered when you're manipulating Nexus19 instances. For example, when one Nexus19 instance is in the process of creating a new record, manipulating the another instance could cause the implicit write record of the first instance.
 
-## Siebel JS Files
-This section describes the possible approach for creating the instances of the class.
+## Examples
+This section describes a possible approach of how to create an instances of the Nexus19 class.
+It is not the only way. The possibility to skip calling the superclass' methods and use Form Applet PRs gives a little performance benefit.
+Alternatively, the created instance of the class could be placed into another scope, not in the SiebelAppFacade.
+Also, the initialization of the instance could be done without PR, e.g. the helper class could be consumed directly by the external application and the external application can use the applet map to iterate thru the applets and create the instances of the helper class (using the GetPModel method of the applet instance OR just the applet name).
 
-Read the [Thoughts](#thoughts) section below to learn more about possible deployment options in the future. 
-
-### Form Applet PR
+#### Form Applet PR
 * Overrides BindData, BindEvents, and ShowUI, and does not call the methods of superclasses (commented out)
 * Hides the applet's div. It would be better to remove; however PM still has some dependences on DOM, so for now, it remains. Actually, to hide the server-rendered HTML as soon as possible, the `Init` method of the View Presentation Model could be used, as it is the first "official" point to inject our code. Another option is modifying the [Siebel Web Templates](#modifying-the-siebel-templates).
 * Initializes the instance of N19Helper in the Init method.
@@ -81,7 +82,7 @@ if (typeof (SiebelAppFacade.NexusDefaultFormAppletPR) === "undefined") {
 ```
 The List Applet Default PR is nearly the same; however, at the moment of writing, for List Applet we still need to call all methods of superclass; otherwise there are issues with setting the control values. One of the observed behaviors when the methods of the superclass were not called: trying to set the invalid value for the control based on the bounded pick list, the procedure returned `true`, but the value was not set. 
 
-### View PR
+#### View PR
 * Overrides BindData, BindEvents, and ShowUI, and does not call the methods of superclasses (commented out)
 * Hides everything inside `_sweview` 
 * Injects the external application that manipulates with Siebel Data using the instances of N19Helpers (not shown in the piece of the code below)
@@ -147,15 +148,10 @@ Sometimes the Siebel server-side rendered HTML could appear for a short time whi
 </div>
 ```
 
-In also give minor performance improvement for view loading.
+It also gives minor performance improvements for View loading.
 
 It works for applets and views templates, just take care where to put your web application to have it displayed:
 * View: _sweview > unnamed div > _svf0 > unnamed div > hidden div
 * List and Form applets: S_A[X] >  s_S_A[X]_div > hidden div
-
-## Thoughts
-Please take into the account that the approach described below is not the only way to initialize the instances of the helper class, e.g. the created instance of the class could be placed into another scope, not in the SiebelAppFacade.
-
-Also, the initialization of the instance could be done without PR, e.g. the helper class could be consumed directly by the external application and the external application can use the applet map to iterate thru the applets and create the instances of the helper class (using the GetPModel method of the applet instance OR just the applet name). However, the benefit of using the form applets PR is an ability to do not call the superclass' methods that gives little performance benefit. 
 
 ### [Home](Home)
