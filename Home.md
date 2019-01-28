@@ -8,7 +8,7 @@ This wiki describes the Nexus19 v.1.1.0 classes, their methods, how to use and l
 ## [Quick Start Examples](Quick-Start-Examples)
 
 ## Usage
-* ##### [Creating a Nexus19 instance](Form-and-View-PRs)
+* ##### [Creating a Nexus19 instance](Creating-a-Nexus19-instance)
 * ##### [Applets and Controls in Nexus](Applets and Controls in Nexus)
      * [Localization and Internationalization](Internalization)
 * ##### [Listening to Siebel Presentation Model state changes](Approaches for getting the siebel presentation model)
