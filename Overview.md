@@ -1,7 +1,7 @@
 ### [Home](Home)
 
 # What is Nexus19
-Nexus'19 is a JavaScript library that wraps the Siebel Open UI Presentation Model layer and exposes the necessary methods that allows building UI for Siebel using modern Javascript frameworks like React, Angular or Vue.js. We called this open-source project Nexus'19, named after the [Nexus project](https://www.infoworld.com/article/2671044/applications/will-nexus-save-siebel-.html) Siebel Systems worked on back in 2003.
+Nexus19 is a JavaScript library that wraps the Siebel Open UI Presentation Model layer and exposes the necessary methods that allows building UI for Siebel using modern Javascript frameworks like React, Angular or Vue.js. We called this open-source project Nexus19, named after the [Nexus project](https://www.infoworld.com/article/2671044/applications/will-nexus-save-siebel-.html) Siebel Systems worked on back in 2003.
 
 # Sample video
 [This video](https://www.youtube.com/watch?v=P6EAtZ0CN7k) shows HLS Case Form Applet rendered with VUE.JS instead of jQuery. On the top of the view the regular HLS Case List Applet. 
