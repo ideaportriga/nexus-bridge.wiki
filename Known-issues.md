@@ -8,7 +8,7 @@
   * For list applets, we have to keep all PR methods.
   * When all methods are skipped, the controls are not set. As the leave field code calls the update method of the business component, and it reads the value from the control. 
 * The Siebel PRs still works when used with Nexus19; however, it is not visible. There are some plans in mind to get rid of jQueryUI/PR as much as possible, maybe even skipping loading the jQueryUI files.
-* We plan to publish a library as npm package, so a custom application could include the Nexus19 library using the standard web development approach. The *explicit* injection into the `SiebelAppFacade` will be removed from the main class, and to keep the backward compatibility, this injection could be done by separate class.
 * Opening a popup applet on top of another popup applet is not supported now (e.g., when a new record is created thru popup applet on the pick applet).
+* We plan to publish a library as npm package, so a custom application could include the Nexus19 library using the standard web development approach. The *explicit* injection into the `SiebelAppFacade` will be removed from the main class, and to keep the backward compatibility, this injection could be done by separate class.
 
 ### [Home](Home)
