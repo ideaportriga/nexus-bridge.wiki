@@ -16,7 +16,7 @@ This wiki describes the Nexus19 v.1.1.0 classes, their methods, how to use and l
 * ##### [Applets and Controls in Nexus](Applets and Controls in Nexus)
      * [Localization and Internationalization](Localization-and-Internationalization)
 * ##### [Listening to Siebel Presentation Model state changes](Listening-to-Siebel-Presentation-Model-state-changes)
-* ##### [Nexus19 Siebel Business Service](n19-bs)
+* ##### [Nexus19 Siebel Business Service](Nexus19-Siebel-Business-Service)
 ## Classes
 * ##### [Class Hierarchy Diagram](Nexus19-Classes)
 * ##### [N19baseApplet](N19baseApplet-Class)
