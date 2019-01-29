@@ -23,5 +23,5 @@ This wiki describes the Nexus19 v.1.1.0 classes, their methods, how to use and l
      * [Methods for Query](methods-for-query)
 * ##### [main](main-class)
 * ##### [N19popupApplet and N19popupController](N19popupApplet and N19popupController)
-## [Oracle Support(expected)](oracle)
+## [Oracle Support(expected)](oracle-support)
 ## [Known Issues and Possible Improvements](Known issues)
