@@ -2,7 +2,7 @@ This wiki describes the Nexus19 v.1.1.0 classes, their methods, how to use and l
 
 ## Overview
 * ##### [What is Nexus19](overview#what-is-nexus19)
-* ##### [Features](overview#features)
+* ##### [Features](Features)
 
 ## Setup
 * ##### [Setup Nexus19](Setup Nexus19)
