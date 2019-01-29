@@ -32,4 +32,6 @@ This section describes some prominent attributes of the control:
 * `readOnly`. Dynamic.
 * `maxSize` and `maxChars`. Static. The `maxChars` always return 0, so it was *removed* from the `getControls` output. The `maxSize` is useful for the text fields to know how many characters the user can enter for this field.
 
+## When use getStaticLOV or getDynamicLOV
+
 ### [Home](Home)
