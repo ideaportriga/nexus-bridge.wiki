@@ -1,3 +1,5 @@
+### [Home](Home)
+
 Nexus19 library exposes following Siebel features:
 
 * Creates a list of available controls with their static and dynamic properties, e.g., Name, Label, ReadOnly, Required, etc. 
@@ -8,3 +10,5 @@ Nexus19 library exposes following Siebel features:
 * Supports LOVs, including static, hierarchical, based on a search specification or a state model.
 * Supports editing MVG fields (using the non-UI instantiation of the shuttle applet). 
 * Supports picking of a record (using the not-UI instantiation of the pick applet).
+
+### [Home](Home)
