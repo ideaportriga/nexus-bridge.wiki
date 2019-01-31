@@ -3,6 +3,7 @@ This wiki describes the Nexus19 v.1.1.0 classes, their methods, how to use and l
 ## Overview
 * ##### [What is Nexus19](overview#what-is-nexus19)
 * ##### [Features](Features)
+* ##### [License](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/LICENSE)
 
 ## Setup
 * ##### [Setup Nexus19](Setup Nexus19)
