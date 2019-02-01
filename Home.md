@@ -5,7 +5,7 @@ This wiki describes the Nexus19 v.1.1.0 classes, their methods, how to use and l
 * ##### [Features](Features)
 * ##### [Safe Harbor Statement](Safe Harbor Statement)
 * ##### [License(MIT)](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/LICENSE)
-* #### [Contributing](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/CONTRIBUTING)
+* ##### [Contributing](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/CONTRIBUTING)
 
 ## Setup
 * ##### [Setup Nexus19](Setup Nexus19)
