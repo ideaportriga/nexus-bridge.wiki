@@ -29,7 +29,7 @@ This section describes some prominent attributes of the control:
 * `boundedPick` - it is a little bit confusing, but most of the Siebel controls have the value of this property - `true`. Therefore to identify if the control has associated dynamic picklist (it means the available values could be different depending on the record) we need to check the control UI type - JComboBox, Pick, or Mvg. Static. For controls with the associated dynamic pick, the `getDynamicLOV` method should be called whenever the values need to be displayed for selection. 
 * `isPostChanges` - true when the underlying field has the Immediate Post Changes attribute. Static. When the control that has the value of this property is true is updated, the Presentation Model could be changed, and the external application should consume it again. 
 * `fieldName`. Static.
-* `readOnly`. Dynamic.
+* `readonly`. Dynamic. It is doubled also as `readOnly`, but it will be removed, so safer to use `readonly`.
 * `maxSize` and `maxChars`. Static. The `maxChars` always return 0, so it was *removed* from the `getControls` output. The `maxSize` is useful for the text fields to know how many characters the user can enter for this field.
 
 ### When use getStaticLOV and getDynamicLOV
