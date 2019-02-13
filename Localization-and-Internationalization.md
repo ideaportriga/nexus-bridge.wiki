@@ -14,4 +14,19 @@ There are some differences how Siebel represents and store the some data types, 
 
 ## Conversion
 
-### Boolean values
+### Getters
+
+* getMVF - only primary is converted, as it is not aware of the controls names, but just of the fields. It could be a gap that needs to be closed later.
+* getControlsRecordSet - does conversion.
+* getCurrentRecordModel - does conversion.
+* getCurrentRecord - not yet, maybe it should?
+* getRecordSet - not yet, maybe it should? 
+* getRawRecordSet - not yet, maybe it should? 
+
+### Setters
+
+* setControlValue - does conversion.
+
+#### Boolean values
+
+The Boolean value are presented in Siebel as **Y** and **N**, sometimes NULL. When the Boolean field exposed as a checkbox control, the user could set the value only to **Y** or **N**; in the same time if value of the field is NULL, for the user it looks the same **N**. We will keep this logic for now, while converting the values from Siebel representation to JS and back.
