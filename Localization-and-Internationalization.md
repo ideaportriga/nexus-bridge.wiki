@@ -16,12 +16,12 @@ There are some differences how Siebel represents and store the some data types, 
 
 ### Getters
 
-* getMVF - only primary is converted, as it is not aware of the controls names, but just of the fields. It could be a gap that needs to be closed later.
-* getControlsRecordSet - does conversion.
-* getCurrentRecordModel - does conversion.
-* getCurrentRecord - not yet, maybe it should?
-* getRecordSet - not yet, maybe it should? 
-* getRawRecordSet - not yet, maybe it should? 
+* `getMVF` - only primary is converted, as it is not aware of the controls names, but just of the fields. It could be a gap that needs to be closed later.
+* `getControlsRecordSet` - does conversion.
+* `getCurrentRecordModel` - does conversion.
+* `getCurrentRecord` - not yet, maybe it should?
+* `getRecordSet` - not yet, maybe it should? 
+* `getRawRecordSet` - not yet, maybe it should? 
 
 ### Setters
 
