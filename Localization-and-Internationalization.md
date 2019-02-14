@@ -25,8 +25,14 @@ There are some differences how Siebel represents and store the some data types, 
 
 ### Setters
 
-* setControlValue - does conversion.
+* `setControlValue` - does conversion.
 
 #### Boolean values
 
 The Boolean value are presented in Siebel as **Y** and **N**, sometimes NULL. When the Boolean field exposed as a checkbox control, the user could set the value only to **Y** or **N**; in the same time if value of the field is NULL, for the user it looks the same **N**. We will keep this logic for now, while converting the values from Siebel representation to JS and back.
+
+#### Date and DateTime values
+
+* Date and DateTime conversion is done conditionally if the instance of the Nexus class was created with the `convertDates` setting.
+* We don't care about UTC values, as both record sets, raw and formatted, contains the values in the user's timezone. 
+* If the control has specified Displayed Format, e.g. `Date TimeNoSec`, it doesn't apply to the raw set. 
