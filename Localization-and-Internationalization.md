@@ -33,7 +33,7 @@ The Boolean value are presented in Siebel as **Y** and **N**, sometimes NULL. Wh
 
 #### Date and DateTime values
 
-* Nexus does not include any additional libraries that could help with date and datetime conversion. The external application could always get the raw/formatted values and the displayed format checking the displayedFormat property of the control.
+* Nexus does not include any additional libraries that could help with date and datetime conversion. The external application could get the raw/formatted values and the displayed format checking the displayedFormat property of the control. Nexus does the dates and datetimes conversion, when the `convertDates` key of the `settings` object was `true` on the class instantiation. 
 * We don't care about UTC values, as both record sets, raw and formatted, contains the values in the user's timezone. 
 * If the control has specified Displayed Format, e.g. `Date TimeNoSec`, it affects the formatted record set of the list applet. For the form applet both record sets, formatted and raw, contain raw values.
 * Current Nexus will not convert date time value for query criteria. 
