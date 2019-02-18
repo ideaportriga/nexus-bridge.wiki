@@ -25,7 +25,7 @@ The generic methods are mainly used to get the state of the Presentation Model, 
   * 0 - No records displayed
   * 1 - Record is being created
   * 2 - Record is being edited
-  * 3 - Is in query mode. The `id` key in the `controls` object stores the `row id` of the record that was selected before entering the query mode.
+  * 3 - Is in query mode. The `id` key in the `controls` object stores the `row id` of the record that was selected before entering the query mode (REMOVED).
   * 4 - Record is displayed
   * 5 - Record is read-only
 The input parameters are modified by reference, it does not match the good practices, but it seems it is performance wise when the objects are directly bound to UI.
