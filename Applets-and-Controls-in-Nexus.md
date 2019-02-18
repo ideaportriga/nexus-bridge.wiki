@@ -31,7 +31,7 @@ This section describes some prominent attributes of the control:
 * `fieldName`. Static.
 * `readonly`. Dynamic. It is doubled also as `readOnly`, but it will be removed, so safer to use `readonly`. Respect the value of this property, and don't try to update the value of `readonly` control; it will not work.
 * `maxSize` and `maxChars`. Static. The `maxChars` always return 0, so it was *removed* from the `getControls` output. The `maxSize` is useful for the text fields to know how many characters the user can enter for this field.
-* `displayFormat`. Static. Has values only if the `Display Format` property of the control/list column is specified in the Siebel Tools. E.g. if the value in the Siebel Tools is `Date TimeNoSec`, the `displayFormat` could be `DD/MM/YYYY HH:mm` (depending on the used locale).
+* `displayFormat`. Static. Checks the `Display Format` property of the control/list column is specified in the Siebel Tools; and when this property is not specified and the control is displaying date or datetime value, the locale format is taken. E.g. if the value in the Siebel Tools is `Date TimeNoSec`, the `displayFormat` could be `DD/MM/YYYY HH:mm` (depending on the used locale).
 
 ### When use getStaticLOV and getDynamicLOV
 * use `getStaticLOV` when the control's `staticPick` is true
