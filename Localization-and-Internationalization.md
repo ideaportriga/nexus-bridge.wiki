@@ -3,8 +3,8 @@
 * **Date Formats** - the `setControlValue` method accepts the dates as formatted values.
 * Decimal Separator
 * Currency
-* First day of week. `SiebelApp.S_App.LocaleObject.GetWeekStartDay()`; 0 means Sunday, and 1 means Monday.
-* Months and weekdays translated
+* **First day of week**. `SiebelApp.S_App.LocaleObject.GetWeekStartDay()`; 0 means Sunday, and 1 means Monday.
+* **Months and weekdays translated**
 * UTC offset and current time zone
 * CKEDITOR control
 
