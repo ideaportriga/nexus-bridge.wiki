@@ -21,8 +21,6 @@ The current solution was tested with pick applets and shuttle applets. The teste
 
 Currently, the pure association applet is not tested with the current solution (v.1.1.0). Also, the quite rare situation when the popup applet is opened on the top of another applet (e.g., when a new record is created in the opened pick applet). This functionality is planned to be implemented in the next versions. 
 
-Also the ability to support the opening a popup applet on the top of another already popup applet could bring us to some changes in the signature of the methods.
-
 ## Methods
 
 ### Popup Applet Class (n19popupApplet)
@@ -96,7 +94,7 @@ The example above and more examples with the shuttle applet could be found in th
 Disclaimer: please take into the account that the [sample PR](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/PUBLIC/HLSCaseFormAppletPR.js) is just an example, and it doesn't implement the best approach for the implementation. Many things are skipped to keep the example simpler.
 
 ### Closing the Popup Applet
-Please take into the account that when the popup applet is instantinated, the external application becomes responsible for closing the popup applet.
+Please take into the account that when the popup applet is instantiated, the external application becomes responsible for closing the popup applet.
 The popup could be implicitly or explicitly closed:
 * When the external application explicitly "closes: the instantiated popup applet. It is safer to do before any server involved actions, e.g. the committing the parent record; otherwise, the server could be confused and return the error. 
 * When the external application explicitly "opens" another popup applet.
