@@ -60,7 +60,7 @@ None of the methods are supposed to be called from the external application. The
 * `GetPopupApplet(appletName)`. Static method. The input parameter is the Siebel Tools applet name. The method returns the instance of the Siebel applet.
 * `IsPopupOpen()`. Static method. It checks if there is already instantiated popup applet, it seems we will not need this method after coming refactoring.
 * `processNewPopup()`. The function that overrides the Siebel function to skip the popup applet displaying.
-* `ReInitPopup()`. Static method. This method restores the calling the original ProcessNewPopup function.
+* `ReInitPopup()` and `reInitPopup()`. Static and class's methods. These methods restores the calling the original ProcessNewPopup function. Probably in the next version the static method will be removed.
 
 ### Simple Example with Pick Applet
 
