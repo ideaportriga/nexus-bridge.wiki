@@ -30,7 +30,7 @@ This section describes only the popup specific methods, in addition to the metho
 #### Public Methods
 * `addRecords(cb)` returns Boolean. Adds a record positioned in the association applet into the MVG applet. The name is confusing as for now only one record could be added per one call; however, it is used because of the same name used in the Siebel Tools.
 * `addAllRecords(cb)` returns Boolean. Adds all record displayed in the association applet into the MVG applet. 
-* `deleteRecords(cb)` returns Boolean. Deletes a record positioned in the MVG applet. The name is confusing as for now only one record could be deleted per one call; however, it is used because of the same name used in the Siebel Tools.
+* `deleteRecords(cb)` returns Boolean. Deletes a record positioned in the MVG applet. The name is confusing as for now only one record could be deleted per one call; however, it is used because of the same name used in the Siebel Tools. *Note: the method is not able to delete the primary in visibility MVG, and displays the error message.*
 * `pickRecord()` return Boolean. Picks the record positioned in the pick applet and closes the pick applet. 
 
 
