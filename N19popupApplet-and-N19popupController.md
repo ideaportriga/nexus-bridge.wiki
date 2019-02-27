@@ -95,6 +95,16 @@ The example above and more examples with the shuttle applet could be found in th
 
 Disclaimer: please take into the account that the [sample PR](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/PUBLIC/HLSCaseFormAppletPR.js) is just an example, and it doesn't implement the best approach for the implementation. Many things are skipped to keep the example simpler.
 
+### Simple Example with Association Applet
+```js
+nexus.openAssocApplet((obj)=>{
+  console.log(`${obj.appletName} opened`);
+  const assoc = obj.popupAppletN19;
+  assoc.queryByIdSync('8SIA-78SPE');
+  assoc.invokeMethod('AddRecord');
+});
+```
+
 ### Closing the Popup Applet
 Please take into the account that when the popup applet is instantiated, the external application becomes responsible for closing the popup applet.
 The popup could be implicitly or explicitly closed:
