@@ -96,6 +96,8 @@ The example above and more examples with the shuttle applet could be found in th
 Disclaimer: please take into the account that the [sample PR](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/PUBLIC/HLSCaseFormAppletPR.js) is just an example, and it doesn't implement the best approach for the implementation. Many things are skipped to keep the example simpler.
 
 ### Simple Example with Association Applet
+For child applet in M:M relationship context, the `NewMethod` displays the association applet, and the `CreateRecord` creates a new record that will be associated on commit. There is a simple example of association the record using the standalone association applet.
+
 ```js
 nexus.openAssocApplet((obj)=>{
   console.log(`${obj.appletName} opened`);
@@ -104,6 +106,8 @@ nexus.openAssocApplet((obj)=>{
   assoc.invokeMethod('AddRecord');
 });
 ```
+
+This is just an example, it does not check if the record in found in the association applet or if the record is already associated. If the record is associated, the `The selected record has already been added to the list. Please add another record or close the pop-up list and continue. (SBL-DAT-00357)` error message is displayed.
 
 ### Closing the Popup Applet
 Please take into the account that when the popup applet is instantiated, the external application becomes responsible for closing the popup applet.
