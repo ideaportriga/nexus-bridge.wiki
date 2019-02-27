@@ -34,7 +34,6 @@ This section describes only the popup specific methods, in addition to the metho
 * `deleteAllRecords(cb)` returns Boolean. Deletes all records in the MVG applet. *Note: the method is not able to delete the primary in visibility MVG, and still returns the `true` value.*
 * `pickRecord()` return Boolean. Picks the record positioned in the pick applet and closes the pick applet. 
 
-
 ### Popup Controller Class (n19popupController)
 
 This class is a singleton, and the instance is responsible for:
@@ -57,13 +56,13 @@ None of the methods are supposed to be called from the external application. The
   * `popupAppletN19` - the instance of the popup applet class (n19popupApplet) for the instantiated MVG or pick applet.
   * `assocAppletN19` - this property is optional, and exist only for the shuttle applet - the instance of popup applet class (n19popupApplet) for the instantiated association applet.
 
-* `showPopupApplet(hide, cb, pm)` returns the same Promise `{appeletName, popupAppletN19}`.
+* `_openAssocApplet(newRecordFunc, cb)` returns the same Promise as above `{appeletName, popupAppletN19}`.
 
 #### Private Methods
 * `GetPopupApplet(appletName)`. Static method. The input parameter is the Siebel Tools applet name. The method returns the instance of the Siebel applet.
 * `IsPopupOpen()`. Static method. It checks if there is already instantiated popup applet, it seems we will not need this method after coming refactoring.
 * `processNewPopup()`. The function that overrides the Siebel function to skip the popup applet displaying.
-* `ReInitPopup()` and `reInitPopup()`. Static and class's methods. These methods restores the calling the original ProcessNewPopup function. Probably in the next version the static method will be removed.
+* `ReInitPopup()` and `reInitPopup()`. Static and class's methods. These methods restores the calling the original ProcessNewPopup function. One of these methods should be called if the user navigates to the standard Siebel view from custom view. Otherwise there is a chance that the popup applets will not be displayed. Probably in the next version the static method will be removed.
 
 ### Simple Example with Pick Applet
 
