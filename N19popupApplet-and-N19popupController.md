@@ -47,7 +47,7 @@ None of the methods are supposed to be called from the external application. The
 #### Public Methods
 * `canOpenPopup()` returns Boolean. Checks if the instantiation of the popup applet is in progress. 
 * `closePopupApplet(applet)`. The input parameter is the instance of the applet. It is used internally to close the previously instantiated popup applet if another popup applet needs to be instantiated. Also could be called externally from the instance of the main class.
-* `showPopupApplet(hide, cb, pm)` return Promise when the `hide` input parameter is true. This method instantiates the popup applet. This method should not be called by the external application directly; the external application calls the `showPickApplet` or `showMvgApplet` methods of the main class. Depending on the value of the `hide` parameter takes the Siebel flow to the path when the popup applet is displayed (Siebel original) or when the popup applet is not displayed (custom). The input parameters:
+* `showPopupApplet(hide, cb, pm)` returns Promise when the `hide` input parameter is true. This method instantiates the popup applet. This method should not be called by the external application directly; the external application calls the `showPickApplet` or `showMvgApplet` methods of the main class. Depending on the value of the `hide` parameter takes the Siebel flow to the path when the popup applet is displayed (Siebel original) or when the popup applet is not displayed (custom). The input parameters:
   * `hide` - optional boolean parameter. If the value is true, the popup applet will not be displayed and the procedure returns the promise (see below).
   * `cb` - optional parameter, the function to be executed when a popup applet is instantiated and the promise is resolved. The function will be executed only when the `hide` input parameter is true.
   * `pm` - the presentation model of the underlying applet (form or list) 
@@ -56,6 +56,8 @@ None of the methods are supposed to be called from the external application. The
   * `appletName` - the Siebel Tools name of the instantiated applet.
   * `popupAppletN19` - the instance of the popup applet class (n19popupApplet) for the instantiated MVG or pick applet.
   * `assocAppletN19` - this property is optional, and exist only for the shuttle applet - the instance of popup applet class (n19popupApplet) for the instantiated association applet.
+
+* `showPopupApplet(hide, cb, pm)` returns the same Promise `{appeletName, popupAppletN19}`.
 
 #### Private Methods
 * `GetPopupApplet(appletName)`. Static method. The input parameter is the Siebel Tools applet name. The method returns the instance of the Siebel applet.
