@@ -3,12 +3,12 @@
 ## Standard and Popup Applets
 The Nexus19 distinguishes the two main types of the Siebel applets:
 * Standard or regular applet - the applets displayed on the Siebel view, currently supported form and list applets (see below). From the Nexus's point of view, the difference between them is minimal, and they could be managed by the same class. 
-* Popup applets - currently supported pick and shuttle applets. As standard applets mentioned above could be the form or the list applets, however most of the popup applets expected to be the list applets.
+* Popup applets - currently supports pick and shuttle applets. As standard applets mentioned above could be the form or the list applets, however most of the popup applets expected to be the list applets.
 
 ## Form and List Applets
 The difference between the **list** and **form** applets from the Nexus19 point of view:
 * In sample Nexus Default List Applet PR we still have to call the methods of the superclass, ShowUI, BindEvents, and BindData.
-* Open UI is not aware of the required controls (list columns) on the list applet. For the form applet, we cam get the required properties from server rendered HTML in the constructor of the helper class. For now, the required property cannot be found in the Presentation Model. There is the presentation model property `RequiredControl`, but it always has empty value. Oracle advised us to use `pm.ExecuteMethod("IsRequired", control.GetName())`, however it does not work in 16.19/18.11, and still uses the always empty `RequiredControl` PM property. Oracle said the `IsRequired` is a candidate for documentation, so hopefully it will work soon and also correctly indicate the conditionally required controls. The temporary workaround that for the list applet we could get the required controls from the definition of the business component in the Siebel Tools using the Siebel REST API, however it does not give us the conditionally required controls.
+* Open UI is not aware of the required controls (list columns) on the list applet. For the form applet, we can get the required properties from server rendered HTML in the constructor of the helper class. For now, the required property cannot be found in the Presentation Model. There is the presentation model property `RequiredControl`, but it always has empty value. Oracle advised us to use `pm.ExecuteMethod("IsRequired", control.GetName())`, however it does not work in 16.19/18.11, and still uses the always empty `RequiredControl` PM property. Oracle said the `IsRequired` is a candidate for documentation, so hopefully it will work soon and also correctly indicate the conditionally required controls. The temporary workaround that for the list applet we could get the required controls from the definition of the business component in the Siebel Tools using the Siebel REST API, however it does not give us the conditionally required controls.
 * Some methods make sense only for the list applets, e.g., GotoNextSet, GotoPreviousSet, PositionOnRow. 
 * There are some other minor distinctions that sometimes could make the difference:
   * From our current observation, the `getRecordSet` method for the form applets returns the also the `Id` even if this field is not exposed on the applet web template.
@@ -16,7 +16,7 @@ The difference between the **list** and **form** applets from the Nexus19 point 
 
 ## Main Control Attributes
 When we are talking about controls' attributes, we could distinguish the two main types:
-* Static Attributes. It means the value never changed during application lifecycle. So these attributes could be retrieved and cached on the application start.
+* Static Attributes. It means the value never changed during application life-cycle. So these attributes could be retrieved and cached on the application start.
 * Dynamic Attributes. The value could be changed because of the current context. There is only one dynamic property in the list below - `readOnly`.
 
 This section describes some prominent attributes of the control: 
@@ -26,7 +26,7 @@ This section describes some prominent attributes of the control:
 * `required` - see above about explanation about finding the required properties. Should be Dynamic, but is Static (see above to read more explanations about the `required` attribute)
 * `staticPick` - true when the control has an associated static picklist, it means the available values are never changed. Static. The output of the `getControls` method, for now, has two different control's properties (`staticLOV` and `lovs`) that return the available values in two different formats.
 * `pickApplet` contains the name of the PickList associated to the Business Component Field for the static and dynamic picklists based on the LOV; if picklist is based on another business component, the returned value is empty. So it is not related to the Pick Applet property of the control in the Siebel Tools. *Removed* as it is not needed for the external application, and could be confusing. Static. 
-* `boundedPick` - it is a little bit confusing, but most of the Siebel controls have the value of this property - `true`. Therefore to identify if the control has associated dynamic picklist (it means the available values could be different depending on the record) we need to check the control UI type - JComboBox, Pick, or Mvg. Static. For controls with the associated dynamic pick, the `getDynamicLOV` method should be called whenever the values need to be displayed for selection. 
+* `boundedPick` - it is a bit confusing, but most of the Siebel controls have the value of this property - `true`. Therefore to identify if the control has associated dynamic picklist (it means the available values could be different depending on the record) we need to check the control UI type - JComboBox, Pick, or MVG. Static. For controls with the associated dynamic pick, the `getDynamicLOV` method should be called whenever the values need to be displayed for selection. 
 * `isPostChanges` - true when the underlying field has the Immediate Post Changes attribute. Static. When the control that has the value of this property is true is updated, the Presentation Model could be changed, and the external application should consume it again. 
 * `fieldName`. Static.
 * `readonly`. Dynamic. It is doubled also as `readOnly`, but it will be removed, so safer to use `readonly`. Respect the value of this property, and don't try to update the value of `readonly` control; it will not work.
