@@ -88,6 +88,9 @@ if (typeof (SiebelAppFacade.NexusDefaultFormAppletPR) === "undefined") {
 The List Applet Default PR is nearly the same; however, at the moment of writing, for List Applet we still need to call all methods of superclass; otherwise there are issues with setting the control values. One of the observed behaviors when the methods of the superclass were not called: trying to set the invalid value for the control based on the bounded pick list, the procedure returned `true`, but the value was not set. 
 
 #### View PR
+You don't need to deploy the separate PR for each applet, you can use the `GetAppletMap` method to iterate over the applets and create the instances of the `Nexus19` class.
+
+The view PR example below:
 * Overrides BindData, BindEvents, and ShowUI, and does not call the methods of superclasses (commented out)
 * Hides everything inside `_sweview`
 * Injects the external application that manipulates with Siebel Data using the instances of N19Helpers (not shown in the piece of the code below)
@@ -136,14 +139,16 @@ if (typeof (SiebelAppFacade.ServiceRequestDetailViewPR) === "undefined") {
 }
 ```
 
-The initialized instances of the `N19Helper` class could be iterated in the following way:
-
+The external application can use the following code to create the instance of Nexus19 class:
 ```js
-const appletmap = SiebelApp.S_App.GetActiveView().GetAppletMap();
-for (let applet in appletmap) {
-  console.log(SiebelAppFacade.N19[appletmap[applet].GetName()]);
-}
+  const appletmap = SiebelApp.S_App.GetActiveView().GetAppletMap();
+  for (const applet in appletmap) {
+    const appletName = appletmap[applet].GetName();
+    SiebelAppFacade.N19[appletName] = new SiebelAppFacade.N19Helper({ appletName, convertDates: true });
+  }
 ```
+
+As is written above, the created instances of the Nexus19 is not necessarily needed to be stored in `SiebelAppFacade`.
 
 ## Modifying the Siebel Templates
 Sometimes the Siebel server-side rendered HTML could appear for a short time while loading the view. Therefore you could consider the modifying and deploying the custom web-templates for your Nexus views and applets, just wrap the existing web template with the hidden div:
