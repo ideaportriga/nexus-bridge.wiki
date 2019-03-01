@@ -9,6 +9,8 @@ The class definition is stored in `SiebelAppFacade.N19Helper`, thus the new inst
 1. using the applet name: `new SiebelAppFacade.N19Helper({appletName: 'HLS Case List Applet'})`
 2. or using the instance of the applet's Presentation Model: `new SiebelAppFacade.N19Helper({pm})`
 
+Pay attention that there is also [an optional `convertDates` parameter](./Localization-and-Internationalization#date-and-datetime-values)
+
 Each applet configured on the Siebel View can be represented by the separate instance of the N19Helper class.
 
 The Nexus19 instances are not independent. Standard Siebel functionality is also triggered when you're manipulating Nexus19 instances. For example, when one Nexus19 instance is in the process of creating a new record, manipulating the another instance could cause the implicit write record of the first instance.
