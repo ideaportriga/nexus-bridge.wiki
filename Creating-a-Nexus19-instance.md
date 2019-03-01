@@ -1,7 +1,8 @@
 ### [Home](Home)
 
 We will describe several options how to create an instance of the Nexus19 helper class.
-<br>Make sure that Nexus19 library is loaded and available for application as described in [Nexus19 Setup](Setup Nexus19).
+
+Make sure that Nexus19 library is loaded and available for application as described in [Nexus19 Setup](Setup Nexus19).
 
 ## Create a new instance of the Nexus19
 The class definition is stored in `SiebelAppFacade.N19Helper`, thus the new instance of the Nexus19 could be created:
@@ -20,7 +21,7 @@ Also, the initialization of the instance could be done without PR, e.g. the help
 
 #### Form Applet PR
 * Overrides BindData, BindEvents, and ShowUI, and does not call the methods of superclasses (commented out)
-* Hides the applet's div. It would be better to remove; however PM still has some dependences on DOM, so for now, it remains. Actually, to hide the server-rendered HTML as soon as possible, the `Init` method of the View Presentation Model could be used, as it is the first "official" point to inject our code. Another option is modifying the [Siebel Web Templates](#modifying-the-siebel-templates).
+* Hides the applet's div. It would be better to remove; however PM still has some dependencies on DOM, so for now, it remains. Actually, to hide the server-rendered HTML as soon as possible, the `Init` method of the View Presentation Model could be used, as it is the first "official" point to inject our code. Another option is modifying the [Siebel Web Templates](#modifying-the-siebel-templates).
 * Initializes the instance of N19Helper in the Init method.
 
 [NexusDefaultFormAppletPR.js](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/PUBLIC/NexusDefaultFormAppletPR.js)
@@ -106,16 +107,17 @@ if (typeof (SiebelAppFacade.ServiceRequestDetailViewPR) === "undefined") {
         }
 
         ServiceRequestDetailViewPR.prototype.ShowUI = function () {
-          //SiebelAppFacade.ServiceRequestDetailViewPR.superclass.ShowUI.apply(this, arguments);
+          // SiebelAppFacade.ServiceRequestDetailViewPR.superclass.ShowUI.apply(this, arguments);
           document.querySelector('#_sweview > div').style.display = 'none';
+          document.getElementById('_sweview').title = ''; // to remove tooltop
         }
 
         ServiceRequestDetailViewPR.prototype.BindData = function (bRefresh) {
-          //SiebelAppFacade.ServiceRequestDetailViewPR.superclass.BindData.apply(this, arguments);
+          // SiebelAppFacade.ServiceRequestDetailViewPR.superclass.BindData.apply(this, arguments);
         }
 
         ServiceRequestDetailViewPR.prototype.BindEvents = function () {
-          //SiebelAppFacade.ServiceRequestDetailViewPR.superclass.BindEvents.apply(this, arguments);
+          // SiebelAppFacade.ServiceRequestDetailViewPR.superclass.BindEvents.apply(this, arguments);
         }
 
         ServiceRequestDetailViewPR.prototype.EndLife = function () {
@@ -133,8 +135,8 @@ if (typeof (SiebelAppFacade.ServiceRequestDetailViewPR) === "undefined") {
 The initialized instances of the `N19Helper` class could be iterated in the following way:
 
 ```js
-var appletmap = SiebelApp.S_App.GetActiveView().GetAppletMap();
-for (var applet in appletmap) {
+const appletmap = SiebelApp.S_App.GetActiveView().GetAppletMap();
+for (let applet in appletmap) {
   console.log(SiebelAppFacade.N19[appletmap[applet].GetName()]);
 }
 ```
