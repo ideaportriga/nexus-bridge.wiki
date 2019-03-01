@@ -9,7 +9,9 @@ The class definition is stored in `SiebelAppFacade.N19Helper`, thus the new inst
 1. using the applet name: `new SiebelAppFacade.N19Helper({appletName: 'HLS Case List Applet'})`
 2. or using the instance of the applet's Presentation Model: `new SiebelAppFacade.N19Helper({pm})`
 
-Pay attention that there is also [an optional `convertDates` parameter](./Localization-and-Internationalization#date-and-datetime-values)
+*Note:* In future the Nexus19 will be publsihed as an npm package. In the same time, we are planning to remove the injection of the class into `SiebelAppFacade.N19Helper`
+
+Please pay attention to [an optional `convertDates` parameter](./Localization-and-Internationalization#date-and-datetime-values).
 
 Each applet configured on the Siebel View can be represented by the separate instance of the N19Helper class.
 
@@ -18,7 +20,7 @@ The Nexus19 instances are not independent. Standard Siebel functionality is also
 ## Examples
 This section describes a possible approach of how to create an instances of the Nexus19 class.
 It is not the only way. The possibility to skip calling the superclass' methods and use Form Applet PRs gives a little performance benefit.
-Alternatively, the created instance of the class could be placed into another scope, not in the SiebelAppFacade.
+Alternatively, the created instance of the class could be stored just like the variable, not necessary to store it in the SiebelAppFacade.
 Also, the initialization of the instance could be done without PR, e.g. the helper class could be consumed directly by the external application and the external application can use the applet map to iterate thru the applets and create the instances of the helper class (using the GetPModel method of the applet instance OR just the applet name).
 
 #### Form Applet PR
@@ -87,7 +89,7 @@ The List Applet Default PR is nearly the same; however, at the moment of writing
 
 #### View PR
 * Overrides BindData, BindEvents, and ShowUI, and does not call the methods of superclasses (commented out)
-* Hides everything inside `_sweview` 
+* Hides everything inside `_sweview`
 * Injects the external application that manipulates with Siebel Data using the instances of N19Helpers (not shown in the piece of the code below)
 
 ```js
@@ -111,7 +113,7 @@ if (typeof (SiebelAppFacade.ServiceRequestDetailViewPR) === "undefined") {
         ServiceRequestDetailViewPR.prototype.ShowUI = function () {
           // SiebelAppFacade.ServiceRequestDetailViewPR.superclass.ShowUI.apply(this, arguments);
           document.querySelector('#_sweview > div').style.display = 'none';
-          document.getElementById('_sweview').title = ''; // to remove tooltop
+          document.getElementById('_sweview').title = ''; // to remove tooltip
         }
 
         ServiceRequestDetailViewPR.prototype.BindData = function (bRefresh) {
