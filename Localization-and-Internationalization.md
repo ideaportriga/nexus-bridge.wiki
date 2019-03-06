@@ -1,5 +1,5 @@
 * **LOV** - the `setControlValue` method accepts the displayed value.
-* Phone formats
+* **Phone formats**
 * **Date Formats** - the `setControlValue` method accepts the dates as formatted values.
 * Decimal Separator
 * Currency
@@ -37,3 +37,5 @@ The Boolean value are presented in Siebel as **Y** and **N**, sometimes NULL. Wh
 * We don't care about UTC values, as both record sets, raw and formatted, contains the values in the user's timezone. 
 * If the control has specified Displayed Format, e.g. `Date TimeNoSec`, it affects the formatted record set of the list applet. For the form applet both record sets, formatted and raw, contain raw values.
 * Current Nexus will not convert date time value for query criteria. 
+
+#### Phones
