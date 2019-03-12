@@ -37,7 +37,9 @@ This section describes some prominent attributes of the control:
 * `displayFormat`. Static. Checks the `Display Format` property of the control/list column is specified in the Siebel Tools; and when this property is not specified and the control is displaying date or datetime value, the locale format is taken. E.g. if the value in the Siebel Tools is `Date TimeNoSec`, the `displayFormat` could be `DD/MM/YYYY HH:mm` (depending on the used locale).
 
 ### When use getStaticLOV and getDynamicLOV
-* use `getStaticLOV` when the control's `staticPick` is true
-* use `getDynamicLOV` when the control's `uiType` is JComboBox and `staticPick` is false
+* use `getStaticLOV` when the control's `staticPick` is true; also possible to check the value returned by the `isStatic(control)`.
+* use `getDynamicLOV` when the control's `uiType` is JComboBox and `staticPick` is false; also possible to check the value returned by the `isDynamic(control)`.
+
+There is also the `getLOV(controlName)` method that checks the type of the control and calls internally `getStaticLOV` or `getDynamicLOV`
 
 ### [Home](Home)
