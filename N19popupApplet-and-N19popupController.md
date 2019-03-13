@@ -55,6 +55,8 @@ None of the methods are supposed to be called from the external application. The
   * `appletName` - the Siebel Tools name of the instantiated applet.
   * `popupAppletN19` - the instance of the popup applet class (n19popupApplet) for the instantiated MVG or pick applet.
   * `assocAppletN19` - this property is optional, and exist only for the shuttle applet - the instance of popup applet class (n19popupApplet) for the instantiated association applet.
+  * `selectedRecordSet` - the output of the `getControlsRecordSet` for the `mvg` applet.
+  * `availableRecordSet` - the output of the `getControlsRecordSet` for the `assoc` or `mvg` applet. 
 
 * `_openAssocApplet(newRecordFunc, cb)` returns the same Promise as above `{appeletName, popupAppletN19}`.
 
