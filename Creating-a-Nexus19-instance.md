@@ -9,6 +9,8 @@ The class definition is stored in `SiebelAppFacade.N19Helper`, thus the new inst
 1. using the applet name: `new SiebelAppFacade.N19Helper({appletName: 'HLS Case List Applet'})`
 2. or using the instance of the applet's Presentation Model: `new SiebelAppFacade.N19Helper({pm})`
 
+The class also exported as ES6 class: `export default class nexus19`.
+
 *Note:* In future the Nexus19 will be publsihed as an npm package. In the same time, we are planning to remove the injection of the class into `SiebelAppFacade.N19Helper`
 
 Please pay attention to [an optional `convertDates` parameter](./Localization-and-Internationalization#date-and-datetime-values).
