@@ -6,9 +6,10 @@
 
 1. ### [Download](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/-/archive/master/n19helper-master.zip) the Nexus19 library project.
 
-1. ### Add a Nexus19 javascript helper library to your Siebel Application
-    1. Copy the `n19helper-master/dist/N19Helper.js` to your custom scripts Siebel folder e.g. `C:\Siebel\[version]\Client\public\SCRIPTS\siebel\custom\`
-<br>**Note:** *This is a compiled(not minified) Nexus19 class. You can [compile the class ](Compiling-Nexus19-Class) on your own and per your needs*
+1. ### Add the Nexus19 JavaScript library to your Siebel Application
+    1. Copy the `n19helper-master/packages/nexus19/dist/N19Helper.js` to your custom scripts Siebel folder e.g. `C:\Siebel\[version]\Client\public\SCRIPTS\siebel\custom\`
+
+**Note:** *This is a compiled Nexus19 class. However you can [compile the class](Compiling-Nexus19-Class) on your own and per your needs*
     1. Use Siebel Client to add the N19Helper.js reference in Siebel Open UI Manifest as follows:
         - under `Administration - Application > Manifest Files` 
         >- add a new record with: 
@@ -23,7 +24,6 @@
 
        >- add a new record under **Object Expression** with:
        >    <br>**Level:** `1`
-
 
        >- add a new record under **Files** with:
        >    <br>**Name:** `siebel/custom/N19Helper.js`
