@@ -1,6 +1,6 @@
 ### [Home](Home)
 
-Compiling class is **optional** as a compiled Nexus19 class is already available under the `dist` folder. 
+Compiling class is **optional** as a compiled Nexus19 class is already available under the `/packages/nexus19/dist` folder. 
 However if you would like to compile Nexus19 class per your requirements, follow the steps below.
 
 ### Prerequisites
@@ -11,11 +11,20 @@ To compile the project you need `Node.js` to be installed and Nexus 19 project t
 ```bash
 npm install
 ```
+OR
+```bash
+yarn install
+```
 
 #### Build the project
 
 ```bash
 npm run build
 ```
+OR 
+```bash
+yarn build
+```
+
 
 ### [Home](Home)
