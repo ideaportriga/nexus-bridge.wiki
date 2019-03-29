@@ -16,16 +16,12 @@
          * **Name:** `siebel/custom/N19Helper.js`
        
        * under `Administration - Application > Manifest Administration` add a new record under **UI Objects** with: 
-       > **Name:** `PLATFORM INDEPENDENT`
-       > **Usage Type:** `Common`
-       > **Type:** `Application`
-        **Note**: there might be already `PLATFORM INDEPENDENT` record with custom files defined. 
-
-       >- add a new record under **Object Expression** with:
-       >    **Level:** `1`
-
-       >- add a new record under **Files** with:
-       >    **Name:** `siebel/custom/N19Helper.js`
+         * **Name:** `PLATFORM INDEPENDENT`
+         * **Usage Type:** `Common`
+         * **Type:** `Application`
+         **Note**: there might be already `PLATFORM INDEPENDENT` record with custom files defined. In this case you will need to reuse it
+         * add a new record under **Object Expression** with: **Level:** `1`
+         * add a new record under **Files** with: **Name:** `siebel/custom/N19Helper.js`
 
     1. Empty browser cache and hard reload 
     *(e.g. using Chrome: press F12, then right-click a browser Refresh button and press ‘Empty Cache and Hard Reload’)*
