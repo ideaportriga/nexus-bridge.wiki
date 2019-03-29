@@ -8,9 +8,7 @@ This guide will help you to setup the Nexus19 JavaScript library. Local Siebel e
 
 1. ### Add the Nexus19 JavaScript library to your Siebel Application
 
-    1. Copy the `n19helper-master/packages/nexus19/dist/N19Helper.js` to your custom scripts Siebel folder e.g. `C:\Siebel\[version]\Client\public\SCRIPTS\siebel\custom\`.
-
-**Note:** *This is a compiled Nexus19 class. However you can [compile the class](Compiling-Nexus19-Class) on your own and per your needs*
+    1. Copy the `n19helper-master/packages/nexus19/dist/N19Helper.js` to your custom scripts Siebel folder e.g. `C:\Siebel\[version]\Client\public\SCRIPTS\siebel\custom\`. **Note:** *This is a compiled Nexus19 class. However you can [compile the class](Compiling-Nexus19-Class) on your own and per your needs*
 
     1. Use Siebel Client to add the N19Helper.js reference in Siebel Open UI Manifest as follows:
        * under `Administration - Application > Manifest Files` add a new record with: 
