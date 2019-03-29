@@ -1,9 +1,13 @@
-The Siebel development process remains similar, in high level:
-- Configure View and Applets (including having controls added on the Applet Web Template) using the Siebel Tools.
+### [Home](Home)
+
+The Siebel development process remains similar, at a high level:
+- Configure View and Applets (including having controls added on the Applet Web Template) using the Siebel/Web Tools.
 - Create the Siebel Open UI Physical Renderers (PR) for Views/Applets. 
    - [Instantiate Nexus19 helper class](Creating-a-Nexus19-instance) e.g. as part of the PR or using any other option that's valid per your development approach.
    - Controls that are configured on the Applet Web Template are available for Nexus19 thus making the field/value etc. manipulations possible.
-- Build your custom Siebel UI with a help of modern web frameworks. Use the Nexus19 classes to display and manipulate the Siebel data and to honor all the existing Siebel business layer logic. 
+- Build your custom Siebel UI with the help of modern web frameworks. Use the Nexus19 classes to display and manipulate the Siebel data and to honor all the existing Siebel business layer logic. 
 
 ### Best practices
 * Nexus uses the name of the controls as specified in the Siebel Tools, therefore it is better to specify the names of the controls without spaces.
+
+### [Home](Home)
