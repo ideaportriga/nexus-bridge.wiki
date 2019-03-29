@@ -12,15 +12,14 @@
 **Note:** *This is a compiled Nexus19 class. However you can [compile the class](Compiling-Nexus19-Class) on your own and per your needs*
 
     1. Use Siebel Client to add the N19Helper.js reference in Siebel Open UI Manifest as follows:
-       * under `Administration - Application > Manifest Files` 
-         - add a new record with: **Name:** `siebel/custom/N19Helper.js`
+       * under `Administration - Application > Manifest Files` add a new record with: 
+         * **Name:** `siebel/custom/N19Helper.js`
        
-       * under `Administration - Application > Manifest Administration` 
-        (**Note**: there might be already `PLATFORM INDEPENDENT` record with multiple files defined. You need to create a new one specifically for Nexus19 files, as described below)
-       >- add a new record under **UI Objects** with: 
+       * under `Administration - Application > Manifest Administration` add a new record under **UI Objects** with: 
        > **Name:** `PLATFORM INDEPENDENT`
        > **Usage Type:** `Common`
        > **Type:** `Application`
+        **Note**: there might be already `PLATFORM INDEPENDENT` record with custom files defined. 
 
        >- add a new record under **Object Expression** with:
        >    **Level:** `1`
