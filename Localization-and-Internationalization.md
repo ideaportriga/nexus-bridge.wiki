@@ -1,5 +1,5 @@
 * **LOV** - the `setControlValue` method accepts the displayed value.
-* *Phone formats* **Test displaying the extensions numbers**.
+* *Phone formats*. **Test displaying the extensions numbers**.
 * **Date Formats** - the `setControlValue` method accepts the dates as formatted values.
 * Decimal Separator
 * Currency
