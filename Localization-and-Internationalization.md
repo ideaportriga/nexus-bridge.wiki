@@ -7,6 +7,7 @@
 * **Months and weekdays translated**
 * UTC offset and current time zone
 * CKEDITOR control
+* *The scenario when OM is ENU, but the employee's preferred locale is different*
 
 Seems with everything mentioned above the `SiebelApp.S_App.LocaleObject` and `SiebelApp.S_App.LocaleObject.m_spProfilePS` helps, and also `SiebelApp.S_App.LocaleObject.GetData('PreLoadLocale')` that calls the `SWE Locale Service` Business Service and seems returns all localization data available in Open UI.
 
