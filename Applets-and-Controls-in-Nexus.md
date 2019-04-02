@@ -21,7 +21,7 @@ For now, when a Nexus is instantiated for the Siebel Tree Applet, the warning is
 ## Main Control Attributes
 When we are talking about controls' attributes, we could distinguish the two main types:
 * Static Attributes. It means the value never changed during application life-cycle. So these attributes could be retrieved and cached on the application start.
-* Dynamic Attributes. The value could be changed because of the current context. There is only one dynamic property in the list below - `readOnly`.
+* Dynamic Attributes. The value could be changed because of the current context. There is only one dynamic property in the list below - `readonly`. It would be very good to have also the dynamic `required`.
 
 This section describes some prominent attributes of the control: 
 * `name` - as in the Siebel Tools. Static.
