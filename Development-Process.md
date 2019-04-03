@@ -7,7 +7,10 @@ The Siebel development process remains similar, at a high level:
    - Controls that are configured on the Applet Web Template are available for Nexus19 thus making the field/value etc. manipulations possible.
 - Build your custom Siebel UI with the help of modern web frameworks. Use the Nexus19 classes to display and manipulate the Siebel data and to honor all the existing Siebel business layer logic. 
 
-### Best practices
+### Good Practices for Siebel Configuration
 * Nexus uses the name of the controls as specified in the Siebel Tools, therefore it is better to specify the names of the controls without spaces.
+* The applets' controls and list columns that expose the picklists:
+  * `HTML Type` - `Text`, not `Field`
+  * `Runtime` - `Y`
 
 ### [Home](Home)
