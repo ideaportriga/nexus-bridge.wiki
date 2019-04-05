@@ -1,8 +1,8 @@
 * **LOV** - the `setControlValue` method accepts the displayed value.
 * *Phone formats*. **Test displaying the extensions numbers**.
 * **Date Formats** - the `setControlValue` method accepts the dates as formatted values.
-* Decimal Separator
-* Currency
+* Number Decimal/Grouping Separator
+* Currency. Currency Decimal/Grouping Separator
 * **First day of week**. `SiebelApp.S_App.LocaleObject.GetWeekStartDay()`; 0 means Sunday, and 1 means Monday.
 * **Months and weekdays translated**
 * UTC offset and current time zone
