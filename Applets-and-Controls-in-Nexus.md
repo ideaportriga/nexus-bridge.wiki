@@ -13,7 +13,7 @@ The difference between the **list** and **form** applets from the Nexus19 point 
 * There are some other minor distinctions that sometimes could make the difference:
   * From our current observation, the `getRecordSet` method for the form applets returns the also the `Id` even if this field is not exposed on the applet web template.
   * The output of the `getRecordSet` method for the form applets could be accidentally modified, it seems no issue for the list applets. For the output of the `getRawRecordSet` method, it could happen for both - for the form and the list applets.
-  * The `GetRecordSet` method for the form applet returns not formatted values.
+  * The `GetRecordSet` method for the form applet returns not formatted values (form applet returns busComp.GetRecordSet(). list applet returns SiebelApp.S_App.ListApplet.superclass.GetRecordSet.call(this) + applet.GetFormattedFieldValue)
    
 ### Siebel Tree Applets
 For now, when a Nexus is instantiated for the Siebel Tree Applet, the warning is put into the console, and the `isTreeApplet` property is set to `true`. For handling the tree applet beneficial the PM properties - `currentnode` and `root`. Observed that the performance of the Siebel Tree Applet is not good enough, as clicking on the node of different type causes the view reload and several requests to the server (4 in Sample DB on CUT Account Explorer View). So maybe in the case of need to display tree is better and more comfortable to build a custom tree based on the list applet.
