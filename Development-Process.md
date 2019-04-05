@@ -13,6 +13,6 @@ The Siebel development process remains similar, at a high level:
   * `HTML Type` - `Text`, not `Field`
   * `Runtime` - `Y`
 * Form applets. It is better to make all controls visible in `Show Less` mode, otherwise, the control displayed in `Show More` only, could be set in the `Show Less` mode, but the value will not be saved (disappear after `WriteRecord`)
-* *Disputable* Put the `currency code fields` on the applet web template when working with currency fields.
+* **Disputable.** Put the `currency code fields` on the applet web template when working with currency fields.
 
 ### [Home](Home)
