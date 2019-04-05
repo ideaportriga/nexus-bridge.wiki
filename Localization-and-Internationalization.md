@@ -15,6 +15,10 @@ There are some differences how Siebel represents and store the some data types, 
 
 ## Conversion
 
+### Nexus Locale Data
+
+Nexus returns localization information in `localeData` property.
+
 ### Getters
 
 * `getMVF` - only primary is converted, as it is not aware of the controls names, but just of the fields. It could be a gap that needs to be closed later.
