@@ -13,7 +13,9 @@ The class also exported as ES6 class: `export default class Nexus19`.
 
 *Note:* In future the Nexus19 will be publsihed as an npm package. In the same time, we are planning to remove the injection of the class into `SiebelAppFacade.N19Helper`
 
-Please pay attention to [an optional `convertDates` parameter](./Localization-and-Internationalization#date-and-datetime-values).
+Please pay attention to the optional [`convertDates`](./Localization-and-Internationalization#date-and-datetime-values), [`useRawNumbers`](./Localization-and-Internationalization#numbers), and [`useRawCurrencies`](./Localization-and-Internationalization#currencies).
+
+*Note: the creation settings are propagated to the Nexus popup instances created by the popup controller, therefore to avoid  	ambiguousnessб it is better to create all Nexus instances with the same settings*
 
 Each applet configured on the Siebel View can be represented by the separate instance of the N19Helper class.
 
