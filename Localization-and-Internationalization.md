@@ -11,7 +11,7 @@
 
 Seems with everything mentioned above the `SiebelApp.S_App.LocaleObject` and `SiebelApp.S_App.LocaleObject.m_spProfilePS` helps, and also `SiebelApp.S_App.LocaleObject.GetData('PreLoadLocale')` that calls the `SWE Locale Service` Business Service and seems returns all localization data available in Open UI.
 
-There are some differences how Siebel represents and store the some data types, the most prominent is Boolean that stored as Y/N in the database. Other examples are DateTime and Phone. It seems Open UI has a set of the objects to handle these differences, e.g. `SiebelApp.S_App.DatumBoolObject`, `SiebelApp.S_App.DatumPhoneObject`, and `SiebelApp.S_App.DatumUTCDateTimeObject`. They provide not straightforward API, but it seems it is better to use them to minimize the upgrade/internalization risks?
+There are some differences how Siebel represents and store some data types, the most prominent is Boolean that stored as Y/N in the database. Other examples are DateTime and Phone. It seems Open UI has a set of the objects to handle these differences, e.g. `SiebelApp.S_App.DatumBoolObject`, `SiebelApp.S_App.DatumPhoneObject`, and `SiebelApp.S_App.DatumUTCDateTimeObject`. They provide not straightforward API, but it seems it is better to use them to minimize the upgrade/internalization risks?
 
 ## Conversion
 
@@ -38,7 +38,7 @@ The Boolean value are presented in Siebel as **Y** and **N**, sometimes NULL. Wh
 
 #### Date and DateTime values
 
-* Nexus does not include any additional libraries that could help with date and datetime conversion. The external application could get the raw/formatted values and the displayed format checking the displayedFormat property of the control. Nexus does the dates and datetimes conversion, when the `convertDates` property of the `settings` object was `true` on the class instantiation. 
+* Nexus does not include any additional libraries that could help with date and datetime conversion. The external application could get the raw/formatted values and the displayed format checking the displayedFormat property of the control. Nexus does the dates and datetimes conversion when the `convertDates` property of the `settings` object was `true` on the class instantiation. 
 * We don't care about UTC values, as both record sets, raw and formatted, contains the values in the user's timezone. 
 * If the control has specified Displayed Format, e.g. `Date TimeNoSec`, it affects the formatted record set of the list applet. For the form applet both record sets, formatted and raw, contain raw values.
 * Current Nexus will not convert date time value for query criteria. 
@@ -52,3 +52,9 @@ We don't need to apply any special conversion for getting or setting the phone n
 Note: One exception is displaying the phone numbers from the locale country when the instance of Nexus19 class is based on the form applet, as currently for some reasons the GetRecordSet method for the form applet returns not formatted values. Therefore such phones will be displayed in full format (including country code), and at the same time, regular Siebel form applet displays the values without the country code. If needed, this difference could be handling in the `_getJSValue` method, however now it is not worth, as mainly in Nexus19 we use the Siebel List Applets where the behavior is correct.
 
 Note: Nexus19 returns the local country phone format as the `localedData.localCountryPhoneCode`, example value is `+44`.
+
+### Numbers
+the `convertDates` property of the `settings` object was `true` on the class instantiation
+
+### Currencies
+the
