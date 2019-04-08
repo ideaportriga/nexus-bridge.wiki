@@ -23,7 +23,7 @@ For now, when a Nexus is instantiated for the Siebel Tree Applet, the warning is
 ## Main Control Attributes
 When we are talking about controls' attributes, we could distinguish the two main types:
 * Static Attributes. It means the value never changed during application life-cycle. So these attributes could be retrieved and cached on the application start.
-* Dynamic Attributes. The value could be changed because of the current context. There is only one dynamic property in the list below - `readonly`. It would be very good to have also the dynamic `required`.
+* Dynamic Attributes. The value could be changed because of the current context. There are only two dynamic property in the list below - `readonly` and `currencyCode`. It would be very good to have also the dynamic `required`.
 
 This section describes some prominent attributes of the control: 
 * `name` - as in the Siebel Tools. Static.
@@ -38,7 +38,10 @@ This section describes some prominent attributes of the control:
 * `readonly`. Dynamic. It is doubled also as `readOnly`, but it will be removed, so safer to use `readonly`. Respect the value of this property, and don't try to update the value of `readonly` control; it will not work.
 * `maxSize` and `maxChars`. Static. The `maxChars` always return 0, so it was *removed* from the `getControls` output. The `maxSize` is useful for the text fields to know how many characters the user can enter for this field.
 * `displayFormat`. Static. Checks the `Display Format` property of the control/list column is specified in the Siebel Tools; and when this property is not specified and the control is displaying date or datetime value, the locale format is taken. E.g. if the value in the Siebel Tools is `Date TimeNoSec`, the `displayFormat` could be `DD/MM/YYYY HH:mm` (depending on the used locale).
-* `isLOV` is true when control exposes dynamic or static picklist, and the `getLOV(controlName)` method could be called for that control.
+* `isLOV` Static. The value is true when control exposes dynamic or static picklist, and the `getLOV(controlName)` method could be called for that control.
+* `dataType`. Static. Returns the data type of the underlying business component field.
+* `currencyCodeField`. Static. Returns the currency code field name (as in the Siebel Tools).
+* `currencyCode`. Dynamic. Returns the 3-letters currency code for the current record (e.g. USD, EUR). Actually the value of the `currencyCodeField`.
 
 ### When use getStaticLOV and getDynamicLOV
 * use `getStaticLOV` when the control's `staticPick` is true; also possible to check the value returned by the `isStatic(control)`.
