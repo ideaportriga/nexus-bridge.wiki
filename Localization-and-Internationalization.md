@@ -54,7 +54,13 @@ Note: One exception is displaying the phone numbers from the locale country when
 Note: Nexus19 returns the local country phone format as the `localedData.localCountryPhoneCode`, example value is `+44`.
 
 ### Numbers
-the `convertDates` property of the `settings` object was `true` on the class instantiation
+By default the `getCurrentRecordModel` and `getControlsRecordSet` methods return formatted values for list value.
+When the `returnRawNumbers` property of the `settings` object was `true` on the class instantiation, they return the not formatted values. 
+
+When the not formatted values are returned, the application needs to format it by itself. So tThe application needs to check the `localeObject` to find the numbers decimal and grouping separators.
 
 ### Currencies
-the
+By default the `getCurrentRecordModel` and `getControlsRecordSet` methods return formatted values for list value.
+When the `returnRawCurrencies` property of the `settings` object was `true` on the class instantiation, they return the not formatted values.
+
+When the not formatted values are returned, the application needs to format it by itself. So the application needs to check the `localeObject` to find the currencies decimal and grouping separators, and also `currencyCode` and `currencyCodeField` controls' attributes.
