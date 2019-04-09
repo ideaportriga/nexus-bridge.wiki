@@ -5,6 +5,10 @@ We could define two types of approaches for getting the changes in the Siebel Pr
 * **Explicitly calling the method to get the updated Siebel Presentation Model**. When the external application did some action that could cause the change of the Siebel Presentation Model, e.g. when an Immediate Post Change field is updated, it has to get the new state of the Siebel Presentation Model, and currently, there are two ways to adopt this approach:
   * Using the `getControls()`, `getRecordSet()` or `getRawRecordSet()`, `getSelection()`, and `getCurrentRecord(raw)` . This is quite an awkward approach that required a lot of coding in the external application. It was used in the old demo and currently is not used for new implementations. Probably some of these functions are going to be removed or converted to private methods in the next version.
   * `getStaticLOV(name)` and `getCurrentRecordModel(controls)`. This approach requires less code in the external application, as getCurrentRecordModel returns the values and the attributes of the control in one object, and it also accepts the template object with the names of the controls to be returned. This approach is still not finalized finally, and depending on the development feedback, could be changed in the next version.
+
+*Please note that the setting the value of the control that updates the not immediate post change field (control's attribute isPostChanges is false), doesn't update the value in the Siebel Presentation Model, therefore the application should not check the model when such control is updated. We have a discussion #45 about it, so maybe it will be handled inside Nexus.*
+
+
 * **Using the pubSub pattern:** when an external application could subscribe to the changes in the Siebel Presentation Model. This approach is easier to implement and maintain, and we will try to follow this approach. There are two methods to use that approach:
   * `subscribe(func)`. Returns the token that could be used as an input parameter for the `unsubscribe` method. The input parameter is a function to be invoked when a state of the Siebel Presentation Model is changed. 
   * `unsubscribe(token)`. 
