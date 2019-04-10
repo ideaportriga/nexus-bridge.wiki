@@ -5,7 +5,7 @@ Two classes support the popup applets:
 * The N19popupApplet class that extends the base class.
 * The N19popupController class that intended to be instantiated only once (singleton). The ProcessNewPopup Siebel function is reimplemented in this class to skip displaying the modal popup applet, but keep creating the PM/PR instances. 
 
-Please take into account that even if we skip displaying the modal window, the Siebel limitation that only one popup could be accessed at the same time is still in place. When the external application asks the Nexus19 to instantiate the popup applet, the Nexus19 will check if the instance of another applet exists; and if the instance is found, it will be forced to close.
+Please take into account that even if we skip displaying the modal dialog, the Siebel limitation that only one popup could be accessed at the same time is still in place. When the external application asks the Nexus19 to instantiate the popup applet, the Nexus19 will check if the instance of another applet exists; and if the instance is found, it will be forced to close.
 
 ## Overview
 The current solution was tested with pick applets and shuttle applets. The tested functionality:
@@ -13,13 +13,16 @@ The current solution was tested with pick applets and shuttle applets. The teste
   * Navigating and searching in the association and MVG applets.
   * Adding a record into the multi-value group, and deleting a record from the group.
   * Setting the value of the SSA Primary Field (using the regular SetControlValue method).
-  * Another Data Manipulation Methods in both applets are not tested but expected to work if the Siebel Tools customization allows them. 
+  * Another Data Manipulation Methods in both applets are not tested good enough but expected to work if the Siebel Tools customization allows them. 
 * Pick Applets
   * Navigating and searching in the pick applet.
   * Picking a record.
-  * Data Manipulation Methods are not tested but expected to work if the Siebel Tools customization allows them.
+  * Data Manipulation Methods are not tested good enough but expected to work if the Siebel Tools customization allows them.
+* Association Applet
+  * Navigating and searching in the association applet.
+  * Associating a record.
+  * Data Manipulation Methods are not tested good enough but expected to work if the Siebel Tools customization allows them.
 
-Currently, the pure association applet is not tested with the current solution (v.1.1.0). Also, the quite rare situation when the popup applet is opened on the top of another applet (e.g., when a new record is created in the opened pick applet). This functionality is planned to be implemented in the next versions. 
 
 ## Methods
 
@@ -112,13 +115,13 @@ nexus.openAssocApplet((obj)=>{
 This is just an example, it does not check if the record in found in the association applet or if the record is already associated. If the record is associated, the `The selected record has already been added to the list. Please add another record or close the pop-up list and continue. (SBL-DAT-00357)` error message is displayed.
 
 ### Closing the Popup Applet
-Please take into the account that when the popup applet is instantiated, the external application becomes responsible for closing the popup applet. With Nexus it is possible to update another controls when the popup applet is "open", however it could bring us to data corruption as the Siebel Presentation Model for the originating applet is not updated (e.g. when IsPostChanges control is updated). Therefore the best practice is always explicitly close the popup applet, and don't update the controls on another applets when the popup applet is "open". Maybe it needs to be checked internally in the Nexus code.
+Please take into the account that when the popup applet is instantiated, the external application becomes responsible for closing the popup applet. With Nexus it is possible to update other controls when the popup applet is "open", however it could bring us to data corruption as the Siebel Presentation Model for the originating applet is not updated (e.g. when IsPostChanges control is updated). Therefore the best practice is always explicitly close the popup applet, and don't update the controls on other applets when the popup applet is "open". Maybe it needs to be checked internally in the Nexus code.
 
 The popup could be implicitly or explicitly closed:
 * When the external application explicitly "closes" the instantiated popup applet. It is safer to do before any server involved actions, e.g. the committing the parent record; otherwise, the server could be confused and return the error. 
 * When the external application explicitly "opens" another popup applet.
 * When the external application calls some action that causes the implicit closing the applet, e.g. navigating to another record. However, in such scenario, the external application could assume that the popup applet still instantiated that does not make any sense when a record is changed. But the external application still has references to the instantiated Nexus19 class, and this instance still has the references to the instances of the corresponding Siebel Presentation Model and Siebel Applet. However it doesn't work as expected if the applet was already closed, e.g. `GetControls` returns `null`. It is not clear now if it is going to be an issue and if we need to handle it. Therefore no changes at this moment, but the following could be done:
-  * pm.AttachNotificationHandler for generic notifications (consts.get('SWE_PROP_BC_NOTI_GENERIC')) of the ClosePopup type (consts.get('SWE_PROP_NOTI_TYPE')). Not a good option, as we need to reattach this notification handler when the instance of the Siebel Presentation Model is destroyed. The same applies if we add method for the InvokeMethpd to handle the CloseApplet.
+  * pm.AttachNotificationHandler for generic notifications (consts.get('SWE_PROP_BC_NOTI_GENERIC')) of the ClosePopup type (consts.get('SWE_PROP_NOTI_TYPE')). Not a good option, as we need to reattach this notification handler when the instance of the Siebel Presentation Model is destroyed. The same applies if we add the method for the InvokeMethod to handle the CloseApplet.
   * Override SiebelApp.S_App.BusComp.prototype.HandleServerNotifications (called from the `Ct` function) or SiebelApp.S_App.constructor.prototype.DelegateResponse to check if there is a JSSPropertySet in childArray: where propArray has type is equal to ClosePopup.
 
 ### [Home](Home)
