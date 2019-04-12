@@ -32,6 +32,7 @@ The generic methods are mainly used to get the state of the Presentation Model, 
 The input parameters are modified by reference, it does not match the good practices, but it seems it is performance wise when the objects are directly bound to UI.
 * `savePref(name, value)` - saves the value into the user spf-file as the `name` property. The stored value could be retrieved by `readPref(name)`. The stored value is bounded to the current view and the current applet.
 * `sort(controlName, isAscending)` - makes sense only for list applet, otherwise the `false` returned. The control (list columns) name should be valid and should not display the calculated field.
+* `getPaginationInfo()` returns `{ start, end, total, hasMore, current }`
 
 ##### Potentially Useful Siebel Presentation Model Methods and Properties
 
