@@ -41,7 +41,7 @@ The input parameters are modified by reference, it does not match the good pract
 
 So basically the structure of Siebel Row Counter: **41 - 50 of 50+**
 ```js
-  `${pm.ExecuteMethod("GetWSStartRowNum")} - ${pm.Get("GetWSEndRowNum")} of ${getNumRows()}${Get("IsNumRowsKnown") ? '' : '+'} `
+  `${pm.ExecuteMethod("GetWSStartRowNum")} - ${pm.Get("GetWSEndRowNum")} of ${getNumRows()}${pm.Get("IsNumRowsKnown") ? '' : '+'} `
 ```
 
 #### Navigation Methods
