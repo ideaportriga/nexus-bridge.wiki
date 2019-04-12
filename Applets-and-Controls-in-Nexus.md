@@ -42,6 +42,7 @@ This section describes some prominent attributes of the control:
 * `dataType`. Static. Returns the data type of the underlying business component field.
 * `currencyCodeField`. Static. Returns the currency code field name (as in the Siebel Tools).
 * `currencyCode`. Dynamic. Returns the 3-letters currency code for the current record (e.g. USD, EUR). Actually the value of the `currencyCodeField`.
+* `uiType/popupType`. 
 
 ### When use getStaticLOV and getDynamicLOV
 * use `getStaticLOV` when the control's `staticPick` is true; also possible to check the value returned by the `isStatic(control)`.
