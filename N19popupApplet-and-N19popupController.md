@@ -64,7 +64,6 @@ None of the methods are supposed to be called from the external application. The
 * `_openAssocApplet(newRecordFunc, cb)` returns the same Promise as above `{appeletName, popupAppletN19}`.
 
 #### Private Methods
-* `GetPopupApplet(appletName)`. Static method. The input parameter is the Siebel Tools applet name. The method returns the instance of the Siebel applet.
 * `IsPopupOpen()`. Static method. It checks if there is already instantiated popup applet, it seems we will not need this method after coming refactoring.
 * `processNewPopup()`. The function that overrides the Siebel function to skip the popup applet displaying.
 * `ReInitPopup()` and `reInitPopup()`. Static and class's methods. These methods restores the calling the original ProcessNewPopup function. One of these methods should be called if the user navigates to the standard Siebel view from custom view. Otherwise there is a chance that the popup applets will not be displayed. Probably in the next version the static method will be removed.
