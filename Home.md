@@ -8,7 +8,7 @@ This wiki describes the Nexus Bridge v.1.3.3 classes, their methods, how to use 
 * ##### [Contributing](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/CONTRIBUTING.md)
 
 ## Setup
-* ##### [Setup Nexus Bridge](Setup Nexus19)
+* ##### [Setup Nexus Bridge](Setup Nexus Bridge)
      * [Nexus Bridge class manual compile](Compiling-Nexus19-Class)
 
 ## [Quick Start Examples](Quick-Start-Examples)
