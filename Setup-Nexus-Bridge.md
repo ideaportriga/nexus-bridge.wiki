@@ -4,7 +4,7 @@ This guide will help you to setup the Nexus Bridge JavaScript library. Local Sie
 
 **Pre-requisites:** Siebel Client and Tools (e.g. with Sample database. No server side required for a quick start).
 
-1. ### [Download](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/-/archive/master/n19helper-master.zip) the Nexus19 library project.
+1. ### [Download](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/-/archive/master/n19helper-master.zip) the `Nexus Bridge` project.
 
 1. ### Add the Nexus Bridge JavaScript library to your Siebel Application
 
