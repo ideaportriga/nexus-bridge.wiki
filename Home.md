@@ -1,7 +1,7 @@
 This wiki describes the Nexus19 v.1.1.0 classes, their methods, how to use and load them in Oracle Siebel CRM. It doesn't describe how the web applications could be built.
 
 ## Overview
-* ##### [What is Nexus19](overview#what-is-nexus19)
+* ##### [What is Nexus Bridge](overview#what-is-nexus19)
 * ##### [Features](Features)
 * ##### [Safe Harbor Statement](Safe Harbor Statement)
 * ##### [License (MIT)](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/LICENSE)
