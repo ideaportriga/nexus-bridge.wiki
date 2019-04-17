@@ -8,14 +8,14 @@ This wiki describes the Nexus19 v.1.1.0 classes, their methods, how to use and l
 * ##### [Contributing](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/CONTRIBUTING.md)
 
 ## Setup
-* ##### [Setup Nexus19](Setup Nexus19)
-     * [Nexus19 class manual compile](Compiling-Nexus19-Class)
+* ##### [Setup Nexus Bridge](Setup Nexus19)
+     * [Nexus Bridge class manual compile](Compiling-Nexus19-Class)
 
 ## [Quick Start Examples](Quick-Start-Examples)
 
 ## Usage
 * ##### [Development Process](Development-Process)
-* ##### [Creating a Nexus19 instance](Creating-a-Nexus19-instance)
+* ##### [Creating a Nexus Bridge instance](Creating-a-Nexus19-instance)
 * ##### [Applets and Controls in Nexus](Applets and Controls in Nexus)
      * [Localization and Internationalization](Localization-and-Internationalization)
 * ##### [Listening to Siebel Presentation Model state changes](Listening-to-Siebel-Presentation-Model-state-changes)
