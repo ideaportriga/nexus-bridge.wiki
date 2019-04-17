@@ -22,6 +22,7 @@
 * ##### [Class Hierarchy Diagram](Nexus19-Classes)
 * ##### [N19baseApplet](N19baseApplet-Class)
      * [Methods for Query](methods-for-query)
+     * [Change Records](change-records)
 * ##### [main](main-class)
 * ##### [N19popupApplet and N19popupController](N19popupApplet and N19popupController)
 #### [Oracle Support(expected)](oracle-support)
