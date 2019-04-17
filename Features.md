@@ -1,6 +1,6 @@
 ### [Home](Home)
 
-Nexus19 library exposes following Siebel features:
+`Nexus Bridge` allows to use the following Siebel features:
 
 * Creates a list of available controls with their static and dynamic properties, e.g., Name, Label, ReadOnly, Required, etc. 
 * Supports navigation through a business component record sets (NextRecord, NextRecordSet, PrevRecord, PrevRecordSet, PositionOnTheRow), and fetching the records from the server when needed.
@@ -11,5 +11,6 @@ Nexus19 library exposes following Siebel features:
 * Supports editing MVG fields (shuttle applet). 
 * Supports picking of a record (pick applet).
 * Supports associating of a record (association applet only).
+* Change Records functionality.
 
 ### [Home](Home)

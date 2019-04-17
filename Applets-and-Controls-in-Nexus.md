@@ -1,12 +1,12 @@
 ### [Home](Home)
 
 ## Standard and Popup Applets
-The Nexus19 distinguishes the two main types of the Siebel applets:
+The Nexus Bridge distinguishes the two main types of the Siebel applets:
 * Standard or regular applet - the applets displayed on the Siebel view, currently supported form and list applets (see below). From the Nexus's point of view, the difference between them is minimal, and they could be managed by the same class. 
 * Popup applets - currently supports pick and shuttle applets. As standard applets mentioned above could be the form or the list applets, however most of the popup applets expected to be the list applets.
 
 ## Form and List Applets
-The difference between the **list** and **form** applets from the Nexus19 point of view:
+The difference between the **list** and **form** applets from the Nexus Bridge perspective:
 * In sample Nexus Default List Applet PR we still have to call the methods of the superclass, ShowUI, BindEvents, and BindData.
 * Open UI is not aware of the required controls (list columns) on the list applet. For the form applet, we can get the required properties from server rendered HTML in the constructor of the helper class. For now, the required property cannot be found in the Presentation Model. There is the presentation model property `RequiredControl`, but it always has an empty value. Oracle advised us to use `pm.ExecuteMethod("IsRequired", control.GetName())`, however it does not work in 16.19/18.11, and still uses the always empty `RequiredControl` PM property. Oracle said the `IsRequired` is a candidate for documentation, so hopefully, it will work soon and also correctly indicate the conditionally required controls. The temporary workaround that for the list applet we could get the required controls from the definition of the business component in the Siebel Tools using the Siebel REST API, however, it does not give us the conditionally required controls.
 * Some methods make sense only for the list applets, e.g., GotoNextSet, GotoPreviousSet, PositionOnRow. 

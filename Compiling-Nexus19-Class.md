@@ -1,7 +1,7 @@
 ### [Home](Home)
 
-Compiling class is **optional** as a compiled Nexus19 class is already available under the `/packages/nexus19/dist` folder. 
-However if you would like to compile Nexus19 class per your requirements, follow the steps below.
+Compiling class is **optional** as a compiled Nexus Bridge class is already available under the `/packages/nexus19/dist` folder. 
+However if you would like to compile Nexus Bridge class per your requirements, follow the steps below.
 
 ### Prerequisites
 To compile the project you need `Node.js` to be installed and Nexus 19 project to be cloned.

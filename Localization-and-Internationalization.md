@@ -49,9 +49,9 @@ Phones do not have a special type of control; therefore the phones numbers could
 
 We don't need to apply any special conversion for getting or setting the phone number, as the current Nexus'19 behavior is the same as for Siebel Application (described in the Siebel Applications Administration Guide).
 
-Note: One exception is displaying the phone numbers from the locale country when the instance of Nexus19 class is based on the form applet, as currently for some reasons the GetRecordSet method for the form applet returns not formatted values. Therefore such phones will be displayed in full format (including country code), and at the same time, regular Siebel form applet displays the values without the country code. If needed, this difference could be handling in the `_getJSValue` method, however now it is not worth, as mainly in Nexus19 we use the Siebel List Applets where the behavior is correct.
+Note: One exception is displaying the phone numbers from the locale country when the instance of Nexus Bridge class is based on the form applet, as currently for some reasons the GetRecordSet method for the form applet returns not formatted values. Therefore such phones will be displayed in full format (including country code), and at the same time, regular Siebel form applet displays the values without the country code. If needed, this difference could be handling in the `_getJSValue` method, however now it is not worth, as mainly in Nexus Bridge we use the Siebel List Applets where the behavior is correct.
 
-Note: Nexus19 returns the local country phone format as the `localedData.localCountryPhoneCode`, example value is `+44`.
+Note: Nexus Bridge returns the local country phone format as the `localedData.localCountryPhoneCode`, example value is `+44`.
 
 ### Numbers
 By default the `getCurrentRecordModel` and `getControlsRecordSet` methods return formatted values for list value.

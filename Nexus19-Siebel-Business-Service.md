@@ -9,7 +9,7 @@ Calls the `RefreshBusComp` method on the specified by the `name` input parameter
 Does the requery on the specified by the `name` input parameter business component in the active business object.
 
 ## Method ReturnMVGField
-This method should be called using the `getMVF` method of the Nexus19 class that returns the promise.
+This method should be called using the `getMVF` method of the Nexus Bridge class that returns the promise.
 
 There are two input parameters
 1. Array of the ID

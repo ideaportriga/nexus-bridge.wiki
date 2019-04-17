@@ -13,7 +13,7 @@ We could define two types of approaches for getting the changes in the Siebel Pr
   * `subscribe(func)`. Returns the token that could be used as an input parameter for the `unsubscribe` method. The input parameter is a function to be invoked when a state of the Siebel Presentation Model is changed. 
   * `unsubscribe(token)`. 
 
-The current implementation doesn't have separate event bus or the separate class that handles the notifications/subscriptions, currently, each instance of the Nexus19 applet class has its own subscribers.  
+The current implementation doesn't have separate event bus or the separate class that handles the notifications/subscriptions, currently, each instance of the Nexus Bridge applet class has its own subscribers.  
 
 The subscribed functions do not receive any input parameters now, and the called function still needs to call some functions to get the current state of the Siebel Presentation Model and update the displayed external applications controls.
 

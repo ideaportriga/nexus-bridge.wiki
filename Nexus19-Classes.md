@@ -1,6 +1,6 @@
 ### [Home](Home)
 
-## Nexus19 Classes
+## Nexus Bridge Classes
 
 The version 1.3.0 has four classes:
 * N19baseApplet - is a quasi-abstract class that contains methods for the Form, List and Popup applets. There are no separate classes for the Form and List applets. This class is more as a wrapper class for the Siebel Presentation Model that allows external applications to manipulate Siebel Data thru the Presentation Model.

@@ -1,23 +1,23 @@
 #### Overview
-* ##### [What is Nexus19](overview#what-is-nexus19)
+* ##### [What is Nexus Bridge](overview#what-is-nexus19)
 * ##### [Features](Features)
 * ##### [Safe Harbor Statement](Safe Harbor Statement)
 * ##### [License(MIT)](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/LICENSE)
 * ##### [Contributing](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/CONTRIBUTING.md)
 
 #### Setup
-* ##### [Setup Nexus19](Setup Nexus19)
-     * [Nexus19 class manual compile](Compiling-Nexus19-Class)
+* ##### [Setup Nexus Bridge](Setup Nexus19)
+     * [Nexus Bridge class manual compile](Compiling-Nexus19-Class)
 
 #### [Quick Start Examples](Quick-Start-Examples)
 
 #### Usage
 * ##### [Development Process](Development-Process)
-* ##### [Creating a Nexus19 instance](Creating-a-Nexus19-instance)
+* ##### [Creating a Nexus Bridge instance](Creating-a-Nexus19-instance)
 * ##### [Applets and Controls in Nexus](Applets and Controls in Nexus)
      * [Localization and Internationalization](Localization-and-Internationalization)
 * ##### [Listening to Siebel Presentation Model state changes](Listening-to-Siebel-Presentation-Model-state-changes)
-* ##### [Nexus19 Siebel Business Service](Nexus19-Siebel-Business-Service)
+* ##### [Nexus Bridge Siebel Business Service](Nexus19-Siebel-Business-Service)
 #### Classes
 * ##### [Class Hierarchy Diagram](Nexus19-Classes)
 * ##### [N19baseApplet](N19baseApplet-Class)
