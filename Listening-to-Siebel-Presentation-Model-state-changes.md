@@ -10,7 +10,7 @@ We could define two types of approaches for getting the changes in the Siebel Pr
 
 
 * **Using the pubSub pattern:** when an external application could subscribe to the changes in the Siebel Presentation Model. This approach is easier to implement and maintain, and we will try to follow this approach. There are two methods to use that approach:
-  * `subscribe(func)`. Returns the token that could be used as an input parameter for the `unsubscribe` method. The input parameter is a function to be invoked when a state of the Siebel Presentation Model is changed. 
+  * `subscribe(func)`. Returns the token that could be used as an input parameter for the `unsubscribe` method. The input parameter is a function to be invoked when a state of the Siebel Presentation Model is changed. *If the function is a named function, the token will be the function name, and for the repeated call with the function with the same name, the previous subscription will be canceled.*
   * `unsubscribe(token)`. 
 
 The current implementation doesn't have separate event bus or the separate class that handles the notifications/subscriptions, currently, each instance of the Nexus Bridge applet class has its own subscribers.  
