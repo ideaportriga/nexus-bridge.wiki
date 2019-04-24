@@ -44,6 +44,7 @@ This section describes some prominent attributes of the control:
 * `currencyCode`. Dynamic. Returns the 3-letters currency code for the current record (e.g. USD, EUR). Actually the value of the `currencyCodeField`.
 * `uiType/popupType`. 
 * `props`. The control's PM properties configured in the Siebel Tools.
+* `iconMap`
 
 ### When use getStaticLOV and getDynamicLOV
 * use `getStaticLOV` when the control's `staticPick` is true; also possible to check the value returned by the `isStatic(control)`.
