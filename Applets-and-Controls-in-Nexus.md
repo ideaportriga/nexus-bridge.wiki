@@ -46,6 +46,8 @@ This section describes some prominent attributes of the control:
 * `props`. The control's PM properties configured in the Siebel Tools.
 * `iconMap`
 
+*Note. Nexus works with the `CKEDITOR` control in the same way as with other controls. uiType - JRTCEmbedded*
+
 ### When use getStaticLOV and getDynamicLOV
 * use `getStaticLOV` when the control's `staticPick` is true; also possible to check the value returned by the `isStatic(control)`.
 * use `getDynamicLOV` when the control's `uiType` is JComboBox and `staticPick` is false; also possible to check the value returned by the `isDynamic(control)`.
