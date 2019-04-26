@@ -11,7 +11,7 @@ Please take into account that even if we skip displaying the modal dialog, the S
 The current solution was tested with pick applets and shuttle applets. The tested functionality:
 * Shuttle Applets (as it contains from two applets, the two instances of the helper class are created on instantiating the applet)
   * Navigating and searching in the association and MVG applets.
-  * Adding a record into the multi-value group, and deleting a record from the group.
+  * Adding the record(s) into the multi-value group, and deleting the record(s) from the group.
   * Setting the value of the SSA Primary Field (using the regular SetControlValue method).
   * Another Data Manipulation Methods in both applets are not tested good enough but expected to work if the Siebel Tools customization allows them. 
 * Pick Applets
