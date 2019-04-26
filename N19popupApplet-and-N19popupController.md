@@ -20,9 +20,8 @@ The current solution was tested with pick applets and shuttle applets. The teste
   * Data Manipulation Methods are not tested good enough but expected to work if the Siebel Tools customization allows them.
 * Association Applet
   * Navigating and searching in the association applet.
-  * Associating a record.
+  * Associating the record(s).
   * Data Manipulation Methods are not tested good enough but expected to work if the Siebel Tools customization allows them.
-
 
 ## Methods
 
@@ -31,9 +30,9 @@ The current solution was tested with pick applets and shuttle applets. The teste
 This section describes only the popup specific methods, in addition to the method mentioned here, all other methods of the class work for the popup applet, e.g. methods for searching, navigation, and data manipulations. 
 
 #### Public Methods
-* `addRecords(cb)` returns Boolean. Adds a record positioned in the association applet into the MVG applet. The name is confusing as for now only one record could be added per one call; however, it is used because of the same name used in the Siebel Tools.
+* `addRecords(cb)` returns Boolean. Adds a record positioned (or several selected records) in the association applet into the MVG applet. 
 * `addAllRecords(cb)` returns Boolean. Adds all record displayed in the association applet into the MVG applet. 
-* `deleteRecords(cb)` returns Boolean. Deletes a record positioned in the MVG applet. The name is confusing as for now only one record could be deleted per one call; however, it is used because of the same name used in the Siebel Tools. *Note: the method is not able to delete the primary in visibility MVG, and displays the error message.*
+* `deleteRecords(cb)` returns Boolean. Deletes a record positioned in the MVG applet. *Note: the method is not able to delete the primary in visibility MVG, and displays the error message.*
 * `deleteAllRecords(cb)` returns Boolean. Deletes all records in the MVG applet. *Note: the method is not able to delete the primary in visibility MVG, and still returns the `true` value.*
 * `pickRecord()` return Boolean. Picks the record positioned in the pick applet and closes the pick applet. 
 
@@ -64,9 +63,9 @@ None of the methods are supposed to be called from the external application. The
 * `_openAssocApplet(newRecordFunc, cb)` returns the same Promise as above `{appeletName, popupAppletN19}`.
 
 #### Private Methods
-* `IsPopupOpen()`. Static method. It checks if there is already instantiated popup applet, it seems we will not need this method after coming refactoring.
+* `IsPopupOpen()`. Static method. It checks if there is already instantiated popup applet.
 * `processNewPopup()`. The function that overrides the Siebel function to skip the popup applet displaying.
-* `ReInitPopup()` and `reInitPopup()`. Static and class's methods. These methods restores the calling the original ProcessNewPopup function. One of these methods should be called if the user navigates to the standard Siebel view from custom view. Otherwise there is a chance that the popup applets will not be displayed. Probably in the next version the static method will be removed.
+* `ReInitPopup()` and `reInitPopup()`. Static and class's methods. These methods restore the calling the original ProcessNewPopup function. One of these methods should be called if the user navigates to the standard Siebel view from a custom view. Otherwise, there is a chance that the popup applets will not be displayed. Probably in the next version the static method will be removed.
 
 ### Simple Example with Pick Applet
 
@@ -111,7 +110,7 @@ nexus.openAssocApplet((obj)=>{
 });
 ```
 
-This is just an example, it does not check if the record in found in the association applet or if the record is already associated. If the record is associated, the `The selected record has already been added to the list. Please add another record or close the pop-up list and continue. (SBL-DAT-00357)` error message is displayed.
+This is just an example, it does not check if the record is found in the association applet or if the record is already associated. If the record is associated, the `The selected record has already been added to the list. Please add another record or close the pop-up list and continue. (SBL-DAT-00357)` error message is displayed. The same method could be used to associate several records at once.
 
 ### Closing the Popup Applet
 Please take into the account that when the popup applet is instantiated, the external application becomes responsible for closing the popup applet. With Nexus it is possible to update other controls when the popup applet is "open", however it could bring us to data corruption as the Siebel Presentation Model for the originating applet is not updated (e.g. when IsPostChanges control is updated). Therefore the best practice is always explicitly close the popup applet, and don't update the controls on other applets when the popup applet is "open". Maybe it needs to be checked internally in the Nexus code.
