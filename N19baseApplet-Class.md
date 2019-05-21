@@ -59,8 +59,8 @@ Read [here](query)
 
 #### Data Manipulations Methods
 All data manipulation methods could change the state of the presentation model.
-* `newRecord(cb)` returns the Promise. The optional input parameter is a callback function. Calls the `CreateRecord` method.
-* `newRecordSync()`. Calls the `CreateRecord` method.
+* `newRecord(cb)` returns the Promise. The optional input parameter is a callback function. Calls the `CreateRecord` method (see #31).
+* `newRecordSync()`. Calls the `CreateRecord` method (see #31).
 * `writeRecord(cb, cberr)` returns the Promise. There are two optional input parameters:
   * cb - function to be executed if the writing the record was successful.
   * cberr - function to be executed if the writing the record was not successful.
