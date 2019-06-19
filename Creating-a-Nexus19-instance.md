@@ -5,9 +5,7 @@ We will describe several options how to create an instance of the Nexus Bridge h
 Make sure that Nexus Bridge library is loaded and available for application as described in [Nexus Bridge Setup](Setup Nexus19).
 
 ## Create a new instance of the Nexus Bridge
-The class definition is stored in `SiebelAppFacade.N19Helper`, thus the new instance of the Nexus Bridge could be created:
-1. using the applet name: `new SiebelAppFacade.N19Helper({appletName: 'HLS Case List Applet'})`
-2. or using the instance of the applet's Presentation Model: `new SiebelAppFacade.N19Helper({pm})`
+The class definition is stored in `SiebelAppFacade.N19Helper`, and the new instance of the Nexus Bridge could be created using the instance of the applet's Presentation Model: `new SiebelAppFacade.N19Helper({pm})`
 
 The class also exported as ES6 class: `export default class Nexus19`.
 
