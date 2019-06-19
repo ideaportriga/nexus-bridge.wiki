@@ -9,9 +9,9 @@ The class definition is stored in `SiebelAppFacade.N19Helper`, and the new insta
 
 The class also exported as ES6 class: `export default class Nexus19`.
 
-*Note:* In future the `Nexus Bridge` will be publsihed as an npm package. In the same time, we are planning to remove the injection of the class into `SiebelAppFacade.N19Helper`
+*Note:* In future the `Nexus Bridge` will be publsihed as an npm package, so the application could install it as a dependency. In the same time, we are planning to remove the injection of the class into `SiebelAppFacade.N19Helper`
 
-Please pay attention to the optional [`convertDates`](./Localization-and-Internationalization#date-and-datetime-values), [`useRawNumbers`](./Localization-and-Internationalization#numbers), and [`useRawCurrencies`](./Localization-and-Internationalization#currencies).
+Please pay attention to the optional creation settings: [`convertDates`](./Localization-and-Internationalization#date-and-datetime-values), [`useRawNumbers`](./Localization-and-Internationalization#numbers), and [`useRawCurrencies`](./Localization-and-Internationalization#currencies).
 
 *Note: the creation settings are propagated to the Nexus popup instances created by the popup controller, therefore to avoid  	ambiguousnessб it is better to create all Nexus instances with the same settings*
 
