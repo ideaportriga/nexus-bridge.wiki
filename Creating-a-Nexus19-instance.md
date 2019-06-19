@@ -15,7 +15,7 @@ Please pay attention to the optional creation settings: [`convertDates`](./Local
 
 *Note: the creation settings are propagated to the Nexus popup instances created by the popup controller, therefore to avoid ambiguousness it is better to create all Nexus instances with the same settings*
 
-Each applet configured on the Siebel View can be represented by the separate instance of the N19Helper class.
+Each applet configured on the Siebel View is represented by the separate instance of the Nexus Bridge.
 
 The Nexus Bridge instances are not independent. Standard Siebel functionality is also triggered when you're manipulating Nexus Bridge instances. For example, when one Nexus Bridge instance is in the process of creating a new record, manipulating the another instance could cause the implicit write record of the first instance.
 
