@@ -3,6 +3,10 @@
 You need to deploy three files (using Siebel Manifest Approach)
 
 *Note: Load ListPR as Application/Common*
+
+These files are not intended to be modified
+
+## For each applet deploy your own PR file
  
 See the examples. 
 
