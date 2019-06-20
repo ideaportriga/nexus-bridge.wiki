@@ -1,4 +1,4 @@
-## Deployment Files 
+## Nexus Bridge Static Files 
 
 You need to copy these three files into your `SIEBEL/CUSTOM` folder:
 * NBPR.js
@@ -7,14 +7,15 @@ You need to copy these three files into your `SIEBEL/CUSTOM` folder:
 
 You do not need to modify these files.
 
-## For each applet deploy your own PR file
-NBFormAppletPR.js
-NBListAppletPR.js
+## Custom Applet Physical Renderer Files
 
+For each used applet 
 
-*Note: Load ListPR as Application/Common*
+These files could be used as examples:
+* NBFormAppletPR.js
+* NBListAppletPR.js
 
-See the official examples (give the link). 
+*Note: If you use the popup applets, consider loading the custom PR also Application/Common (load issue after high reload)*
 
 #### View PR
 
