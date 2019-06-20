@@ -13,6 +13,7 @@
 
 #### Usage
 * ##### [Development Process](Development-Process)
+* ##### [Nexus Bridge Files for the Open UI Framework](Nexus-Bridge-Files-for-the-Open-UI-Framework)
 * ##### [Creating a Nexus Bridge instance](Creating-a-Nexus19-instance)
 * ##### [Applets and Controls in Nexus Bridge](Applets and Controls in Nexus Bridge)
      * [Localization and Internationalization](Localization-and-Internationalization)

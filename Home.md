@@ -1,4 +1,4 @@
-This wiki describes the Nexus Bridge v.1.3.3 classes, their methods, how to use and load them in Oracle Siebel CRM. It doesn't describe how the web applications could be built.
+This wiki describes the Nexus Bridge v.1.4.0 classes, their methods, how to use and load them in Oracle Siebel CRM. It doesn't describe how the web applications could be built.
 
 ## Overview
 * ##### [What is Nexus Bridge](overview#what-is-nexus19)
@@ -15,6 +15,7 @@ This wiki describes the Nexus Bridge v.1.3.3 classes, their methods, how to use 
 
 ## Usage
 * ##### [Development Process](Development-Process)
+* ##### [Nexus Bridge Files for the Open UI Framework](Nexus-Bridge-Files-for-the-Open-UI-Framework)
 * ##### [Creating a Nexus Bridge instance](Creating-a-Nexus19-instance)
 * ##### [Applets and Controls in Nexus Bridge](Applets and Controls in Nexus Bridge)
      * [Localization and Internationalization](Localization-and-Internationalization)
