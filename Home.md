@@ -16,7 +16,7 @@ This wiki describes the Nexus Bridge v.1.3.3 classes, their methods, how to use 
 ## Usage
 * ##### [Development Process](Development-Process)
 * ##### [Creating a Nexus Bridge instance](Creating-a-Nexus19-instance)
-* ##### [Applets and Controls in Nexus](Applets and Controls in Nexus)
+* ##### [Applets and Controls in Nexus Bridge](Applets and Controls in Nexus Bridge)
      * [Localization and Internationalization](Localization-and-Internationalization)
 * ##### [Listening to Siebel Presentation Model state changes](Listening-to-Siebel-Presentation-Model-state-changes)
 * ##### [Nexus Bridge Siebel Business Service](Nexus19-Siebel-Business-Service)
