@@ -17,4 +17,19 @@ Each applet configured on the Siebel View is represented by the separate instanc
 
 The Nexus Bridge instances are not independent. Standard Siebel functionality is also triggered when you're manipulating Nexus Bridge instances. For example, when one Nexus Bridge instance is in the process of creating a new record, manipulating the another instance could cause the implicit write record of the first instance.
 
+### Initialization Example
+
+The external application can use the following approach to create the instances of `Nexus Bridge` class for each applet:
+
+```js
+  SiebelAppFacade.N19 = SiebelAppFacade.N19 || {};
+  const appletmap = SiebelApp.S_App.GetActiveView().GetAppletMap();
+  for (const applet in appletmap) {
+    const pm = appletmap[applet].GetPModel();
+    SiebelAppFacade.N19[appletName] = new SiebelAppFacade.N19Helper({ pm, convertDates: true });
+  }
+```
+
+The created instances of the `Nexus Bridge` is not necessarily needed to be stored in `SiebelAppFacade`.
+
 ### [Home](Home)
