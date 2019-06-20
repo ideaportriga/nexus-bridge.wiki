@@ -9,9 +9,9 @@ You do not need to modify these files.
 
 ## Custom Applet Physical Renderer Files
 
-For each used applet 
+For each applet you use you need to apply a custom PR file that extends NBDefaultFormAppletPR or NBDefaultListAppletPR. 
 
-These files could be used as examples:
+The following files could be used as examples:
 * NBFormAppletPR.js
 * NBListAppletPR.js
 
