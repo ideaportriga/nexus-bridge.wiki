@@ -2,7 +2,7 @@
 
 ## Standard and Popup Applets
 The Nexus Bridge distinguishes the two main types of the Siebel applets:
-* Standard or regular applet - the applets displayed on the Siebel view, currently supported form and list applets (see below). From the Nexus's point of view, the difference between them is minimal, and they could be managed by the same class. 
+* Standard or regular applet - the applets displayed on the Siebel view, currently supported form and list applets (see below). From the Nexus Bridge's point of view, the difference between them is minimal, and they could be managed by the same class. 
 * Popup applets - currently supports pick and shuttle applets. As standard applets mentioned above could be the form or the list applets, however most of the popup applets expected to be the list applets.
 
 ## Form and List Applets
@@ -15,7 +15,7 @@ The difference between the **list** and **form** applets from the Nexus Bridge p
   * The `GetRecordSet` PM method for the form applet returns not formatted values (form applet returns busComp.GetRecordSet(). list applet returns SiebelApp.S_App.ListApplet.superclass.GetRecordSet.call(this) + applet.GetFormattedFieldValue). `Nexus Bridge` handles it and returns the formatted values also for form applet.
    
 ### Siebel Tree Applets
-For now, when a Nexus is instantiated for the Siebel Tree Applet, the warning is put into the console, and the `isTreeApplet` property is set to `true`. For handling the tree applet beneficial the PM properties - `currentnode` and `root`. Observed that the performance of the Siebel Tree Applet is not good enough, as clicking on the node of different type causes the view reload and several requests to the server (4 in Sample DB on CUT Account Explorer View). So maybe in the case of need to display tree is better and more comfortable to build a custom tree based on the list applet.
+For now, when a Nexus Bridge is instantiated for the Siebel Tree Applet, the warning is put into the console, and the `isTreeApplet` property is set to `true`. For handling the tree applet beneficial the PM properties - `currentnode` and `root`. Observed that the performance of the Siebel Tree Applet is not good enough, as clicking on the node of different type causes the view reload and several requests to the server (4 in Sample DB on CUT Account Explorer View). So maybe in the case of need to display tree is better and more comfortable to build a custom tree based on the list applet.
 
 ## Main Control Attributes
 When we are talking about controls' attributes, we could distinguish the two main types:
