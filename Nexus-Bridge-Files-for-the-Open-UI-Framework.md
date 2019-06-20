@@ -1,18 +1,18 @@
 ## Deployment Files 
 
-You need to deploy three files (using Siebel Manifest Approach)
+You need to copy these three files into your `SIEBEL/CUSTOM` folder:
+* NBPR.js
+* NBDefaultFormAppletPR.js
+* NBDefaultListAppletPR.js
 
-*Note: Load ListPR as Application/Common*
-
-NBPR.js
-NBDefaultFormAppletPR.js
-NBDefaultListAppletPR.js
-
-These files are not intended to be modified
+You do not need to modify these files.
 
 ## For each applet deploy your own PR file
 NBFormAppletPR.js
 NBListAppletPR.js
+
+
+*Note: Load ListPR as Application/Common*
 
 See the official examples (give the link). 
 
