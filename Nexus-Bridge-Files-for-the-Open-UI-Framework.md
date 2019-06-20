@@ -4,10 +4,16 @@ You need to deploy three files (using Siebel Manifest Approach)
 
 *Note: Load ListPR as Application/Common*
 
+NBPR.js
+NBDefaultFormAppletPR.js
+NBDefaultListAppletPR.js
+
 These files are not intended to be modified
 
 ## For each applet deploy your own PR file
- 
+NBFormAppletPR.js
+NBListAppletPR.js
+
 See the official examples (give the link). 
 
 #### View PR
