@@ -1,7 +1,5 @@
 ### [Home](Home)
 
-We will describe several options how to create an instance of the Nexus Bridge helper class.
-
 Make sure that Nexus Bridge library is loaded and available for application as described in [Nexus Bridge Setup](Setup Nexus19).
 
 ## Create a new instance of the Nexus Bridge
