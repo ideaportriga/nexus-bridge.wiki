@@ -1,8 +1,10 @@
-#### NBPR.js 
+## Deployment Files 
 
-#### Form Applet PRs ()
+You need to deploy three files (using Siebel Manifest Approach)
 
-#### List Applet PR
+*Note: Load ListPR as Application/Common*
+ 
+See the examples. 
 
 #### View PR
 
