@@ -56,6 +56,7 @@ if (typeof (SiebelAppFacade.ServiceRequestDetailViewPR) === "undefined") {
 
 The external application can use the following code to create the instance of `Nexus Bridge` class:
 ```js
+  SiebelAppFacade.N19 = SiebelAppFacade.N19 || {};
   const appletmap = SiebelApp.S_App.GetActiveView().GetAppletMap();
   for (const applet in appletmap) {
     const pm = appletmap[applet].GetPModel();
