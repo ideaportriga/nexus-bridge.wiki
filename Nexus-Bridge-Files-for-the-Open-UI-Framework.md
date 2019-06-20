@@ -8,7 +8,7 @@ These files are not intended to be modified
 
 ## For each applet deploy your own PR file
  
-See the examples. 
+See the official examples (give the link). 
 
 #### View PR
 
