@@ -8,9 +8,9 @@ This guide will help you to setup the Nexus Bridge JavaScript library. Local Sie
 
 1. ### Add the Nexus Bridge JavaScript library to your Siebel Application
 
-    1. Copy the `n19helper-master/packages/nexus19/dist/N19Helper.js` to your custom scripts Siebel folder e.g. `C:\Siebel\[version]\Client\public\SCRIPTS\siebel\custom\`. **Note:** *This is a compiled Nexus Bridge class. However you can [compile the class](Compiling-Nexus19-Class) on your own and per your needs*
+    * Copy the `n19helper-master/packages/nexus19/dist/N19Helper.js` to your custom scripts Siebel folder e.g. `C:\Siebel\[version]\Client\public\SCRIPTS\siebel\custom\`. **Note:** *This is a compiled Nexus Bridge class. However you can [compile the class](Compiling-Nexus19-Class) on your own and per your needs*
 
-    1. Use Siebel Client to add the N19Helper.js reference in Siebel Open UI Manifest as follows:
+    * Use Siebel Client to add the N19Helper.js reference in Siebel Open UI Manifest as follows:
        * under `Administration - Application > Manifest Files` add a new record with: 
          * **Name:** `siebel/custom/N19Helper.js`
        
@@ -22,12 +22,12 @@ This guide will help you to setup the Nexus Bridge JavaScript library. Local Sie
          * add a new record under **Object Expression** with: **Level:** `1`
          * add a new record under **Files** with: **Name:** `siebel/custom/N19Helper.js`
 
-    1. Empty browser cache and hard reload 
+    * Empty browser cache and hard reload 
     *(e.g. using Chrome: press F12, then right-click a browser Refresh button and press ‘Empty Cache and Hard Reload’)*
 
-    1. Restart Siebel Client application
+    * Restart Siebel Client application
 
-    1. Type `SiebelAppFacade.N19Helper` in the Chrome Developer Tools console. You should see a class description in response, meaning that Nexus Bridge library is setup successfully: ![Nexus 19 Helper Class successfull setup](/img/N19Success.png)
+    * Type `SiebelAppFacade.N19Helper` in the Chrome Developer Tools console. You should see a class description in response, meaning that Nexus Bridge library is setup successfully: ![Nexus 19 Helper Class successfull setup](/img/N19Success.png)
 
 1. Copy the files found in `packages\nexus19\dist\PUBLIC` into your your custom scripts Siebel folder.
 
