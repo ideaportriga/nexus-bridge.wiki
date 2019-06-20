@@ -5,7 +5,7 @@ You need to copy these three files into your `SIEBEL/CUSTOM` folder:
 * NBDefaultFormAppletPR.js
 * NBDefaultListAppletPR.js
 
-You do not need to modify these files.
+You do not need to modify these files. These files are not required to be loaded using Siebel Manifests.
 
 ## Custom Applet Physical Renderer Files
 
