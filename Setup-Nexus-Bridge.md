@@ -33,13 +33,13 @@ This guide will help you to setup the Nexus Bridge JavaScript library. Local Sie
 
 1. ### (optional) Import a Nexus Bridge Siebel Business Service into your Siebel Application Repository
     The `N19 BS` business service provides extra methods(like business component refresh; returning MVG field, etc) that can be used in applications built using Nexus Bridge library. See [more details here](Nexus19-Siebel-Business-Service).
-    1. Use Siebel Tools to import the `n19helper-master/dist/SIF/N19 BS.sif` project to your Siebel Repository through menu `Tools > Import from Archive`
-    1. Add a `ClientBusinessService[n]` Application user property to allow the `N19 BS` business service use in your Siebel Application. 
+    * Use Siebel Tools to import the `n19helper-master/dist/SIF/N19 BS.sif` project to your Siebel Repository through menu `Tools > Import from Archive`
+    * Add a `ClientBusinessService[n]` Application user property to allow the `N19 BS` business service use in your Siebel Application. 
         *For example, if you have a Siebel Public Sector application - use Siebel Tools to find `Siebel Public Sector` Application and add a new User Property record with the following attributes:*<br>
             ***Name:** `ClientBusinessService[n]` where [n] is a sequential number [(see Bookshelf)](https://docs.oracle.com/cd/B40099_02/books/ToolsDevRef/ToolsDevRef_UserProps5.html)*<br>
             ***Value:** `N19 BS`*
 
-    1. Compile(Siebel IP16 and earlier) or Deliver(Siebel IP17+) the 
+    * Compile(Siebel IP16 and earlier) or Deliver(Siebel IP17+) the 
         * imported `Nexus Bridge` project
         * Application object to which you've added user property
 
