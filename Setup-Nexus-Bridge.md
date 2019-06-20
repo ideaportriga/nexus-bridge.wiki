@@ -27,6 +27,8 @@ This guide will help you to setup the Nexus Bridge JavaScript library. Local Sie
     1. Restart Siebel Client application
     1. Type `SiebelAppFacade.N19Helper` in the Chrome Developer Tools console. You should see a class description in response, meaning that Nexus Bridge library is setup successfully: ![Nexus 19 Helper Class successfull setup](/img/N19Success.png)
 
+1. Copy the files found in `packages\nexus19\dist\PUBLIC` into your `` folder
+
 1. ### (optional) Import a Nexus Bridge Siebel Business Service into your Siebel Application Repository
     The `N19 BS` business service provides extra methods(like business component refresh; returning MVG field, etc) that can be used in applications built using Nexus Bridge library. See [more details here](Nexus19-Siebel-Business-Service).
     1. Use Siebel Tools to import the `n19helper-master/dist/SIF/N19 BS.sif` project to your Siebel Repository through menu `Tools > Import from Archive`
