@@ -1,6 +1,6 @@
 ## Nexus Bridge Static Files 
 
-You need to copy these three files into your `SIEBEL/CUSTOM` folder:
+*You need to copy these three files into your `SIEBEL/CUSTOM` folder:*
 * NBPR.js
 * NBDefaultFormAppletPR.js
 * NBDefaultListAppletPR.js
@@ -15,9 +15,9 @@ The following files could be used as examples:
 * NBFormAppletPR.js
 * NBListAppletPR.js
 
-*Note: If you use the popup applets, consider loading the custom PR also Application/Common (load issue after high reload)*
+*Note: If you use the popup applets, consider loading the custom PR also Application/Common (load issue after hard reload)*
 
-#### View PR
+#### View PR (optional)
 
 The view PR example below:
 * Overrides BindData, BindEvents, and ShowUI, and does not call the methods of superclasses (commented out)
@@ -68,7 +68,7 @@ if (typeof (SiebelAppFacade.ServiceRequestDetailViewPR) === "undefined") {
 }
 ```
 
-## Modifying the Siebel Templates
+## Modifying the Siebel Templates (optional)
 
 Sometimes the Siebel server-side rendered HTML could appear for a short time while loading the view. Therefore you could consider the modifying and deploying the custom web-templates for your Nexus views and applets, just wrap the existing web template with the hidden div:
 
