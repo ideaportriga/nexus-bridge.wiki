@@ -18,9 +18,8 @@ For the popup applets you need to apply PR that extends the `NBDefaultAppletPR` 
 
 ## View PR (optional)
 
-The view PR example below:
-* Overrides BindData, BindEvents, and ShowUI, and does not call the methods of superclasses (commented out)
-* Hides everything inside `_sweview`. You can also remove the not needed DOM elements.
+You can use the custom View PR:
+* Overrides Init, BindData, BindEvents, and ShowUI, and does not call the methods of superclasses.
 * Injects the external application that manipulates with Siebel Data using the instances of Nexus Bridge (not shown in the piece of the code below)
 
 ```js
