@@ -68,6 +68,8 @@ We need to have something in the template file to avoid the error that the templ
 <div style='display:none;'></div>
 ```
 
+*This template could be applied also to pick applet,assoc applets, and mvg applets.*
+
 ### Form Applet Template (optional)
 
 For now we need the `form-applet-layout` just to parse the HTML to identify the required controls. When the required controls will be available in PM property, we could use the same web template as for list applets (above).
