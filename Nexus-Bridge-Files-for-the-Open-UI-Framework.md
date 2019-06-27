@@ -16,7 +16,7 @@ For the popup applets you need to apply PR that extends the `NBDefaultAppletPR` 
 
 *Note: If you use the popup applets, consider loading the custom PR also Application/Common (load issue after hard reload)*
 
-#### View PR (optional)
+## View PR (optional)
 
 The view PR example below:
 * Overrides BindData, BindEvents, and ShowUI, and does not call the methods of superclasses (commented out)
@@ -67,7 +67,23 @@ if (typeof (SiebelAppFacade.ServiceRequestDetailViewPR) === "undefined") {
 }
 ```
 
-## Modifying the Siebel Templates (optional)
+## Nexus Bridge Siebel Web Templates (optional)
+
+### Form Applet Template
+
+```HTML
+<div style='display:none;'>
+  <swe:form-applet-layout></swe:form-applet-layout>
+</div>
+```
+
+### List Applet Template
+
+```HTML
+<div style='display:none;'></div>
+```
+
+### Modifying the Siebel Web Templates (optional)
 
 Sometimes the Siebel server-side rendered HTML could appear for a short time while loading the view. Therefore you could consider the modifying and deploying the custom web-templates for your Nexus views and applets, just wrap the existing web template with the hidden div:
 
