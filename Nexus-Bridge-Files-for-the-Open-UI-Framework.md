@@ -2,15 +2,17 @@
 
 *You need to copy the file `NBDefaultAppletPR` into your `SIEBEL/CUSTOM` folder as written in [Setup Nexus Bridge](Setup Nexus Bridge#copy-the-file-nbdefaultappletprjs-from-packagesnexus19distpublic-into-your-your-custom-scripts-siebel-folder) :*
 
-You do not need to modify these files. These files are not required to be loaded using Siebel Manifests.
+You do not need to modify this file. 
 
 ## Custom Applet Physical Renderer Files
 
-For each applet you use you need to apply a custom PR file that extends `NBDefaultAppletPR`. 
+For each applet you use you need to apply a custom PR using the Siebel Manifiests. 
 
-The following files could be used as examples:
-* NBFormAppletPR.js
-* NBListAppletPR.js
+For Siebel regular list and form applets displayed on the Siebel view the `NBDefaultAppletPR` could be applied without any modifications. In this case, your application should take care of removing the Siebel server rendered HTML and initializing the instance of the Nexus Bridge. 
+
+For the popup applets you need to apply PR that extends the `NBDefaultAppletPR` and creates the instance of the Nexus Bridge. You can take as example `/packages/nexus19/PUBLIC/NBAppletPR.js`. *This is required to pass the Oracle review, as we are not allowed to use the GetPModel function and were recommended to use PR for initializing the instance of the Nexus Bridge.*
+
+*If the same applet used by the Siebel view and Custom view, the PR could be loaded conditionally using Manifest Expressions that checks GetProfileAttr('ActiveViewName').*
 
 *Note: If you use the popup applets, consider loading the custom PR also Application/Common (load issue after hard reload)*
 
