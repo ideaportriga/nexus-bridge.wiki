@@ -1,11 +1,13 @@
 ### [Home](Home)
 
 ## Standard and Popup Applets
+
 The Nexus Bridge distinguishes the two main types of the Siebel applets:
 * Standard or regular applet - the applets displayed on the Siebel view, currently supported form and list applets (see below). From the Nexus Bridge's point of view, the difference between them is minimal, and they could be managed by the same class. 
 * Popup applets - currently supports pick and shuttle applets. As standard applets mentioned above could be the form or the list applets, however most of the popup applets expected to be the list applets.
 
 ## Form and List Applets
+
 The difference between the **list** and **form** applets from the Nexus Bridge perspective:
 * Open UI is not aware of the required controls (list columns) on the list applet. For the form applet, we can get the required properties from server rendered HTML in the constructor of the helper class. For now, the required property cannot be found in the Presentation Model. There is the presentation model property `RequiredControl`, but it always has an empty value. Oracle advised us to use `pm.ExecuteMethod("IsRequired", control.GetName())`, however it does not work in 16.19/18.11, and still uses the always empty `RequiredControl` PM property. Oracle said the `IsRequired` is a candidate for documentation, so hopefully, it will work soon and also correctly indicate the conditionally required controls. The temporary workaround that for the list applet we could get the required controls from the definition of the business component in the Siebel Tools using the Siebel REST API, however, it does not give us the conditionally required controls.
 * Some methods make sense only for the list applets, e.g., GotoNextSet, GotoPreviousSet, PositionOnRow. 
@@ -18,6 +20,7 @@ The difference between the **list** and **form** applets from the Nexus Bridge p
 For now, when a Nexus Bridge is instantiated for the Siebel Tree Applet, the warning is put into the console, and the `isTreeApplet` property is set to `true`. For handling the tree applet beneficial the PM properties - `currentnode` and `root`. Observed that the performance of the Siebel Tree Applet is not good enough, as clicking on the node of different type causes the view reload and several requests to the server (4 in Sample DB on CUT Account Explorer View). So maybe in the case of need to display tree is better and more comfortable to build a custom tree based on the list applet.
 
 ## Main Control Attributes
+
 When we are talking about controls' attributes, we could distinguish the two main types:
 * Static Attributes. It means the value never changed during application life-cycle. So these attributes could be retrieved and cached on the application start.
 * Dynamic Attributes. The value could be changed because of the current context. There are only two dynamic property in the list below - `readonly` and `currencyCode`. It would be very good to have also the dynamic `required`.
@@ -45,7 +48,8 @@ This section describes some prominent attributes of the control:
 
 *Note. Nexus Bridge works with the `CKEDITOR` control in the same way as with other controls. uiType - JRTCEmbedded*
 
-### When use getStaticLOV and getDynamicLOV
+### When to use `getStaticLOV` and `getDynamicLOV`
+
 * use `getStaticLOV` when the control's `staticPick` is true; also possible to check the value returned by the `isStatic(control)`.
 * use `getDynamicLOV` when the control's `uiType` is JComboBox and `staticPick` is false; also possible to check the value returned by the `isDynamic(control)`.
 
