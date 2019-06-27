@@ -93,7 +93,7 @@ For now we need the `form-applet-layout` just to parse the HTML to identify the 
 
 To modify the existing web templates, wrap the existing web template with the hidden div:
 
-```HTML
+```html
 <div style='display:none;'>
   .. the code of existing template
 </div>
