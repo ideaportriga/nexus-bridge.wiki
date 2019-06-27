@@ -75,7 +75,7 @@ Siebel server-side rendered HTML could appear for a short time while loading the
 
 We need to have something in the template file to avoid the error that the template is empty, so it is:
 
-```HTML
+```html
 <div style='display:none;'></div>
 ```
 
@@ -83,7 +83,7 @@ We need to have something in the template file to avoid the error that the templ
 
 For now we need the `form-applet-layout` just to parse the HTML to identify the required controls. When the required controls will be available in PM property, we could use the same web template as for list applets (above).
 
-```HTML
+```Html
 <div style='display:none;'>
   <swe:form-applet-layout></swe:form-applet-layout>
 </div>
