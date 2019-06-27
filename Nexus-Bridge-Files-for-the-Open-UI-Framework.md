@@ -1,15 +1,12 @@
 ## Nexus Bridge Static Files 
 
-*You need to copy these three files into your `SIEBEL/CUSTOM` folder:*
-* NBPR.js
-* NBDefaultFormAppletPR.js
-* NBDefaultListAppletPR.js
+*You need to copy the file `NBDefaultAppletPR` into your `SIEBEL/CUSTOM` folder as written in [Setup Nexus Bridge](Setup Nexus Bridge#copy-the-file-nbdefaultappletprjs-from-packagesnexus19distpublic-into-your-your-custom-scripts-siebel-folder) :*
 
 You do not need to modify these files. These files are not required to be loaded using Siebel Manifests.
 
 ## Custom Applet Physical Renderer Files
 
-For each applet you use you need to apply a custom PR file that extends NBDefaultFormAppletPR or NBDefaultListAppletPR. 
+For each applet you use you need to apply a custom PR file that extends `NBDefaultAppletPR`. 
 
 The following files could be used as examples:
 * NBFormAppletPR.js
