@@ -6,7 +6,7 @@ This guide will help you to setup the Nexus Bridge JavaScript library. Local Sie
 
 1. ### [Download](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/-/archive/master/n19helper-master.zip) the `Nexus Bridge` project.
 
-1. Copy the file `NBDefaultAppletPR.js` from `packages\nexus19\dist\PUBLIC` into your your custom scripts Siebel folder.
+1. ### Copy the file `NBDefaultAppletPR.js` from `packages\nexus19\dist\PUBLIC` into your your custom scripts Siebel folder.
 
 1. ### Add the Nexus Bridge JavaScript library to your Siebel Application
 
