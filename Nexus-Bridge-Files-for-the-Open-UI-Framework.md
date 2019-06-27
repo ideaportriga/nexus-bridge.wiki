@@ -24,45 +24,35 @@ The view PR example below:
 * Injects the external application that manipulates with Siebel Data using the instances of Nexus Bridge (not shown in the piece of the code below)
 
 ```js
-if (typeof (SiebelAppFacade.ServiceRequestDetailViewPR) === "undefined") {
+if (typeof (SiebelAppFacade.DefaultViewPR) === "undefined") {
 
-  SiebelJS.Namespace("SiebelAppFacade.ServiceRequestDetailViewPR");
-  define("siebel/custom/ServiceRequestDetailViewPR", ["siebel/viewpr", "siebel/custom/vue.js"],
+  SiebelJS.Namespace("SiebelAppFacade.DefaultViewPR");
+  define("siebel/custom/DefaultViewPR", ["siebel/viewpr"],
     function () {
-      SiebelAppFacade.ServiceRequestDetailViewPR = (function () {
+      SiebelAppFacade.DefaultViewPR = (function () {
 
-        function ServiceRequestDetailViewPR(pm) {
-          SiebelAppFacade.ServiceRequestDetailViewPR.superclass.constructor.apply(this, arguments);
+        function DefaultViewPR(pm) {
+          SiebelAppFacade.DefaultViewPR.superclass.constructor.apply(this, arguments);
         }
 
-        SiebelJS.Extend(ServiceRequestDetailViewPR, SiebelAppFacade.ViewPR);
+        SiebelJS.Extend(DefaultViewPR, SiebelAppFacade.ViewPR);
 
-        ServiceRequestDetailViewPR.prototype.Init = function () {
-          SiebelAppFacade.ServiceRequestDetailViewPR.superclass.Init.apply(this, arguments);
+        DefaultViewPR.prototype.Init = function () { }
+
+        DefaultViewPR.prototype.ShowUI = function () { }
+
+        DefaultViewPR.prototype.BindData = function () { }
+
+        DefaultViewPR.prototype.BindEvents = function () { }
+
+        DefaultViewPR.prototype.EndLife = function () {
+          SiebelAppFacade.DefaultViewPR.superclass.EndLife.apply(this, arguments);
         }
 
-        ServiceRequestDetailViewPR.prototype.ShowUI = function () {
-          // SiebelAppFacade.ServiceRequestDetailViewPR.superclass.ShowUI.apply(this, arguments);
-          document.querySelector('#_sweview > div').style.display = 'none';
-          document.getElementById('_sweview').title = ''; // to remove tooltip
-        }
-
-        ServiceRequestDetailViewPR.prototype.BindData = function (bRefresh) {
-          // SiebelAppFacade.ServiceRequestDetailViewPR.superclass.BindData.apply(this, arguments);
-        }
-
-        ServiceRequestDetailViewPR.prototype.BindEvents = function () {
-          // SiebelAppFacade.ServiceRequestDetailViewPR.superclass.BindEvents.apply(this, arguments);
-        }
-
-        ServiceRequestDetailViewPR.prototype.EndLife = function () {
-          SiebelAppFacade.ServiceRequestDetailViewPR.superclass.EndLife.apply(this, arguments);
-        }
-
-        return ServiceRequestDetailViewPR;
+        return DefaultViewPR;
       }()
       );
-      return "SiebelAppFacade.ServiceRequestDetailViewPR";
+      return "SiebelAppFacade.DefaultViewPR";
     })
 }
 ```
