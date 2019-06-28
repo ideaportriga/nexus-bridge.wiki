@@ -58,7 +58,7 @@ if (typeof (SiebelAppFacade.DefaultViewPR) === "undefined") {
 
 ## Nexus Bridge Siebel Web Templates (optional)
 
-Siebel server-side rendered HTML could appear for a short time while loading the view; to eliminate this blinking you could modify the existing web templates or create the custom web templates.
+Siebel server-side rendered HTML could appear for a short time while loading the view; to eliminate this blinking you could modify the existing web templates or create the custom web templates. Note that loading the custom web templates using Siebel manifests does not work for popup applets.
 
 ### List Applet Template (optional)
 
