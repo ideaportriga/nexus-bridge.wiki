@@ -74,9 +74,17 @@ We need to have something in the template file to avoid the error that the templ
 
 For now we need the `form-applet-layout` just to parse the HTML to identify the required controls. When the required controls will be available in PM property, we could use the same web template as for list applets (above).
 
+Old syntax:
 ```html
 <div style='display:none;'>
   <swe:form-applet-layout></swe:form-applet-layout>
+</div>
+```
+
+New syntax:
+```html
+<div style='display:none;'>
+  <div od-type="form-applet-layout"/>
 </div>
 ```
 
