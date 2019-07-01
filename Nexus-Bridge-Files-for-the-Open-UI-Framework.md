@@ -16,17 +16,6 @@ For the popup applets you need to apply PR that extends the `NBDefaultAppletPR` 
 
 *Note: If you use the popup applets, consider loading the custom PR also Application/Common (load issue after hard reload)*
 
-## Dual PR (optional)
-
-If you prefer to use the same applets for Siebel views and custom views, you can use the Dual PR approach (files could be found `/packages/nexus19/dist/DUALPR`):
-* Static Files:
-  * NBPR.js - contains the common functions to be used in NBDefaultFormAppletPR.js and NBDefaultListAppletPR.js.
-  * NBDefaultFormAppletPR.js - PR for form applet, you don't need to modify it.
-  * NBDefaultListAppletPR.js - PR for form applet, you don't need to modify it.
-* Modifiable Files:
-  * NBFormAppletPR.js - example of the implementation for form applet, adjust the expression assigned to this.isOpenUI according to your requirements.
-  * NBListAppletPR.js - example of the implementation for list applet, adjust the expression assigned to this.isOpenUI according to your requirements.
-
 ## View PR (optional)
 
 You can use the custom View PR:
@@ -114,3 +103,15 @@ It also gives minor performance improvements for View loading.
 It works for applets and views templates, just take care where to put your web application to have it displayed:
 * View: _sweview > unnamed div > _svf0 > unnamed div > hidden div
 * List and Form applets: S_A[X] >  s_S_A[X]_div > hidden div
+
+## Dual PR (optional)
+
+If you prefer to use the same applets for Siebel views and custom views, you can use the Dual PR approach (files could be found in `/packages/nexus19/dist/DUALPR`):
+* Static Files:
+  * NBPR.js - contains the common functions to be used in NBDefaultFormAppletPR.js and NBDefaultListAppletPR.js.
+  * NBDefaultFormAppletPR.js - PR for form applet, you don't need to modify it.
+  * NBDefaultListAppletPR.js - PR for list applet, you don't need to modify it.
+* Modifiable Files. Example. You can assign the expression to the this.isOpenUI according to your requirements, e.g. SiebelApp.S_App.GetActiveView().GetName().toUpperCase().indexOf('NEXUS) === -1, and call the helper functions (removeHtml, initializeNexus, destroyNexus) if needed :
+  * NBFormAppletPR.js.
+  * NBListAppletPR.js.
+
