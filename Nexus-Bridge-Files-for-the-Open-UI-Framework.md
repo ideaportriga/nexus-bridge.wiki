@@ -111,7 +111,7 @@ If you prefer to use the same applets for Siebel views and custom views, you can
   * NBPR.js - contains the common functions to be used in NBDefaultFormAppletPR.js and NBDefaultListAppletPR.js.
   * NBDefaultFormAppletPR.js - PR for form applet, you don't need to modify it.
   * NBDefaultListAppletPR.js - PR for list applet, you don't need to modify it.
-* Modifiable Files. Example. You can assign the expression to the this.isOpenUI according to your requirements, e.g. SiebelApp.S_App.GetActiveView().GetName().toUpperCase().indexOf('NEXUS) === -1, and call the helper functions (removeHtml, initializeNexus, destroyNexus) if needed :
+* Modifiable Files. Example. You can assign the expression to the this.isOpenUI according to your requirements, e.g. SiebelApp.S_App.GetActiveView().GetName().toUpperCase().indexOf('NEXUS') === -1, and call the helper functions (removeHtml, initializeNexus, destroyNexus) if needed :
   * NBFormAppletPR.js.
   * NBListAppletPR.js.
 
