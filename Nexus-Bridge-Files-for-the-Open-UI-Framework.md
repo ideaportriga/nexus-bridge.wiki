@@ -16,6 +16,17 @@ For the popup applets you need to apply PR that extends the `NBDefaultAppletPR` 
 
 *Note: If you use the popup applets, consider loading the custom PR also Application/Common (load issue after hard reload)*
 
+## Dual PR (optional)
+
+If you prefer to use the same applets for Siebel views and custom views, you can use the Dual PR approach (files could be found `/packages/nexus19/dist/DUALPR`):
+* Static Files:
+  * NBPR.js - contains the common functions to be used in NBDefaultFormAppletPR.js and NBDefaultListAppletPR.js.
+  * NBDefaultFormAppletPR.js - PR for form applet, you don't need to modify it.
+  * NBDefaultListAppletPR.js - PR for form applet, you don't need to modify it.
+* Modifiable Files:
+  * NBFormAppletPR.js - example of the implementation for form applet, adjust the expression assigned to this.isOpenUI according to your requirements.
+  * NBListAppletPR.js - example of the implementation for list applet, adjust the expression assigned to this.isOpenUI according to your requirements.
+
 ## View PR (optional)
 
 You can use the custom View PR:
