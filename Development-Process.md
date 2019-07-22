@@ -4,7 +4,7 @@ The Siebel development process remains similar, at a high level:
 - Configure View and Applets (including having controls added on the Applet Web Template) using the Siebel/Web Tools.
 - Create the Siebel Open UI Physical Renderers (PR) for Views/Applets. 
    - [Instantiate Nexus Bridge helper class](Creating-a-Nexus19-instance) e.g. as part of the PR or using any other option that's valid per your development approach.
-   - Controls that are configured on the Applet Web Template are available for Nexus Bridge thus making the field/value etc. manipulations possible.
+   - Controls that are configured on the Applet Web Template are available for Nexus Bridge thus making the field/value etc. manipulations possible. In the same time, try do not place the not used controls on the web template (should give small performance improvement) 
 - You need to deploy custom PR file for [each Siebel applet](Nexus-Bridge-Files-for-the-Open-UI-Framework#custom-applet-physical-renderer-files).
 - Build your custom Siebel UI with the help of modern web frameworks. Use the Nexus Bridge classes to display and manipulate the Siebel data and to honor all the existing Siebel business layer logic. 
 
