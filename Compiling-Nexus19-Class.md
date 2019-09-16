@@ -1,6 +1,6 @@
 ### [Home](Home)
 
-Compiling class is **optional** as a compiled Nexus Bridge class is already available under the `/packages/nexus19/dist` folder. 
+Compiling class is **optional** as a compiled Nexus Bridge class is already available under the `/packages/nexusBridge/dist` folder. 
 However if you would like to compile Nexus Bridge class per your requirements, follow the steps below.
 
 ### Prerequisites
