@@ -106,7 +106,7 @@ It works for applets and views templates, just take care where to put your web a
 
 ## Dual PR (optional)
 
-If you prefer to use the same applets for Siebel views and custom views, you can use the Dual PR approach (files could be found in `/packages/nexus19/dist/DUALPR`):
+If you prefer to use the same applets for Siebel views and custom views, you can use the Dual PR approach (files could be found in `/packages/nexus-bridge/SIEBEL/DUALPR`):
 * Static Files:
   * NBPR.js - contains the common functions to be used in NBDefaultFormAppletPR.js and NBDefaultListAppletPR.js.
   * NBDefaultFormAppletPR.js - PR for form applet, you don't need to modify it.
