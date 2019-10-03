@@ -3,11 +3,11 @@
 Make sure that Nexus Bridge library is loaded and available for application as described in [Nexus Bridge Setup](Setup Nexus19).
 
 ## Create a new instance of the Nexus Bridge
-The class definition is stored in `SiebelAppFacade.N19Helper`, and the new instance of the Nexus Bridge could be created using the instance of the applet's Presentation Model: `new SiebelAppFacade.N19Helper({pm})`.
+The class definition is stored in `SiebelAppFacade.NexusBridge`, and the new instance of the Nexus Bridge could be created using the instance of the applet's Presentation Model: `new SiebelAppFacade.NexusBridge({pm})`.
 
-The class also exported as ES6 class: `export default class Nexus19`. The name of the class could be changed in future.
+The class also exported as ES6 class: `export default class Nexus`. The name of the class could be changed in future.
 
-*Note:* In future the `Nexus Bridge` will be publsihed as an npm package, so the application could install it as a dependency. In the same time, we are planning to remove the injection of the class into `SiebelAppFacade.N19Helper`.
+*Note:* In future the `Nexus Bridge` will be publsihed as an npm package, so the application could install it as a dependency. 
 
 Please pay attention to the optional creation settings: [`convertDates`](./Localization-and-Internationalization#date-and-datetime-values), [`returnRawNumbers`](./Localization-and-Internationalization#numbers), and [`returnRawCurrencies`](./Localization-and-Internationalization#currencies).
 
@@ -22,11 +22,11 @@ The Nexus Bridge instances are not independent. Standard Siebel functionality is
 The external application can use the following approach to create the instances of `Nexus Bridge` class for each applet:
 
 ```js
-  SiebelAppFacade.N19 = SiebelAppFacade.N19 || {};
+  SiebelAppFacade.NB = SiebelAppFacade.NB || {};
   const appletmap = SiebelApp.S_App.GetActiveView().GetAppletMap();
   for (const applet in appletmap) {
     const pm = appletmap[applet].GetPModel();
-    SiebelAppFacade.N19[appletName] = new SiebelAppFacade.N19Helper({ pm, convertDates: true });
+    SiebelAppFacade.NB[appletName] = new SiebelAppFacade.NexusBridge({ pm, convertDates: true });
   }
 ```
 

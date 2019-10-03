@@ -72,7 +72,7 @@ None of the methods are supposed to be called from the external application. The
 It instantiates the pick applet, checks the length of the record set, queries in the recordset, and picks the record.
 
 ```js
-var obj = await n19helper.showPickApplet('Audit Employee Last Name', true, null);
+var obj = await nexus.showPickApplet('Audit Employee Last Name', true, null);
 if (obj.appletName != 'Pharma Employee Pick Applet') {
   alert('Pharma Employee Pick Applet is not created');
 }

@@ -1,6 +1,6 @@
 ### [Home](Home)
 
-This class is put into `SiebelAppFacade` as `SiebelAppFacade.N19Helper`. It extends the base class and intended to instantiate the regular form and list Siebel applets.
+This class is put into `SiebelAppFacade` as `SiebelAppFacade.NexusBridge`. It extends the base class and intended to instantiate the regular form and list Siebel applets.
 
 ## Attributes
 `n19popupController` - this attribute contains the reference to the singleton instance of N19popupController class. 

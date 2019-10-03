@@ -18,8 +18,8 @@ There are two input parameters
 
 The example of the calling the `getMVF` method 
 ```js
-const ret = await n19helper.getMVF(
-  n19helper.getRawRecordSet().map(el => el.Id),
+  const ret = await nexus.getMVF(
+  nexus.getRawRecordSet().map(el => el.Id),
   {
     Organization: ['Organization', 'Organization Id'],
     'Sales Rep': ['Active Login Name', 'First Name', 'Last Name'],
