@@ -9,7 +9,7 @@ Please take into account that even if we skip displaying the modal dialog, the S
 
 ## Overview
 The current solution was tested with pick applets and shuttle applets. The tested functionality:
-* Shuttle Applets (as it contains from two applets, the two instances of the helper class are created on instantiating the applet)
+* Shuttle Applets (as it contains from two applets, the two instances of the Nexus Bridge are created on instantiating the applet)
   * Navigating and searching in the association and MVG applets.
   * Adding the record(s) into the multi-value group, and deleting the record(s) from the group.
   * Setting the value of the SSA Primary Field (using the regular SetControlValue method).
@@ -27,7 +27,7 @@ The current solution was tested with pick applets and shuttle applets. The teste
 
 ### Popup Applet Class (n19popupApplet)
 
-This section describes only the popup specific methods, in addition to the method mentioned here, all other methods of the class work for the popup applet, e.g. methods for searching, navigation, and data manipulations. 
+This section describes only the popup specific methods, in addition to the methods mentioned here, all other methods of the class work for the popup applet, e.g. methods for searching, navigation, and data manipulations. 
 
 #### Public Methods
 * `addRecords(cb)` returns Boolean. Adds a record positioned (or several selected records) in the association applet into the MVG applet. 
@@ -40,7 +40,7 @@ This section describes only the popup specific methods, in addition to the metho
 
 This class is a singleton, and the instance is responsible for:
 * overriding the Siebel code that displays the applet UI.
-* resolving the promise and creating the popup applet instances for the popup applet. Please take into account that the external application becomes responsible for ["closing" the popup applet](#closing-the-popup-applet)
+* resolving the promise with the popup applet information when a popup applet is instantiated. Please take into account that the external application becomes responsible for ["closing" the popup applet](#closing-the-popup-applet)
 * "closing" the previously opened popup applet first if another popup applet is opening. Actually, it is not closing, but destroying the instance of the applet. 
 
 None of the methods are supposed to be called from the external application. The public methods of these class are expected to be called only from the instance of the main class.
@@ -55,12 +55,12 @@ None of the methods are supposed to be called from the external application. The
 
 * When the promise is resolved, it returns an object with the following properties:
   * `appletName` - the Siebel Tools name of the instantiated applet.
-  * `popupAppletN19` - the instance of the popup applet class (n19popupApplet) for the instantiated MVG or pick applet.
-  * `assocAppletN19` - this property is optional, and exist only for the shuttle applet - the instance of popup applet class (n19popupApplet) for the instantiated association applet.
-  * `selectedRecordSet` - the output of the `getControlsRecordSet` for the `mvg` applet.
-  * `availableRecordSet` - the output of the `getControlsRecordSet` for the `assoc` or `mvg` applet. 
+  * `popupAppletN19` - the instance of the Nexus Bridge (n19popupApplet) for the instantiated MVG or pick applet.
+  * `assocAppletN19` - this property is optional, and exist only for the shuttle applet - the instance of the Nexus Bridge (n19popupApplet) for the instantiated association applet.
+  * `applet`
+  * `assocApplet` 
 
-* `_openAssocApplet(newRecordFunc, cb)` returns the same Promise as above `{appeletName, popupAppletN19}`.
+* `_openAssocApplet(newRecordFunc, cb)` returns the same Promise as above `{appletName, applet, popupAppletN19}`.
 
 #### Private Methods
 * `IsPopupOpen()`. Static method. It checks if there is already instantiated popup applet.
@@ -92,11 +92,11 @@ if (found !== 1) {
  }
 ```
 
-The example above and more examples with the shuttle applet could be found in the [sample PR](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/PUBLIC/HLSCaseFormAppletPR.js):
+The example above and more examples with the shuttle applet could be found in the `HLSCaseFormAppletPR.js`:
 * changing the primary in MVG field
 * adding the values into MVG field, and also deleting
 
-Disclaimer: please take into the account that the [sample PR](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/PUBLIC/HLSCaseFormAppletPR.js) is just an example, and it doesn't implement the best approach for the implementation. Many things are skipped to keep the example simpler.
+Disclaimer: please take into the account that the `HLSCaseFormAppletPR.js` is just an example, and it doesn't implement the best approach for the implementation. Many things are skipped to keep the example more simple.
 
 ### Simple Example with Association Applet
 For child applet in M:M relationship context, the `NewMethod` displays the association applet, and the `CreateRecord` creates a new record that will be associated on commit. There is a simple example of association the record using the standalone association applet.
@@ -113,7 +113,7 @@ nexus.openAssocApplet((obj)=>{
 This is just an example, it does not check if the record is found in the association applet or if the record is already associated. If the record is associated, the `The selected record has already been added to the list. Please add another record or close the pop-up list and continue. (SBL-DAT-00357)` error message is displayed. The same method could be used to associate several records at once.
 
 ### Closing the Popup Applet
-Please take into the account that when the popup applet is instantiated, the external application becomes responsible for closing the popup applet. With Nexus Bridge it is possible to update other controls when the popup applet is "open", however it could bring us to data corruption as the Siebel Presentation Model for the originating applet is not updated (e.g. when IsPostChanges control is updated). Therefore the best practice is always explicitly close the popup applet, and don't update the controls on other applets when the popup applet is "open". Maybe it needs to be checked internally in the Nexus Bridge code.
+Please take into the account that when the popup applet is instantiated, the external application becomes responsible for closing the popup applet. With the Nexus Bridge it is possible to update other controls when the popup applet is "open", however it could bring us to data corruption as the Siebel Presentation Model for the originating applet is not updated (e.g. when IsPostChanges control is updated). Therefore the best practice is always explicitly close the popup applet, and don't update the controls on other applets when the popup applet is "open". Maybe it needs to be checked internally in the Nexus Bridge code.
 
 The popup could be implicitly or explicitly closed:
 * When the external application explicitly "closes" the instantiated popup applet. It is safer to do before any server involved actions, e.g. the committing the parent record; otherwise, the server could be confused and return the error. 
