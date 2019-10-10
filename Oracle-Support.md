@@ -1,6 +1,6 @@
 ### [Home](Home)
 
-## Oracle Support for Nexus’19 approach
+## Oracle Support for the Nexus Bridge approach
 The standard Siebel approach for UI creation is doing required configuration in Siebel Tools and having Siebel automatically render UI for you. If this approach does not work, you can raise tickets to Oracle Support and they investigate and resolve those tickets with you. 
 
 If you write your own custom code for rendering parts of the UI using jQuery, and your code does not work, Oracle Support won't be able to help you.  In that case, official Oracle support ends with the documented methods and properties of Open UI.
