@@ -2,8 +2,8 @@
 * ##### [What is Nexus Bridge](overview#what-is-nexus19)
 * ##### [Features](Features)
 * ##### [Safe Harbor Statement](Safe-Harbor-Statement)
-* ##### [License(MIT)](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/LICENSE)
-* ##### [Contributing](https://cbox.ideaportriga.lv/oleg.koleskin/n19helper/blob/master/CONTRIBUTING.md)
+* ##### [License(MIT)](/oleg.koleskin/n19helper/blob/master/LICENSE)
+* ##### [Contributing](/oleg.koleskin/n19helper/blob/master/CONTRIBUTING.md)
 
 #### Setup
 * ##### [Setup Nexus Bridge](Setup-Nexus-Bridge)
