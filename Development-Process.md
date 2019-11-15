@@ -12,7 +12,7 @@ The Siebel development process remains similar, at a high level:
 
 #### Siebel
 
-* Nexus uses the name of the controls as specified in the Siebel Tools, therefore it is better to specify the names of the controls without spaces.
+* Nexus uses the name of the controls as specified in the Siebel Tools, therefore it is better to specify the names of the controls without spaces. An alternate option that you could consider name the controls as the underlying business components fields.
 * The applets' controls and list columns that expose the picklists:
   * `HTML Type` - `Text`, not `Field`
   * `Runtime` - `Y`
