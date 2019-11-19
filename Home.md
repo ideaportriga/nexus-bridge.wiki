@@ -3,7 +3,6 @@ This wiki describes the `Nexus Bridge`, it classes, their methods, and how to us
 ## Overview
 * ##### [What is Nexus Bridge](overview#what-is-nexus19)
 * ##### [Features](Features)
-* ##### [Safe Harbor Statement](Safe-Harbor-Statement)
 * ##### [License (MIT)](/ideaportriga/siebel-nexus-bridge/blob/master/LICENSE)
 * ##### [Contributing](/ideaportriga/siebel-nexus-bridge/blob/master/CONTRIBUTING.md)
 
