@@ -27,5 +27,5 @@ This wiki describes the `Nexus Bridge`, it classes, their methods, and how to us
      * [Change Records](change-records)
 * ##### [main](main-class)
 * ##### [N19popupApplet and N19popupController](N19popupApplet-and-N19popupController)
-## [Oracle Support(expected)](oracle-support)
+## [Oracle Support](oracle-support)
 ## [Known Issues and Possible Improvements](Known-issues)
