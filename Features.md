@@ -12,5 +12,3 @@
 * Supports picking of a record (pick applet).
 * Supports associating of a record (association applet only).
 * Change Records functionality.
-
-### [Home](Home)
