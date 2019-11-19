@@ -46,4 +46,3 @@ This guide will help you to setup the Nexus Bridge JavaScript library. Local Sie
 1. ### That's it!
     You can also explore lightweight Nexus Bridge library usage [examples](Quick-Start-Examples).
 
-### [Home](Home)
