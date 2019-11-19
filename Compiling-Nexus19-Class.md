@@ -25,6 +25,3 @@ OR
 ```bash
 yarn build
 ```
-
-
-### [Home](Home)
