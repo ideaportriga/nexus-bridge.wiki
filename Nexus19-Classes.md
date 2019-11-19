@@ -12,4 +12,3 @@ Currently, the helper class implemented as ES6 class with all methods visible pu
 
 ![N19 Class Diagram](/img/N19Classes.png)
 
-### [Home](Home)
