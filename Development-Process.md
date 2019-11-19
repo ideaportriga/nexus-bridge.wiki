@@ -28,4 +28,3 @@ The Siebel development process remains similar, at a high level:
 * Prefer to manipulate with not formatted values (number, currency, date).
 * Do not call the setControlValue on each type in your control, in most scenarios "on blur" update will be enough.
 
-### [Home](Home)
