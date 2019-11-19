@@ -16,5 +16,3 @@ You can view the document [here](https://docs.google.com/a/ideaportriga.lv/sprea
 As long as you understand the boundaries of the Oracle Support for the Nexus Bridge and agree to those, Oracle does not object to the approach of customizing PRs using React, Vue.js, and Angular and having the Nexus Bridge as a wrapper of PMs.
 
 Our ultimate goal is that Oracle takes over the support for the Nexus Bridge, making it the official way for rendering UI using modern web frameworks.
-
-### [Home](Home)
