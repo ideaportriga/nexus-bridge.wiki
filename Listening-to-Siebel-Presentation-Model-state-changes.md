@@ -19,4 +19,3 @@ The subscribed functions do not receive any input parameters now, and the called
 
 In addition, all approaches should call the `getDynamicLOV(name)` to get the available values for the dynamic picklists. 
 
-### [Home](Home)
