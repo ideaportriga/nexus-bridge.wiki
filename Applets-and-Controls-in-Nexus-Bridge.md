@@ -55,4 +55,3 @@ This section describes some prominent attributes of the control:
 
 There is also the `getLOV(controlName)` method that checks the type of the control and calls internally `getStaticLOV` or `getDynamicLOV`
 
-### [Home](Home)

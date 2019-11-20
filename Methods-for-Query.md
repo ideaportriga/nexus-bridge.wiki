@@ -19,4 +19,3 @@ Both asynchronous query methods - `queryById` and `query` - returns promise, the
 * `_getControlInputNameForIdQuery()`. As query by id (`queryId`) uses the control to put the typed search expression as the user does searching by Id, the control should not be the checkbox (maybe also the datetime control doesn't work?). 
 * `_newQuery`. Called by the public query methods to invoke the new query.
 
-### [Home](Home)

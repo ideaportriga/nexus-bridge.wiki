@@ -32,4 +32,3 @@ The external application can use the following approach to create the instances 
 
 The created instances of the `Nexus Bridge` is not necessarily needed to be stored in `SiebelAppFacade`.
 
-### [Home](Home)

@@ -22,4 +22,3 @@ This class is put into `SiebelAppFacade` as `SiebelAppFacade.NexusBridge`. It ex
 ### Private Methods
 * `_showPopupApplet(name, hide, cb)` - does some validations and preparations, and calls the `showPopupApplet` method of the popup controller class.
 
-### [Home](Home)

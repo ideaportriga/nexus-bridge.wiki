@@ -50,4 +50,3 @@ The example of the output
 ```
 For now, only `SSA Primary Field` is converted Y/N => true/false and otherwise.
 
-### [Home](Home)

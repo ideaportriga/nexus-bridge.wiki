@@ -84,4 +84,3 @@ All data manipulation methods could change the state of the presentation model.
 * `_retrieveData(amount)`. Fetched the asked amount of records and returns the object with two values - boolean if there are more records, and the combined *raw* recordset with the asked amount of the records (the actually returned amount could be different depending on the amount of the available records, and fetch size. It doesn't care about the initial positioning of the cursor, so the calling procedure should set the cursor explicitly. When the amount is 0, it fetches all records. It is not clear if this method is going to be kept in the next version. It is preferable and easier to increase the value of the `HTML Number Of Rows` applet property.
 * `getFieldToControlMap` - returns the object where the keys are the fields names, and the values are controls names; the created object is cached into the `fieldToControlMap` property of the class.
 
-### [Home](Home)

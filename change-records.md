@@ -20,4 +20,3 @@ The same behavior as in Siebel in case of error - the error message is displayed
 
 Keep in mind that the selection remains when the process is completed.
 
-### [Home](Home)

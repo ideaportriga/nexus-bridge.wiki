@@ -122,4 +122,3 @@ The popup could be implicitly or explicitly closed:
   * pm.AttachNotificationHandler for generic notifications (consts.get('SWE_PROP_BC_NOTI_GENERIC')) of the ClosePopup type (consts.get('SWE_PROP_NOTI_TYPE')). Not a good option, as we need to reattach this notification handler when the instance of the Siebel Presentation Model is destroyed. The same applies if we add the method for the InvokeMethod to handle the CloseApplet.
   * Override SiebelApp.S_App.BusComp.prototype.HandleServerNotifications (called from the `Ct` function) or SiebelApp.S_App.constructor.prototype.DelegateResponse to check if there is a JSSPropertySet in childArray: where propArray has type is equal to ClosePopup.
 
-### [Home](Home)
