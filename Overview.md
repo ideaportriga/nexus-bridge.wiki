@@ -2,8 +2,6 @@
 
 # What is Nexus Bridge
 
-Nexus Bridge is an open-source JavaScript library that wraps the Siebel Open UI Presentation Model layer and exposes the necessary methods that allow building UI for Siebel using modern Javascript frameworks like React, Angular or Vue.js. 
-
-![image](img/nexus.png)
+The Nexus Bridge is an open-source JavaScript library, which helps developers to bridge the gap between the jQuery-based API for OpenUI and modern frameworks, including React, Vue.js, or Angular.
 
 Read more about the [Nexus Bridge](https://pro.ideaportriga.com/offers/siebel-nexus19)
