@@ -6,4 +6,4 @@ The Nexus Bridge is an open-source JavaScript library, which helps developers to
 
 Read more about the [Nexus Bridge](https://pro.ideaportriga.com/offers/siebel-nexus19)
 
-[Nexus Bridge](img/nexus.png)
+![Nexus Bridge](img/nexus.png)
