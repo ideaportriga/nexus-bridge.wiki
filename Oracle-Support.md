@@ -10,4 +10,4 @@ The same approach applies to the custom code written using another JavaScript fr
 
 Siebel team at Oracle has reviewed the code of the Nexus Bridge JavaScript library, paying careful attention to how it uses the Open UI methods and properties. Based on Oracle comments, we refactored the code, and now all major Oracle concerns have been addressed. Oracle accepts that the Siebel customers build the custom PR applications using various JavaScript frameworks and the Nexus Bridge, as long as the customers understand the scope of the Oracle Support explained above.
 
-Follow [this link](https://github.com/OracleSiebel/ConfiguringSiebel/tree/master/ExampleCode/Open%20UI/Nexus%20Bridge) 
+Follow [this link](https://github.com/OracleSiebel/ConfiguringSiebel/tree/master/ExampleCode/Open%20UI/Nexus%20Bridge) to read Oracle reference for the Nexus Bridge.
