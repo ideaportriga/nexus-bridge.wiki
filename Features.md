@@ -1,6 +1,6 @@
 ### [Home](Home)
 
-`Nexus Bridge` allows to use the following Siebel features:
+The Nexus Bridge allows to use the following Siebel features:
 
 * Creates a list of available controls with their static and dynamic properties, e.g., Name, Label, ReadOnly, etc. 
 * Supports navigation through a business component record sets (NextRecord, NextRecordSet, PrevRecord, PrevRecordSet, PositionOnRow), and fetching the records from the server when needed.
