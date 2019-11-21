@@ -6,4 +6,4 @@ Nexus Bridge is an open-source JavaScript library that wraps the Siebel Open UI 
 
 ![image](img/nexus.png)
 
-Read more about the [Nexus Bridgehere](https://pro.ideaportriga.com/offers/siebel-nexus19)
+Read more about the [Nexus Bridge](https://pro.ideaportriga.com/offers/siebel-nexus19)
