@@ -28,4 +28,3 @@ Wiki describes the `Nexus Bridge`, it classes, their methods, and how to use the
 * ##### [main](main-class)
 * ##### [N19popupApplet and N19popupController](N19popupApplet-and-N19popupController)
 ## [Oracle Support](oracle-support)
-## [Known Issues and Possible Improvements](Known-issues)
