@@ -1,5 +1,3 @@
-### [Home](Home)
-
 ## Public Methods
 * `queryById(id, cb)`. The first parameter is the value of row id of the record to be found. Send the empty string or no string to make the empty query (something similar to ClearToQuery/ExecuteQuery)
 * `queryByIdSync(id)`. Accept the single row id value or the array of the row id to be found. Returns the amount of found records.
