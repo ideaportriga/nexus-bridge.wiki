@@ -15,7 +15,7 @@ Wiki describes the Nexus Bridge library, it classes, their methods, and how to u
 * #### [Quick Start Examples](Quick-Start-Examples)
 
 ## Get Started
-* #### [Available Features](Features)
+* #### [Available Features](Available-Features)
 * #### [Development Process](Development-Process)
 * #### [Creating a Nexus Bridge instance](Creating-a-Nexus-Bridge-instance)
 * #### [Applets and Controls in Nexus Bridge](Applets-and-Controls-in-Nexus-Bridge)
