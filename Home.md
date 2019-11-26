@@ -1,7 +1,7 @@
 Wiki describes the `Nexus Bridge`, it classes, their methods, and how to use them with Oracle Siebel CRM. 
 
 ## Overview
-* #### [What is Nexus Bridge](overview#what-is-nexus19)
+* #### [What is Nexus Bridge](overview#what-is-nexus-bridge)
 * #### [Oracle Support](oracle-support)
 * #### [License (MIT)](/ideaportriga/siebel-nexus-bridge/blob/master/LICENSE)
 * #### [Contributing](/ideaportriga/siebel-nexus-bridge/blob/master/CONTRIBUTING.md)
@@ -16,11 +16,11 @@ Wiki describes the `Nexus Bridge`, it classes, their methods, and how to use the
 ## Get Started
 * #### [Available Features](Features)
 * #### [Development Process](Development-Process)
-* #### [Creating a Nexus Bridge instance](Creating-a-Nexus19-instance)
+* #### [Creating a Nexus Bridge instance](Creating-a-Nexus-Bridge-instance)
 * #### [Applets and Controls in Nexus Bridge](Applets-and-Controls-in-Nexus-Bridge)
      * [Localization and Internationalization](Localization-and-Internationalization)
 * #### [Listening to Siebel Presentation Model state changes](Listening-to-Siebel-Presentation-Model-state-changes)
-* #### [Class Hierarchy Diagram](Nexus19-Classes)
+* #### [Class Hierarchy Diagram](Nexus-Bridge-Classes)
 
 ## API Reference
 * #### [N19baseApplet](N19baseApplet-Class)
