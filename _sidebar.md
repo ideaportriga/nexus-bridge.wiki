@@ -1,9 +1,9 @@
 #### Overview
 * ##### [What is Nexus Bridge](overview#what-is-nexus19)
+* ##### [Oracle Support](oracle-support)
 * ##### [Features](Features)
 * ##### [License(MIT)](/ideaportriga/siebel-nexus-bridge/blob/master/LICENSE)
 * ##### [Contributing](/ideaportriga/siebel-nexus-bridge/blob/master/CONTRIBUTING.md)
-* ##### [Oracle Support](oracle-support)
 
 #### Setup
 * ##### [Setup Nexus Bridge](Setup-Nexus-Bridge)
