@@ -1,5 +1,3 @@
-### [Home](Home)
-
 The Nexus Bridge provides an API to do everything the custom PR applications would need, e.g:
 
 * Get a list of available controls/list columns on the applet with their static and dynamic properties
