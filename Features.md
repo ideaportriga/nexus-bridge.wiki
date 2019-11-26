@@ -1,14 +1,12 @@
 ### [Home](Home)
 
-The Nexus Bridge allows to use the following Siebel features:
+The Nexus Bridge provides an API to do everything the custom PR applications would need, e.g:
 
-* Creates a list of available controls with their static and dynamic properties, e.g., Name, Label, ReadOnly, etc. 
-* Supports navigation through a business component record sets (NextRecord, NextRecordSet, PrevRecord, PrevRecordSet, PositionOnRow), and fetching the records from the server when needed.
-* Supports the navigation between views (Drilldown, GoToView).
-* Supports the data manipulation methods (SetControlValue, WriteRecord, NewRecord, UndoRecord, DeleteRecord). Pay attention that the logic specified in the Siebel Tools and the Siebel Application effective during the manipulation with the Siebel Data. It means all server scripts, including applets, all business component configuration, DVM, state models, etc. are effective  (it was not tested with the old-fashion browser scripts created in the Siebel Tools, but it is expected that it works as well). 
-* Supports querying of a business component by id and by the search criteria (using Siebel Query Language expressions).
-* Supports static and dynamic LOVs, including hierarchical and with a search specification or a state model.
-* Supports editing MVG fields (shuttle applet). 
-* Supports picking of a record (pick applet).
-* Supports associating of a record (association applet only).
-* Change Records functionality.
+* Get a list of available controls/list columns on the applet with their static and dynamic properties
+* Navigate through a business component record set and fetch records from the server when needed.
+* Navigate between Siebel Views
+* Query the business component
+* Modify a record in the business component (create a new record, save, delete, undo)
+* Update controls'/list columns' values
+* Display available values in LOVs.
+* Work with popup applets (including pick, association, and shuttle applets) and manipulate their data
