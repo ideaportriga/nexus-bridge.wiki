@@ -3,6 +3,7 @@
 * ##### [Features](Features)
 * ##### [License(MIT)](/ideaportriga/siebel-nexus-bridge/blob/master/LICENSE)
 * ##### [Contributing](/ideaportriga/siebel-nexus-bridge/blob/master/CONTRIBUTING.md)
+* ##### [Oracle Support](oracle-support)
 
 #### Setup
 * ##### [Setup Nexus Bridge](Setup-Nexus-Bridge)
@@ -25,5 +26,4 @@
      * [Change Records](change-records)
 * ##### [main](main-class)
 * ##### [N19popupApplet and N19popupController](N19popupApplet-and-N19popupController)
-#### [Oracle Support](oracle-support)
-#### [Known Issues and Possible Improvements](Known-issues)
+
