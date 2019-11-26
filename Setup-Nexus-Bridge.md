@@ -24,8 +24,7 @@ This guide will help you to setup the Nexus Bridge JavaScript library. Local Sie
          * add a new record under **Object Expression** with: **Level:** `1`
          * add a new record under **Files** with: **Name:** `siebel/custom/NexusBridge.js`
 
-    * Empty browser cache and hard reload 
-    *(e.g. using Chrome: press F12, then right-click a browser Refresh button and press ‘Empty Cache and Hard Reload’)*
+    * Empty browser cache and hard reload *(e.g. using Chrome: press F12, then right-click a browser Refresh button and press ‘Empty Cache and Hard Reload’)*
 
     * Restart Siebel Client application
 
