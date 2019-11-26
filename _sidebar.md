@@ -14,7 +14,7 @@
 ### Get Started
 * #### [Available Features](Available-Features)
 * #### [Development Process](Development-Process)
-* #### [Creating a Nexus Bridge instance](Creating-a-Nexus19-instance)
+* #### [Creating a Nexus Bridge instance](Creating-a-Nexus-Bridge-instance)
 * #### [Applets and Controls in Nexus Bridge](Applets-and-Controls-in-Nexus-Bridge)
      * [Localization and Internationalization](Localization-and-Internationalization)
 * #### [Listening to Siebel Presentation Model state changes](Listening-to-Siebel-Presentation-Model-state-changes)
