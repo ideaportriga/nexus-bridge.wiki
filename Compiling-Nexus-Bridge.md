@@ -1,5 +1,3 @@
-### [Home](Home)
-
 Compiling the Nexus Bridge is **optional** as the compiled Nexus Bridge library is already available under the `/packages/nexus-bridge/dist` folder. 
 
 However if you would like to compile `Nexus Bridge` per your requirements, follow the steps below.
