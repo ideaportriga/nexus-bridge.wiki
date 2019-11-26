@@ -14,7 +14,7 @@ Wiki describes the `Nexus Bridge`, it classes, their methods, and how to use the
      * [Nexus Bridge class manual compile](Compiling-Nexus19-Class)
 * #### [Quick Start Examples](Quick-Start-Examples)
 
-## Usage
+## Getting Started
 * #### [Development Process](Development-Process)
 * #### [Creating a Nexus Bridge instance](Creating-a-Nexus19-instance)
 * #### [Applets and Controls in Nexus Bridge](Applets-and-Controls-in-Nexus-Bridge)
