@@ -1,7 +1,3 @@
-### [Home](Home)
-
-# Change Records
-
 It is implemented using the Siebel Applet - `Change Records Popup Applet (SWE)`
 	
 Example of the usage:
