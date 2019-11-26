@@ -8,8 +8,7 @@
 ### Setup
 * #### [Setup Nexus Bridge](Setup-Nexus-Bridge)
      * [Nexus Bridge class manual compile](Compiling-Nexus19-Class)
-
-### [Quick Start Examples](Quick-Start-Examples)
+* #### [Quick Start Examples](Quick-Start-Examples)
 
 ### Usage
 * #### [Development Process](Development-Process)
