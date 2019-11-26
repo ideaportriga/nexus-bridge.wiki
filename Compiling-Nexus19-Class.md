@@ -4,7 +4,7 @@ Compiling class is **optional** as a compiled Nexus Bridge class is already avai
 However if you would like to compile Nexus Bridge class per your requirements, follow the steps below.
 
 ### Prerequisites
-To compile the project you need `Node.js` to be installed and Nexus 19 project to be cloned.
+To compile the project you need `Node.js` to be installed and the Nexus Bridge repository to be cloned.
 
 ### Install dependencies
 
