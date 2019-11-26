@@ -1,6 +1,6 @@
 ### [Home](Home)
 
-This section describes the methods of the N19 BS business service.
+This section describes the methods of the `N19 BS` business service.
 
 ## Method Refresh
 Calls the `RefreshBusComp` method on the specified by the `name` input parameter business component in the active business object.
