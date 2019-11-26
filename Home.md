@@ -8,7 +8,7 @@ Wiki describes the Nexus Bridge library, it classes, their methods, and how to u
 
 ## Setup
 * #### [Setup Nexus Bridge](Setup-Nexus-Bridge)
-     * [Nexus Bridge Files for the Open UI Framework](Nexus-Bridge-Files-for-the-Open-UI-Framework)
+     * [PR Files](Nexus-Bridge-PR-Files)
      * [Nexus Bridge Siebel Business Service](Nexus-Bridge-Siebel-Business-Service)
      * [Compiling Nexus Bridge](Compiling-Nexus-Bridge)
 * #### [Quick Start Examples](Quick-Start-Examples)
