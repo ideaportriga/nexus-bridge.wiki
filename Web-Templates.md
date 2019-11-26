@@ -1,6 +1,4 @@
-## Nexus Bridge Siebel Web Templates (optional)
-
-Siebel server-side rendered HTML could appear for a short time while loading the view; to eliminate this blinking you could modify the existing web templates or create the custom web templates. Note that loading the custom web templates using Siebel manifests does not work for popup applets (at least in 16.19).
+Siebel server-side rendered HTML could appear for a short time while loading the view; to eliminate this blinking you could modify the existing web templates or create the custom web templates.
 
 ### List Applet Template (optional)
 
