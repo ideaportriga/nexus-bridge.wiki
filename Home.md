@@ -9,9 +9,9 @@ Wiki describes the `Nexus Bridge`, it classes, their methods, and how to use the
 
 ## Setup
 * #### [Setup Nexus Bridge](Setup-Nexus-Bridge)
+     * [Nexus Bridge Files for the Open UI Framework](Nexus-Bridge-Files-for-the-Open-UI-Framework)
+     * [Nexus Bridge Siebel Business Service](Nexus19-Siebel-Business-Service)
      * [Nexus Bridge class manual compile](Compiling-Nexus19-Class)
-* #### [Nexus Bridge Files for the Open UI Framework](Nexus-Bridge-Files-for-the-Open-UI-Framework)
-* #### [Nexus Bridge Siebel Business Service](Nexus19-Siebel-Business-Service)
 * #### [Quick Start Examples](Quick-Start-Examples)
 
 ## Usage
