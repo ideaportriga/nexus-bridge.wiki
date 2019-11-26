@@ -1,8 +1,6 @@
 ## Nexus Bridge Default Applet PR
 
-*You need to copy the file `NBDefaultAppletPR` into your `SIEBEL/CUSTOM` folder as written in [Setup Nexus Bridge](Setup-Nexus-Bridge#copy-the-file-nbdefaultappletprjs-from-packagesnexus19distpublic-into-your-your-custom-scripts-siebel-folder) :*
-
-You do not need to modify this file. 
+You need to copy the file `NBDefaultAppletPR` into your `SIEBEL/CUSTOM` folder as written in [Setup Nexus Bridge](Setup-Nexus-Bridge#copy-the-file-nbdefaultappletprjs-from-packagesnexus19distpublic-into-your-your-custom-scripts-siebel-folder). This file is not supposed to be modified.
 
 ## Custom Applet Physical Renderer Files
 
