@@ -1,5 +1,5 @@
 ### Overview
-* #### [What is Nexus Bridge](overview#what-is-nexus19)
+* #### [What is Nexus Bridge](overview#what-is-nexus-bridge)
 * #### [Oracle Support](oracle-support)
 * #### [License(MIT)](/ideaportriga/siebel-nexus-bridge/blob/master/LICENSE)
 * #### [Contributing](/ideaportriga/siebel-nexus-bridge/blob/master/CONTRIBUTING.md)
@@ -18,7 +18,7 @@
 * #### [Applets and Controls in Nexus Bridge](Applets-and-Controls-in-Nexus-Bridge)
      * [Localization and Internationalization](Localization-and-Internationalization)
 * #### [Listening to Siebel Presentation Model state changes](Listening-to-Siebel-Presentation-Model-state-changes)
-* #### [Class Hierarchy Diagram](Nexus19-Classes)
+* #### [Class Hierarchy Diagram](Nexus-Bridge-Classes)
 
 ### API Reference
 * #### [N19baseApplet](N19baseApplet-Class)
