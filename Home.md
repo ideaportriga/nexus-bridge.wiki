@@ -10,17 +10,16 @@ Wiki describes the `Nexus Bridge`, it classes, their methods, and how to use the
 ## Setup
 * #### [Setup Nexus Bridge](Setup-Nexus-Bridge)
      * [Nexus Bridge class manual compile](Compiling-Nexus19-Class)
-
+* #### [Nexus Bridge Files for the Open UI Framework](Nexus-Bridge-Files-for-the-Open-UI-Framework)
+* #### [Nexus Bridge Siebel Business Service](Nexus19-Siebel-Business-Service)
 * #### [Quick Start Examples](Quick-Start-Examples)
 
 ## Usage
 * #### [Development Process](Development-Process)
-* #### [Nexus Bridge Files for the Open UI Framework](Nexus-Bridge-Files-for-the-Open-UI-Framework)
 * #### [Creating a Nexus Bridge instance](Creating-a-Nexus19-instance)
 * #### [Applets and Controls in Nexus Bridge](Applets-and-Controls-in-Nexus-Bridge)
      * [Localization and Internationalization](Localization-and-Internationalization)
 * #### [Listening to Siebel Presentation Model state changes](Listening-to-Siebel-Presentation-Model-state-changes)
-* #### [Nexus Bridge Siebel Business Service](Nexus19-Siebel-Business-Service)
 
 ## Classes
 * #### [Class Hierarchy Diagram](Nexus19-Classes)
