@@ -1,5 +1,3 @@
-### [Home](Home)
-
 ## Standard and Popup Applets
 
 The Nexus Bridge distinguishes the two main types of the Siebel applets:
