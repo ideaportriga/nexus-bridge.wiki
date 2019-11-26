@@ -12,7 +12,7 @@
 * #### [Quick Start Examples](Quick-Start-Examples)
 
 ### Getting Started
-* #### [Features](Features)
+* #### [Available Features](Available-Features)
 * #### [Development Process](Development-Process)
 * #### [Creating a Nexus Bridge instance](Creating-a-Nexus19-instance)
 * #### [Applets and Controls in Nexus Bridge](Applets-and-Controls-in-Nexus-Bridge)
