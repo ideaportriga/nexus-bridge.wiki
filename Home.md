@@ -1,7 +1,7 @@
 Wiki describes the `Nexus Bridge`, it classes, their methods, and how to use them with Oracle Siebel CRM. 
 
 ## Overview
-* ##### [What is Nexus Bridge](overview#what-is-nexus19)
+* #### [What is Nexus Bridge](overview#what-is-nexus19)
 * ##### [Oracle Support](oracle-support)
 * ##### [Features](Features)
 * ##### [License (MIT)](/ideaportriga/siebel-nexus-bridge/blob/master/LICENSE)
