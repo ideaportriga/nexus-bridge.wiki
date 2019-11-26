@@ -1,5 +1,3 @@
-### [Home](Home)
-
 The Siebel development process remains similar, at a high level:
 - Configure View and Applets (including having controls added on the Applet Web Template) using the Siebel/Web Tools.
 - Create the Siebel Open UI Physical Renderers (PR) for Views/Applets. 
