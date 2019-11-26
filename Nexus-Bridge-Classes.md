@@ -1,5 +1,3 @@
-### [Home](Home)
-
 ## Nexus Bridge Classes
 
 There are four main classes:
