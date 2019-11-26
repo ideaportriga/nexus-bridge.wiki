@@ -1,5 +1,3 @@
-### [Home](Home)
-
 This class is put into `SiebelAppFacade` as `SiebelAppFacade.NexusBridge`. It extends the base class and intended to instantiate the regular form and list Siebel applets.
 
 ## Attributes
