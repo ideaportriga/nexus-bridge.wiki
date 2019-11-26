@@ -2,6 +2,7 @@ Wiki describes the `Nexus Bridge`, it classes, their methods, and how to use the
 
 ## Overview
 * ##### [What is Nexus Bridge](overview#what-is-nexus19)
+* ##### [Oracle Support](oracle-support)
 * ##### [Features](Features)
 * ##### [License (MIT)](/ideaportriga/siebel-nexus-bridge/blob/master/LICENSE)
 * ##### [Contributing](/ideaportriga/siebel-nexus-bridge/blob/master/CONTRIBUTING.md)
@@ -27,4 +28,3 @@ Wiki describes the `Nexus Bridge`, it classes, their methods, and how to use the
      * [Change Records](change-records)
 * ##### [main](main-class)
 * ##### [N19popupApplet and N19popupController](N19popupApplet-and-N19popupController)
-## [Oracle Support](oracle-support)
