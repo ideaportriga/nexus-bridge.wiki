@@ -1,5 +1,3 @@
-### [Home](Home)
-
 Make sure that Nexus Bridge library is loaded and available for application as described in [Nexus-Bridge-Setup](Setup Nexus19).
 
 ## Create a new instance of the Nexus Bridge
