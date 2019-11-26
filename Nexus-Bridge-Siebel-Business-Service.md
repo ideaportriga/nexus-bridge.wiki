@@ -1,6 +1,9 @@
 ### [Home](Home)
 
-This section describes the methods of the `N19 BS` business service.
+The N19 BS business service:
+* Refresh
+* Requery
+* ReturnMVGField
 
 ## Method Refresh
 Calls the `RefreshBusComp` method on the specified by the `name` input parameter business component in the active business object.
