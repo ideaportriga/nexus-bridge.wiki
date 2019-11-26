@@ -1,5 +1,3 @@
-### [Home](Home)
-
 This guide will help you to setup the Nexus Bridge JavaScript library. Local Siebel environment paths are used in the guide samples.
 
 **Pre-requisites:** Siebel Client and Tools (e.g. with Sample database. No server side required for a quick start).
