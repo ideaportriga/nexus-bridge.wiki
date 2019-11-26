@@ -1,5 +1,3 @@
-### [Home](Home)
-
 ## Approaches to get the state of the Siebel Presentation Model
 We could define two types of approaches for getting the changes in the Siebel Presentation Model:
 * **Explicitly calling the method to get the updated Siebel Presentation Model**. When the external application did some action that could cause the change of the Siebel Presentation Model, e.g. when an Immediate Post Change field is updated, it has to get the new state of the Siebel Presentation Model, and currently, there are two ways to adopt this approach:
