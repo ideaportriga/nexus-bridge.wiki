@@ -11,6 +11,7 @@ Wiki describes the Nexus Bridge library, it classes, their methods, and how to u
      * [PR Files](Nexus-Bridge-PR-Files)
      * [Nexus Bridge Siebel Business Service](Nexus-Bridge-Siebel-Business-Service)
      * [Compiling Nexus Bridge](Compiling-Nexus-Bridge)
+     * [Web Templates](Web-Templates)
 * #### [Quick Start Examples](Quick-Start-Examples)
 
 ## Get Started
