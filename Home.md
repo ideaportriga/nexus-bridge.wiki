@@ -20,9 +20,9 @@ Wiki describes the `Nexus Bridge`, it classes, their methods, and how to use the
 * #### [Applets and Controls in Nexus Bridge](Applets-and-Controls-in-Nexus-Bridge)
      * [Localization and Internationalization](Localization-and-Internationalization)
 * #### [Listening to Siebel Presentation Model state changes](Listening-to-Siebel-Presentation-Model-state-changes)
-
-## Classes
 * #### [Class Hierarchy Diagram](Nexus19-Classes)
+
+## API Reference
 * #### [N19baseApplet](N19baseApplet-Class)
      * [Methods for Query](methods-for-query)
      * [Change Records](change-records)
