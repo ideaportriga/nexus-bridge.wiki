@@ -9,6 +9,8 @@ To compile the project you need [Node.js](https://nodejs.org/en/) to be installe
 
 ### Install dependencies
 
+Go into the Nexus Bridge directory (/packages/nexus-bridge/)
+
 ```bash
 npm install
 ```
