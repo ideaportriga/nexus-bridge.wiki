@@ -1,5 +1,3 @@
-### [Home](Home)
-
 # Popup
 Two classes support the popup applets:
 * The N19popupApplet class that extends the base class.
