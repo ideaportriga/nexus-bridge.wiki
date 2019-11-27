@@ -2,11 +2,11 @@ This guide will help you to setup the Nexus Bridge JavaScript library. Local Sie
 
 **Minimal prerequisites:** Siebel Client and Tools. No server side required for a quick start.
 
-1. ### [Download](/ideaportriga/siebel-nexus-bridge/archive/master.zip) the `Nexus Bridge` project.
+1. [Download](/ideaportriga/siebel-nexus-bridge/archive/master.zip) the `Nexus Bridge` project.
 
-1. ### Copy the file `NBDefaultAppletPR.js` from `packages\nexus-bridge\SIEBEL\PUBLIC` into your your custom scripts Siebel folder.
+1. Copy the file `NBDefaultAppletPR.js` from `packages\nexus-bridge\SIEBEL\PUBLIC` into your your custom scripts Siebel folder.
 
-1. ### Add the Nexus Bridge JavaScript library to your Siebel Application
+1. Add the Nexus Bridge JavaScript library to your Siebel Application:
 
     * Copy the `/packages/nexus-bridge/dist/NexusBridge.js` to your custom scripts Siebel folder e.g. `C:\Siebel\[version]\Client\public\SCRIPTS\siebel\custom\`. **Note:** *This is a compiled Nexus Bridge class. However you can [compile the class](Compiling-Nexus-Bridge) on your own and per your needs*
 
@@ -28,7 +28,7 @@ This guide will help you to setup the Nexus Bridge JavaScript library. Local Sie
 
     * Type `SiebelAppFacade.NexusBridge` in the Chrome Developer Tools console. You should see a class description in response, meaning that Nexus Bridge library is setup successfully.
 
-1. ### (optional) Import a Nexus Bridge Siebel Business Service into your Siebel Application Repository
+1. (optional) Import a Nexus Bridge Siebel Business Service into your Siebel Application Repository
     The `N19 BS` business service provides extra methods(like business component refresh; returning MVG field, etc) that can be used in applications built using Nexus Bridge library. See [more details here](Nexus19-Siebel-Business-Service).
     * Use Siebel Tools to import the `/packages/nexus-bridge/SIEBEL/SIF/N19 BS.sif` project to your Siebel Repository through menu `Tools > Import from Archive`
     * Add a `ClientBusinessService[n]` Application user property to allow the `N19 BS` business service use in your Siebel Application. 
@@ -36,10 +36,9 @@ This guide will help you to setup the Nexus Bridge JavaScript library. Local Sie
             ***Name:** `ClientBusinessService[n]` where [n] is a sequential number [(see Bookshelf)](https://docs.oracle.com/cd/B40099_02/books/ToolsDevRef/ToolsDevRef_UserProps5.html)*<br>
             ***Value:** `N19 BS`*
 
-    * Compile(Siebel IP16 and earlier) or Deliver(Siebel IP17+) the 
+    * Compile (Siebel IP16 and earlier) or deliver (Siebel IP17+):
         * imported `Nexus Bridge` project
         * Application object to which you've added user property
 
-1. ### That's it!
-    You can also explore lightweight Nexus Bridge library usage [examples](Quick-Start-Examples).
+1. That's it! You can also explore lightweight Nexus Bridge library usage [examples](Quick-Start-Examples).
 
