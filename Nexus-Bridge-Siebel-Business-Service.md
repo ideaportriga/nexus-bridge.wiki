@@ -37,6 +37,8 @@ Example code to call the `getMVF` method:
   });
 ```
 
+In the example code above `Organization`, `Sales Rep`, and `Benefit Plan` are the names of multi-value controls, and the arrays contain the field names in the appropriate destination business component.
+
 The example of the output:
 ```js
 {
