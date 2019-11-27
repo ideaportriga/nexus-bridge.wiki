@@ -15,18 +15,18 @@ Does the empty query on the specified by the `name` input parameter business com
 
 ## Method ReturnMVGFields
 
-This method is called by `getMVF` method of the Nexus Bridge. 
+You do not need to call this method directly, as it is called by `getMVF` method of the Nexus Bridge. 
 
 This method is useful when you want to display all values in the multi-value field on loading the application or changing the record. 
 
-Another option to get all value in the multi-values is opening the shuttle applet, getting the , but business service works faster as the only one round trip to server is needed and the several multi-value fields are supported in one call.
+Another option to get all value in the multi-values is opening the shuttle applet in the background, getting the recordset from the MVG applet, and closing the shuttle applet. However, the business service works faster as the only one round trip to the server is needed, and several multi-value fields are supported in one call.
 
-There are two input parameters
+There are three input parameters for the `getMVF` method:
 1. Array of the Row IDs. The current business component and business object are used.
 2. Object where keys are the MVG control names, and values the array of the fields names to be returned to which Id and SSA Primary Field are always added.
 3. Optional boolean parameter - useActiveBO. If true, the first parameter is ignored, and the current record in the used business component is used.
 
-Example code to call the `getMVF` method 
+Example code to call the `getMVF` method:
 ```js
   const ret = await nexus.getMVF(
   nexus.getRawRecordSet().map(el => el.Id),
@@ -37,7 +37,7 @@ Example code to call the `getMVF` method
   });
 ```
 
-The example of the output
+The example of the output:
 ```js
 {
   "9SIA-83L7P": {
