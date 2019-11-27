@@ -6,10 +6,8 @@
 
 ### Setup
 * #### [Setup Nexus Bridge](Setup-Nexus-Bridge)
-     * [Applet PR Files](Applet-PR-Files)
      * [Nexus Bridge Siebel Business Service](Nexus-Bridge-Siebel-Business-Service)
      * [Compiling Nexus Bridge](Compiling-Nexus-Bridge)
-     * [Web Templates](Web-Templates)
 * #### [Quick Start Examples](Quick-Start-Examples)
 
 ### Get Started
@@ -18,6 +16,8 @@
 * #### [Creating a Nexus Bridge instance](Creating-a-Nexus-Bridge-instance)
 * #### [Applets in Nexus Bridge](Applets-in-Nexus-Bridge)
 * #### [Controls/List Columns in Nexus Bridge](Controls-in-Nexus-Bridge)
+* #### [Applet PR Files](Applet-PR-Files)
+* #### [Web Templates](Web-Templates)
 * #### [Localization and Internationalization](Localization-and-Internationalization)
 * #### [Listening to Siebel Presentation Model state changes](Listening-to-Siebel-Presentation-Model-state-changes)
 * #### [Class Hierarchy Diagram](Nexus-Bridge-Classes)
