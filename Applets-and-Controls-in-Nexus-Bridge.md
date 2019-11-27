@@ -2,7 +2,7 @@
 
 The Nexus Bridge distinguishes the two main types of the Siebel applets:
 * Standard or regular applet - the applets displayed on the Siebel view, currently supported form and list applets (see below). From the Nexus Bridge's point of view, the difference between them is minimal, and they could be managed by the same class. 
-* Popup applets - currently supports pick and shuttle applets. As standard applets mentioned above could be the form or the list applets, however most of the popup applets expected to be the list applets.
+* Popup applets. As standard applets mentioned above could be the form or the list applets, however most of the popup applets expected to be the list applets.
 
 ## Form and List Applets
 
