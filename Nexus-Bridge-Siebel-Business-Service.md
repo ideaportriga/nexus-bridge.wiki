@@ -1,4 +1,4 @@
-You need this business service only if you are planning to call `getMVF` Nexus method.
+You need this business service only if you are planning to call the `getMVF` Nexus Bridge method.
 
 The `N19 BS` business service has three methods:
 * Refresh
