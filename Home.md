@@ -19,6 +19,7 @@ Wiki describes the Nexus Bridge library, it classes, their methods, and how to u
 * #### [Development Process](Development-Process)
 * #### [Creating a Nexus Bridge instance](Creating-a-Nexus-Bridge-instance)
 * #### [Applets in Nexus Bridge](Applets-in-Nexus-Bridge)
+* #### [Controls/List Columns in Nexus Bridge](Controls-in-Nexus-Bridge)
 * #### [Localization and Internationalization](Localization-and-Internationalization)
 * #### [Listening to Siebel Presentation Model state changes](Listening-to-Siebel-Presentation-Model-state-changes)
 * #### [Class Hierarchy Diagram](Nexus-Bridge-Classes)
