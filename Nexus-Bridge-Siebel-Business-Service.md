@@ -9,7 +9,7 @@ Calls the `RefreshBusComp` method on the specified by the `name` input parameter
 
 ## Method Requery
 
-Does the requery on the specified by the `name` input parameter business component in the active business object.
+Does the empty query on the specified by the `name` input parameter business component in the active business object.
 
 ## Method ReturnMVGField
 
@@ -52,5 +52,5 @@ The example of the output
   }
 }
 ```
-For now, only `SSA Primary Field` is converted Y/N => true/false and otherwise.
+For now, only `SSA Primary Field` is converted Y/N => true/false and otherwise. Other fields are not converted.
 
