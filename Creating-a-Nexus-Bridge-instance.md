@@ -5,8 +5,6 @@ The class definition is stored in `SiebelAppFacade.NexusBridge`, and the new ins
 
 The class also exported as ES6 class: `export default class Nexus`. 
 
-*Note:* In future the `Nexus Bridge` will be publsihed as an npm package, so the application could install it as a dependency. 
-
 Please pay attention to the optional creation settings: [`convertDates`](./Localization-and-Internationalization#date-and-datetime-values), [`returnRawNumbers`](./Localization-and-Internationalization#numbers), and [`returnRawCurrencies`](./Localization-and-Internationalization#currencies).
 
 *Note: the creation settings are propagated to the Nexus popup instances created by the popup controller, therefore to avoid ambiguousness it is better to create all Nexus instances with the same settings*.
