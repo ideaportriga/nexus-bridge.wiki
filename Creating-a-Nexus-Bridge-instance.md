@@ -30,9 +30,9 @@ The created instances of the `Nexus Bridge` is not necessarily needed to be stor
 
 ## View PR (optional)
 
-You can use the custom View PR:
 * Overrides Init, BindData, BindEvents, and ShowUI, and does not call the methods of superclasses.
-* Injects the external application that manipulates with Siebel Data using the instances of Nexus Bridge (not shown in the piece of the code below)
+
+* Injects the external application that manipulates with Siebel Data using the instances of Nexus Bridge (not shown in the piece of the code below).
 
 ```js
 if (typeof (SiebelAppFacade.DefaultViewPR) === "undefined") {
