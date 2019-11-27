@@ -8,7 +8,7 @@ We need to have something in the template file to avoid the error that the templ
 <div style='display:none;'></div>
 ```
 
-*This template could be applied also to pick applet,assoc applets, and mvg applets.*
+*This template could be applied also to pick applet, assoc applets, and mvg applets.*
 
 ### Form Applet Template (optional)
 
