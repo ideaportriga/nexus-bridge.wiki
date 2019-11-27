@@ -8,7 +8,7 @@ This guide will help you to setup the Nexus Bridge JavaScript library. Local Sie
 
 1. ### Add the Nexus Bridge JavaScript library to your Siebel Application
 
-    * Copy the `/packages/nexus-bridge/dist/NexusBridge.js` to your custom scripts Siebel folder e.g. `C:\Siebel\[version]\Client\public\SCRIPTS\siebel\custom\`. **Note:** *This is a compiled Nexus Bridge class. However you can [compile the class](Compiling-Nexus19-Class) on your own and per your needs*
+    * Copy the `/packages/nexus-bridge/dist/NexusBridge.js` to your custom scripts Siebel folder e.g. `C:\Siebel\[version]\Client\public\SCRIPTS\siebel\custom\`. **Note:** *This is a compiled Nexus Bridge class. However you can [compile the class](Compiling-Nexus-Bridge) on your own and per your needs*
 
     * Use Siebel Client to add the NexusBridge.js reference in Siebel Open UI Manifest as follows:
        * under `Administration - Application > Manifest Files` add a new record with: 
