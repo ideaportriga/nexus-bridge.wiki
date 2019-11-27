@@ -6,9 +6,10 @@
 
 ### Setup
 * #### [Setup Nexus Bridge](Setup-Nexus-Bridge)
-     * [Nexus Bridge Files for the Open UI Framework](Nexus-Bridge-Files-for-the-Open-UI-Framework)
+     * [PR Files](PR-Files)
      * [Nexus Bridge Siebel Business Service](Nexus-Bridge-Siebel-Business-Service)
      * [Compiling Nexus Bridge](Compiling-Nexus-Bridge)
+     * [Web Templates](Web-Templates)
 * #### [Quick Start Examples](Quick-Start-Examples)
 
 ### Get Started
