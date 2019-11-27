@@ -4,20 +4,23 @@ The `N19 BS` business service:
 * ReturnMVGField
 
 ## Method Refresh
+
 Calls the `RefreshBusComp` method on the specified by the `name` input parameter business component in the active business object.
 
 ## Method Requery
+
 Does the requery on the specified by the `name` input parameter business component in the active business object.
 
 ## Method ReturnMVGField
+
 This method should be called using the `getMVF` method of the Nexus Bridge class that returns the promise.
 
 There are two input parameters
 1. Array of the ID
-2. Object where keys are the control names, and values the array of the fields names to be returned to which Id and SSA Primary Field is added.
+2. Object where keys are the control names, and values the array of the fields names to be returned to which Id and SSA Primary Field are always added.
 3. Optional boolean parameter - useActiveBO. If true, the first parameter is ignored.
 
-The example of the calling the `getMVF` method 
+Example code to call the `getMVF` method 
 ```js
   const ret = await nexus.getMVF(
   nexus.getRawRecordSet().map(el => el.Id),
