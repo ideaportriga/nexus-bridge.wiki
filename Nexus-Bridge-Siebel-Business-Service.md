@@ -1,7 +1,9 @@
-The `N19 BS` business service has 3 methods:
+You need this business service only if you are planning to call `getMVF` Nexus method.
+
+The `N19 BS` business service has three methods:
 * Refresh
 * Requery
-* ReturnMVGField
+* ReturnMVGFields
 
 ## Method Refresh
 
@@ -9,15 +11,15 @@ Calls the `RefreshBusComp` method on the specified by the `name` input parameter
 
 ## Method Requery
 
-Does the empty query on the specified by the `name` input parameter business component in the active business object.
+Does the empty query on the specified by the `name` input parameter business component in the active business object. The same result could be achieved by calling the Nexus `query` with empty object - `nexus.query({})`.
 
-## Method ReturnMVGField
+## Method ReturnMVGFields
 
-This method should be called using the `getMVF` method of the Nexus Bridge class that returns the promise.
+This method is called by `getMVF` method of the Nexus Bridge. This method is useful when you want to display all values in the multi-value field on loading the application or changing the record. Another option to get all value in the multi-values is opening the shuttle applet, getting the , but business service works faster as the only one round trip to server is needed and the several fields are supported.
 
 There are two input parameters
 1. Array of the ID
-2. Object where keys are the control names, and values the array of the fields names to be returned to which Id and SSA Primary Field are always added.
+2. Object where keys are the MVG control names, and values the array of the fields names to be returned to which Id and SSA Primary Field are always added.
 3. Optional boolean parameter - useActiveBO. If true, the first parameter is ignored.
 
 Example code to call the `getMVF` method 
