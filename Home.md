@@ -14,10 +14,10 @@ Wiki describes the Nexus Bridge library, it classes, their methods, and how to u
 
 ## Get Started
 * #### [Available Features](Available-Features)
-* #### [Development Process](Development-Process)
-* #### [Creating a Nexus Bridge instance](Creating-a-Nexus-Bridge-instance)
 * #### [Applets in Nexus Bridge](Applets-in-Nexus-Bridge)
 * #### [Controls/List Columns in Nexus Bridge](Controls-in-Nexus-Bridge)
+* #### [Development Process](Development-Process)
+* #### [Creating a Nexus Bridge instance](Creating-a-Nexus-Bridge-instance)
 * #### [Applet PR Files](Applet-PR-Files)
 * #### [Web Templates](Web-Templates)
 * #### [Localization and Internationalization](Localization-and-Internationalization)
