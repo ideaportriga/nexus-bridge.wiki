@@ -6,7 +6,7 @@ Copy the `NBDefaultAppletPR` file into your `SIEBEL/CUSTOM` folder. This file is
 
 ## Custom Applet Physical Renderer Files
 
-For each applet you use you need to apply a custom PR using the Siebel Manifiests. 
+For each applet you use you can deploy a custom PR-file using the Siebel Manifiests. 
 
 For Siebel regular list and form applets displayed on the Siebel view the `NBDefaultAppletPR` could be applied without any modifications. In this case, your application should take care of removing the Siebel server rendered HTML and initializing the instance of the Nexus Bridge. 
 
