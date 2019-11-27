@@ -1,4 +1,4 @@
-The `N19 BS` business service:
+The `N19 BS` business service has 3 methods:
 * Refresh
 * Requery
 * ReturnMVGField
