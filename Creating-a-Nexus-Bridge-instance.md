@@ -3,7 +3,7 @@ Make sure that Nexus Bridge library is loaded and available for application as d
 ## Create a new instance of the Nexus Bridge
 The class definition is stored in `SiebelAppFacade.NexusBridge`, and the new instance of the Nexus Bridge could be created using the instance of the applet's Presentation Model: `new SiebelAppFacade.NexusBridge({pm})`.
 
-The class also exported as ES6 class: `export default class Nexus`. The name of the class could be changed in future.
+The class also exported as ES6 class: `export default class Nexus`. 
 
 *Note:* In future the `Nexus Bridge` will be publsihed as an npm package, so the application could install it as a dependency. 
 
