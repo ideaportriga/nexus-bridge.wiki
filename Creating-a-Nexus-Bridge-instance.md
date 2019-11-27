@@ -1,4 +1,4 @@
-Make sure that Nexus Bridge library is loaded and available for application as described in [Nexus-Bridge-Setup](Setup -Nexus-Bridge).
+Make sure that Nexus Bridge library is loaded and available for application as described in [Nexus-Bridge-Setup](Setup-Nexus-Bridge).
 
 ## Create a new instance of the Nexus Bridge
 The class definition is stored in `SiebelAppFacade.NexusBridge`, and the new instance of the Nexus Bridge could be created using the instance of the applet's Presentation Model: `new SiebelAppFacade.NexusBridge({pm})`.
