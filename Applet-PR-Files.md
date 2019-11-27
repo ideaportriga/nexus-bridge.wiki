@@ -1,3 +1,5 @@
+
+
 ## Nexus Bridge Default Applet PR
 
 Copy the `NBDefaultAppletPR` file into your `SIEBEL/CUSTOM` folder. This file is not supposed to be modified.
@@ -13,46 +15,6 @@ For the popup applets you need to apply PR that extends the `NBDefaultAppletPR` 
 *Note: If the same applet used by the Siebel view and Custom view, the PR could be loaded conditionally using Manifest Expressions that checks GetProfileAttr('ActiveViewName').*
 
 *Note: If you use the popup applets, consider loading the custom PR also Application/Common (load issue after hard reload)*
-
-## View PR (optional)
-
-You can use the custom View PR:
-* Overrides Init, BindData, BindEvents, and ShowUI, and does not call the methods of superclasses.
-* Injects the external application that manipulates with Siebel Data using the instances of Nexus Bridge (not shown in the piece of the code below)
-
-```js
-if (typeof (SiebelAppFacade.DefaultViewPR) === "undefined") {
-
-  SiebelJS.Namespace("SiebelAppFacade.DefaultViewPR");
-  define("siebel/custom/DefaultViewPR", ["siebel/viewpr"],
-    function () {
-      SiebelAppFacade.DefaultViewPR = (function () {
-
-        function DefaultViewPR(pm) {
-          SiebelAppFacade.DefaultViewPR.superclass.constructor.apply(this, arguments);
-        }
-
-        SiebelJS.Extend(DefaultViewPR, SiebelAppFacade.ViewPR);
-
-        DefaultViewPR.prototype.Init = function () { }
-
-        DefaultViewPR.prototype.ShowUI = function () { }
-
-        DefaultViewPR.prototype.BindData = function () { }
-
-        DefaultViewPR.prototype.BindEvents = function () { }
-
-        DefaultViewPR.prototype.EndLife = function () {
-          SiebelAppFacade.DefaultViewPR.superclass.EndLife.apply(this, arguments);
-        }
-
-        return DefaultViewPR;
-      }()
-      );
-      return "SiebelAppFacade.DefaultViewPR";
-    })
-}
-```
 
 ## Dual PR (optional)
 
