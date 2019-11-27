@@ -1,5 +1,5 @@
 The Siebel development process remains similar, at a high level:
-- Configure View and Applets (including having controls added on the Applet Web Template) using the Siebel/Web Tools.
+- Configure View and Applets using the Siebel/Web Tools. Remember to map controls/list columns on applet web template to make it available for Siebel Presentation Model. The list columns should be visible in the list.
 - Create the Siebel Open UI Physical Renderers (PR) for Views/Applets. 
    - [Instantiate Nexus Bridge helper class](Creating-a-Nexus19-instance) e.g. as part of the PR or using any other option that's valid per your development approach.
    - Controls that are configured on the Applet Web Template are available for Nexus Bridge thus making the field/value etc. manipulations possible. In the same time, try do not place the not used controls on the web template (should give small performance improvement) 
