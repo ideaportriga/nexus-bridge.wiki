@@ -1,6 +1,6 @@
-Compiling the Nexus Bridge is **optional** as the compiled Nexus Bridge library is already available under the `/packages/nexus-bridge/dist` folder. 
+Compiling the Nexus Bridge is **optional**. 
 
-However if you would like to compile `Nexus Bridge` per your requirements, follow the steps below.
+If you would like to compile `Nexus Bridge` per your requirements, follow the steps below.
 
 ### Prerequisites
 To compile the project you need [Node.js](https://nodejs.org/en/) to be installed and the Nexus Bridge project to be cloned to your file system.
