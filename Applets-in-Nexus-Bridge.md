@@ -16,6 +16,4 @@ The difference between the **list** and **form** applets from the Nexus Bridge p
    
 ### Siebel Tree Applets
 
-
-
-For now, when a Nexus Bridge is instantiated for the Siebel Tree Applet, the warning is put into the console, and the `isTreeApplet` property is set to `true`. For handling the tree applet beneficial the PM properties - `currentnode` and `root`. Observed that the performance of the Siebel Tree Applet is not good enough, as clicking on the node of different type causes the view reload and several requests to the server (4 in Sample DB on CUT Account Explorer View). So maybe in the case of need to display tree is better and more comfortable to build a custom tree based on the list applet.
+You can create an instance of the Nexus Bridge for Siebel Tree Applets. However the Siebel Tree Applets are not fully supported and tested. If you need need to display your data in a tree you can consider to base it on the Siebel list applet.
