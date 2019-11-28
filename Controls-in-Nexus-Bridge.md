@@ -10,9 +10,8 @@ There are two main types of the attributes:
 
 This section describes some prominent attributes of the control: 
 * `name` - control/list column name in the Tools. 
-* `inputName` - the value of the name attribute in DOM, example `<input type="text" name="s_2_1_2_0"`, usually the value matches to `/^s(_\d\d?)+$/`. Static.
-* `label` - the caption as specified in the Siebel Tools (translatable, depending on the application language). Static.
-* `required` - see above about explanation about finding the required properties. Should be Dynamic, but is Static (see above to read more explanations about the `required` attribute)
+* `label` - the caption as specified in the Tools.
+* `required` - .
 * `staticPick` - true when the control has an associated static picklist, it means the available values are never changed. Static. The output of the `getControls` method, for now, has two different control's properties (`staticLOV` and `lovs`) that return the available values in two different formats.
 * `pickApplet` contains the name of the PickList associated to the Business Component Field for the static and dynamic picklists based on the LOV; if picklist is based on another business component, the returned value is empty. So it is not related to the Pick Applet property of the control in the Siebel Tools. *Removed* as it is not needed for the external application, and could be confusing. Static. 
 * `boundedPick` - it is a bit confusing, but most of the Siebel controls have the value of this property - `true`. Therefore to identify if the control has associated dynamic picklist (it means the available values could be different depending on the record) we need to check the control UI type - JComboBox, Pick, or MVG. Static. For controls with the associated dynamic pick, the `getDynamicLOV` method should be called whenever the values need to be displayed for selection. 
