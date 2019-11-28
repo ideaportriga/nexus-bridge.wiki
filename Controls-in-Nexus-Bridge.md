@@ -8,7 +8,7 @@ There are two main types of the attributes:
 
 ## Static Attributes
 
-This section describes some prominent attributes of the control: 
+Some prominent attributes of the control: 
 * `name` - control/list column name in the Tools. 
 * `label` - the caption as specified in the Tools.
 * `required` - .
