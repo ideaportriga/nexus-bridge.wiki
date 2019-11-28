@@ -1,9 +1,9 @@
-From the perspective of the Nexus Bridge, both, form and list applets, expose the controls. In case of the list applet, the list columns are subset of the controls.  
+From the perspective of the Nexus Bridge, form and list applets expose the controls. In the case of the list applet, the list columns are a subset of the controls.
 
 ## Main Attributes of Controls
 
-When we are talking about controls' attributes, we could distinguish the two main types:
-* Static Attributes. It means the value never changed during application life-cycle. So these attributes could be retrieved and cached on the application start.
+There are two main types of the attributes:
+* Static Attributes. The value of the attribute could be retrieved once and is not expected to be changed. 
 * Dynamic Attributes. The value could be changed because of the current context. There are only two dynamic property in the list below - `readonly` and `currencyCode`. It would be very good to have also the dynamic `required`.
 
 This section describes some prominent attributes of the control: 
