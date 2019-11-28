@@ -1,4 +1,4 @@
-From the perspective of the Nexus Bridge, both, form and list applets, expose the controls,  
+From the perspective of the Nexus Bridge, both, form and list applets, expose the controls. In case of the list applet, the list columns are subset of the controls.  
 
 ## Main Attributes of Controls
 
