@@ -11,7 +11,7 @@ There are two main types of the attributes:
 Some prominent attributes of the control: 
 * `name` - control/list column name in the Tools. 
 * `label` - the caption as specified in the Tools.
-* `required` - .
+* `required` - [read here](Applets-in-Nexus-Bridge#Form-and-List-Applets).
 * `staticPick` - true when the control has an associated static picklist, it means the available values are never changed.  The output of the `getControls` method, for now, has two different control's properties (`staticLOV` and `lovs`) that return the available values in two different formats. Use `options`.
 * `pickApplet` contains the name of the PickList associated to the Business Component Field for the static and dynamic picklists based on the LOV; if picklist is based on another business component, the returned value is empty. So it is not related to the Pick Applet property of the control in the Siebel Tools. *Removed* as it is not needed for the external application, and could be confusing. Static. 
 * `boundedPick` - it is a bit confusing, but most of the Siebel controls have the value of this property - `true`. Therefore to identify if the control has associated dynamic picklist (it means the available values could be different depending on the record) we need to check the control UI type - JComboBox, Pick, or MVG. Static. For controls with the associated dynamic pick, the `getDynamicLOV` method should be called whenever the values need to be displayed for selection. 
