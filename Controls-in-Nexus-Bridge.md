@@ -1,4 +1,4 @@
-From the perspective of the Nexus Bridge, both, form and list applets, exposes the controls. 
+From the perspective of the Nexus Bridge, both, form and list applets, expose the controls,  
 
 ## Main Attributes of Controls
 
