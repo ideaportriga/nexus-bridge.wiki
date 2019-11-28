@@ -13,14 +13,13 @@ Some prominent attributes of the control:
 * `label` - the caption as specified in the Tools.
 * `required` - [read here](Applets-in-Nexus-Bridge#Form-and-List-Applets).
 * `staticPick` - true when the control has an associated static picklist, it means the available values are never changed.  The output of the `getControls` method, for now, has two different control's properties (`staticLOV` and `lovs`) that return the available values in two different formats. Use `options`.
-* `boundedPick` - it is a bit confusing, but most of the Siebel controls have the value of this property - `true`. Therefore to identify if the control has associated dynamic picklist (it means the available values could be different depending on the record) we need to check the control UI type - JComboBox, Pick, or MVG. Static. For controls with the associated dynamic pick, the `getDynamicLOV` method should be called whenever the values need to be displayed for selection. 
 * `isPostChanges` - true when the update of the control causes the sending update to the server (in most cases true when the underlying field has the Immediate Post Changes attribute). Static. When the control that has the value of this property is true is updated, the Presentation Model could be changed, and the external application should consume it again. 
 * `fieldName`. 
 * `maxSize`. The `maxSize` is useful for the text fields to know how many characters the user can enter for this field.
 * `displayFormat`. Checks the `Display Format` property of the control/list column is specified in the Siebel Tools; and when this property is not specified and the control is displaying date or datetime value, the locale format is taken. E.g. if the value in the Siebel Tools is `Date TimeNoSec`, the `displayFormat` could be `DD/MM/YYYY HH:mm` (depending on the used locale).
-* `isLOV` Static. The value is true when control exposes dynamic or static picklist, and the `getLOV(controlName)` method could be called for that control.
-* `dataType`. Static. Returns the data type of the underlying business component field.
-* `currencyCodeField`. Static. Returns the currency code field name (as in the Siebel Tools).
+* `isLOV`. The value is true when control exposes dynamic or static picklist, and the `getLOV(controlName)` method could be called for that control.
+* `dataType`. Returns the data type of the underlying business component field.
+* `currencyCodeField`. Returns the currency code field name (as in the Siebel Tools).
 * `uiType/popupType`. 
 * `props`. The control's PM properties configured in the Siebel Tools.
 * `iconMap`
