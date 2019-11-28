@@ -12,8 +12,8 @@ Some prominent attributes of the control:
 * `name` - control/list column name in the Tools. 
 * `label` - the caption as specified in the Tools.
 * `required` - [read here](Applets-in-Nexus-Bridge#Form-and-List-Applets).
-* `staticPick` - true when the control has an associated static picklist, it means the available values are never changed.  The output of the `getControls` method, for now, has two different control's properties (`staticLOV` and `lovs`) that return the available values in two different formats. Use `options`.
-* `isPostChanges` - true when the update of the control causes the sending update to the server (in most cases true when the underlying field has the Immediate Post Changes attribute). Static. When the control that has the value of this property is true is updated, the Presentation Model could be changed, and the external application should consume it again. 
+* `staticPick` - true when the control has an associated static picklist, it means the available values are never changed. Use the `options` attribute to find the available values.
+* `isPostChanges` - true when the update of the control causes the sending update to the server (in most cases true when the underlying field has the Immediate Post Changes attribute). When the control that has the value of this property is true is updated, the Presentation Model could be changed, and the external application should consume it again. 
 * `fieldName`. 
 * `maxSize`. The `maxSize` is useful for the text fields to know how many characters the user can enter for this field.
 * `displayFormat`. Checks the `Display Format` property of the control/list column is specified in the Siebel Tools; and when this property is not specified and the control is displaying date or datetime value, the locale format is taken. E.g. if the value in the Siebel Tools is `Date TimeNoSec`, the `displayFormat` could be `DD/MM/YYYY HH:mm` (depending on the used locale).
@@ -23,6 +23,7 @@ Some prominent attributes of the control:
 * `uiType/popupType`. 
 * `props`. The control's PM properties configured in the Siebel Tools.
 * `iconMap`
+* `options`
 
 ## Dynamic Attributes
 
