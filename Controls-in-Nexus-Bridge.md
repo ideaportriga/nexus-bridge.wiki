@@ -18,25 +18,25 @@ Some prominent attributes of the control:
 
 * `fieldName`. 
 
-* `iconMap`
+* `iconMap`.
 
 * `isLOV`. The value is true when control exposes dynamic or static picklist, and the `getLOV(controlName)` method could be called for that control.
 
-* `isPostChanges` - true when the update of the control causes the sending update to the server (in most cases true when the underlying field has the Immediate Post Changes attribute). When the control that has the value of this property is true is updated, the Presentation Model could be changed, and the external application should consume it again. 
+* `isPostChanges`. True when the update of the control causes the sending update to the server (in most cases true when the underlying field has the Immediate Post Changes attribute). When the control that has the value of this property is true is updated, the Presentation Model could be changed, and the external application should consume it again. 
 
-* `label` - the caption as specified in the Tools.
+* `label`. The caption as specified in the Tools.
 
 * `maxSize`. The `maxSize` is useful for the text fields to know how many characters the user can enter for this field.
 
-* `name` - control/list column name in the Tools. 
+* `name`. control/list column name in the Tools. 
 
-* `options`
+* `options`.
 
 * `props`. The control's PM properties configured in the Siebel Tools.
 
-* `required` - [read here](Applets-in-Nexus-Bridge#Form-and-List-Applets).
+* `required`. [Read here](Applets-in-Nexus-Bridge#Form-and-List-Applets).
 
-* `staticPick` - true when the control has an associated static picklist, it means the available values are never changed. Use the `options` attribute to find the available values.
+* `staticPick`. True when the control has an associated static picklist, it means the available values are never changed. Use the `options` attribute to find the available values.
 
 * `uiType/popupType`. 
 
