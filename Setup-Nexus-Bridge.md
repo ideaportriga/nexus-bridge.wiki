@@ -26,8 +26,7 @@
 
 1. Copy file [`NBDefaultAppletPR.js`](https://raw.githubusercontent.com/ideaportriga/nexus-bridge/master/packages/nexus-bridge/SIEBEL/PUBLIC/NBDefaultAppletPR.js) into your `CUSTOM` folder.
 
-1. (optional) Import a Nexus Bridge Siebel Business Service into your Siebel Application Repository
-    The `N19 BS` business service provides extra methods(like business component refresh; returning MVG field, etc) that can be used in applications built using Nexus Bridge library. See [more details here](Nexus19-Siebel-Business-Service).
+1. (optional) Import a [Nexus Bridge Siebel Business Service](Nexus19-Siebel-Business-Service) into your Siebel Application Repository:
     * Use Siebel Tools to import the `/packages/nexus-bridge/SIEBEL/SIF/N19 BS.sif` project to your Siebel Repository through menu `Tools > Import from Archive`
     * Add a `ClientBusinessService[n]` Application user property to allow the `N19 BS` business service use in your Siebel Application. 
         *For example, if you have a Siebel Public Sector application - use Siebel Tools to find `Siebel Public Sector` Application and add a new User Property record with the following attributes:*<br>
