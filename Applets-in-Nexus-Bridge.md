@@ -11,7 +11,7 @@ The difference between the **list** and **form** applets from the Nexus Bridge p
 * Some methods make sense only for the list applets, e.g., GotoNextSet, GotoPreviousSet, PositionOnRow. 
 * There are some other minor differences that `Nexus Bridge` handles:
   * The PM `GetRecordSet` method for form applets returns also the `Id` property even if this field is not exposed on the applet web template. The Nexus Bridge `getRecordSet` method always return the `Id` property.
-  * Form applet PM returns the output of the `GetRecordSet`/`GetRawRecordSet` by reference. The Nexus Bridge `getRecordSet` method always returns value.
+  * Form applet PM returns the output of the `GetRecordSet`/`GetRawRecordSet` by reference. The Nexus Bridge `returns values for the corresponding methods.
   * The `GetRecordSet` PM method for the form applet returns not formatted values (form applet returns busComp.GetRecordSet(). list applet returns SiebelApp.S_App.ListApplet.superclass.GetRecordSet.call(this) + applet.GetFormattedFieldValue). `Nexus Bridge` handles it and returns the formatted values also for form applet.
    
 ### Siebel Tree Applets
