@@ -9,8 +9,8 @@ There are two main types of the attributes:
 ## Static Attributes
 
 This section describes some prominent attributes of the control: 
-* `name` - as in the Siebel Tools. Static.
-* `inputName` - as in DOM, example `<input type="text" name="s_2_1_2_0"`, usually the value matches to `/^s(_\d\d?)+$/`. Static.
+* `name` - control/list column name in the Tools. 
+* `inputName` - the value of the name attribute in DOM, example `<input type="text" name="s_2_1_2_0"`, usually the value matches to `/^s(_\d\d?)+$/`. Static.
 * `label` - the caption as specified in the Siebel Tools (translatable, depending on the application language). Static.
 * `required` - see above about explanation about finding the required properties. Should be Dynamic, but is Static (see above to read more explanations about the `required` attribute)
 * `staticPick` - true when the control has an associated static picklist, it means the available values are never changed. Static. The output of the `getControls` method, for now, has two different control's properties (`staticLOV` and `lovs`) that return the available values in two different formats.
