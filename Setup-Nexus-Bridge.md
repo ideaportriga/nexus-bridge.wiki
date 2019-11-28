@@ -4,10 +4,12 @@
 
 1. [Go to Packages screen](../../../orgs/ideaportriga/packages). Click on the [`nexus-bridge` package](/ideaportriga/nexus-bridge/packages/64662). Download the archive displayed under the Assets.
 
-1. Add the Nexus Bridge JavaScript library to your Siebel Application:
+1. This is a compiled Nexus Bridge class. However you can [compile the class](Compiling-Nexus-Bridge) on your own and per your needs*
 
-    * Copy the `/packages/nexus-bridge/dist/NexusBridge.js` to your custom scripts Siebel folder e.g. `C:\Siebel\[version]\Client\public\SCRIPTS\siebel\custom\`. **Note:** *This is a compiled Nexus Bridge class. However you can [compile the class](Compiling-Nexus-Bridge) on your own and per your needs*
 
+1. Unpack the downloaded archive :
+
+    * Copy the `/packages/nexus-bridge/dist/NexusBridge.js` to your custom scripts folder e.g. `C:\Siebel\[version]\Client\public\SCRIPTS\siebel\custom\`. 
     * Use Siebel Client to add the NexusBridge.js reference in Siebel Open UI Manifest as follows:
        * under `Administration - Application > Manifest Files` add a new record with: 
          * **Name:** `siebel/custom/NexusBridge.js`
