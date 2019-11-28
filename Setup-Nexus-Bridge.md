@@ -28,7 +28,8 @@
 
 1. (optional) Import a [Nexus Bridge Siebel Business Service](Nexus-Bridge-Siebel-Business-Service) into your Siebel Application Repository:
     * Use the Siebel Tools to import the [business service](https://raw.githubusercontent.com/ideaportriga/nexus-bridge/master/packages/nexus-bridge/SIEBEL/SIF/N19%20BS.sif) to your Siebel Repository through menu `Tools > Import from Archive`
-    * Add a `ClientBusinessService[n]` Application user property to allow calling the `N19 BS` business service in the Open UI. *For example, if you have a Siebel Public Sector application - use Siebel Tools to find `Siebel Public Sector` Application and add a new User Property record with the following attributes:*
+    * Add a `ClientBusinessService[n]` Application user property to allow calling the `N19 BS` business service in the Open UI. *For example, if you have Siebel Public Sector application - use Siebel/Web Tools to find the `Siebel Public Sector` Application object and add a new User Property record with the following attributes:*
+
             ***Name:** `ClientBusinessService[n]` where [n] is a sequential number [(see Bookshelf)](https://docs.oracle.com/cd/B40099_02/books/ToolsDevRef/ToolsDevRef_UserProps5.html)*
             ***Value:** `N19 BS`*
 
