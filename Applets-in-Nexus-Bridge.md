@@ -9,11 +9,13 @@ The Nexus Bridge distinguishes the two main types of the Siebel applets:
 The difference between the **list** and **form** applets from the Nexus Bridge perspective:
 * Presentation Model is not aware of the required list columns on the list applet. Working with the form applet, Nexus Bridge can find the required controls from server rendered HTML in the class constructor (if HTML is not removed yet from the DOM). There is `RequiredControl` PM property, but it always empty. 
 * Some methods make sense only for the list applets, e.g., GotoNextSet, GotoPreviousSet, PositionOnRow. 
-* There are some other minor differences that `Nexus Bridge` handles:
+* There are some other minor differences that the Nexus Bridge handles:
   * The PM `GetRecordSet` method for form applets returns also the `Id` property even if this field is not exposed on the applet web template. The Nexus Bridge `getRecordSet` method always return the `Id` property.
-  * Form applet PM returns the output of the `GetRecordSet`/`GetRawRecordSet` by reference. The Nexus Bridge `returns values for the corresponding methods.
-  * Form applet PM returns not formatted values in the output of the `GetRecordSet` method. The `Nexus Bridge` returns formatted values.
+  * Form applet PM returns the output of the `GetRecordSet`/`GetRawRecordSet` by reference. The Nexus Bridge returns values for the corresponding methods.
+  * Form applet PM returns not formatted values in the output of the `GetRecordSet` method. The Nexus Bridge returns formatted values.
    
 ### Siebel Tree Applets
+
+
 
 For now, when a Nexus Bridge is instantiated for the Siebel Tree Applet, the warning is put into the console, and the `isTreeApplet` property is set to `true`. For handling the tree applet beneficial the PM properties - `currentnode` and `root`. Observed that the performance of the Siebel Tree Applet is not good enough, as clicking on the node of different type causes the view reload and several requests to the server (4 in Sample DB on CUT Account Explorer View). So maybe in the case of need to display tree is better and more comfortable to build a custom tree based on the list applet.
