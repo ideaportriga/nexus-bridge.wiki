@@ -7,7 +7,7 @@ The Nexus Bridge distinguishes the two main types of the Siebel applets:
 ## Form and List Applets
 
 The difference between the **list** and **form** applets from the Nexus Bridge perspective:
-* Presentation Model is not aware of the required list columns on the list applet. Working with the form applet, Nexus Bridge can find the required controls from server rendered HTML in the class constructor (if HTML is not removed yet from the DOM). There is the `RequiredControl` PM property, but it always empty. 
+* Presentation Model is not aware of the required list columns on the list applet. Working with the form applet, Nexus Bridge can find the required controls from server rendered HTML in the class constructor (if HTML is not removed from the DOM yet). There is the `RequiredControl` PM property, but it always empty. 
 * Some methods make sense only for the list applets, e.g., GotoNextSet, GotoPreviousSet, PositionOnRow. 
 * There are some other minor differences that the Nexus Bridge handles:
   * The PM `GetRecordSet` method for form applets returns also the `Id` property even if this field is not exposed on the applet web template. The Nexus Bridge `getRecordSet` method always return the `Id` property.
