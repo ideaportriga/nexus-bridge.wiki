@@ -1,13 +1,13 @@
 ## View Applets and Popup Applets
 
 The Nexus Bridge distinguishes the two main types of the Siebel applets:
-* View applets - the applets displayed on the Siebel view, currently supported form and list applets (see below). From the Nexus Bridge's point of view, the difference between them is minimal, and they could be instantiated by the same class. 
+* View applets - the applets displayed on the Siebel view, currently supported form and list applets (see below). From the Nexus Bridge's point of view, the differences between them are minor, and they could be instantiated by the same class. 
 * Popup applets. The Nexus Bridge uses `N19popupApplet` class to work with popup applets.
 
 ## Form and List Applets
 
 The difference between the **list** and **form** applets from the Nexus Bridge perspective:
-* Presentation Model is not aware of the required list columns on the list applet. Working with the form applet, Nexus Bridge can find the required controls from server rendered HTML in the class constructor (if HTML is not removed yet from the DOM). There is `RequiredControl` PM property, but it always empty. 
+* Presentation Model is not aware of the required list columns on the list applet. Working with the form applet, Nexus Bridge can find the required controls from server rendered HTML in the class constructor (if HTML is not removed yet from the DOM). There is the `RequiredControl` PM property, but it always empty. 
 * Some methods make sense only for the list applets, e.g., GotoNextSet, GotoPreviousSet, PositionOnRow. 
 * There are some other minor differences that the Nexus Bridge handles:
   * The PM `GetRecordSet` method for form applets returns also the `Id` property even if this field is not exposed on the applet web template. The Nexus Bridge `getRecordSet` method always return the `Id` property.
