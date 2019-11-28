@@ -1,6 +1,6 @@
 **Minimal prerequisites:** Siebel Client and Tools. No server side required for a quick start. Local Siebel environment paths are used in the guide samples.
 
-1. [Download](/ideaportriga/siebel-nexus-bridge/archive/master.zip) the `Nexus Bridge` project.
+1. [Go to Packages screen](../orgs/ideaportriga/packages).
 
 1. Copy the file `NBDefaultAppletPR.js` from `packages\nexus-bridge\SIEBEL\PUBLIC` into your your custom scripts Siebel folder.
 
