@@ -14,7 +14,7 @@ Some prominent attributes of the control:
 
 * `dataType`. Returns the data type of the underlying business component field.
 
-* `displayFormat`. Checks the `Display Format` property of the control/list column is specified in the Siebel Tools; and when this property is not specified and the control is displaying date or datetime value, the locale format is taken. E.g. if the value in the Siebel Tools is `Date TimeNoSec`, the `displayFormat` could be `DD/MM/YYYY HH:mm` (depending on the used locale).
+* `displayFormat`. Checks the `Display Format` property of the control/list column is in the Tools; if the property is not specified and the control is displaying date or datetime value, the locale format is returned. E.g. if the value in the Tools is `Date TimeNoSec`, the `displayFormat` could be `DD/MM/YYYY HH:mm` (depending on the used locale).
 
 * `fieldName`. 
 
