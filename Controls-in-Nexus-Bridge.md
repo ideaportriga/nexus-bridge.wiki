@@ -27,6 +27,6 @@ Some prominent attributes of the control:
 
 ## Dynamic Attributes
 
-* `readonly`. Dynamic. It is doubled also as `readOnly`, but it will be removed, so safer to use `readonly`. Respect the value of this property, and don't try to update the value of `readonly` control; it will not work.
-* `currencyCode`. Dynamic. Returns the 3-letters currency code for the current record (e.g. USD, EUR). Actually the value of the `currencyCodeField`.
+* `readonly`. Respect the value of this property, and don't try to update the value of `readonly` control; it will not work.
+* `currencyCode`. Returns the 3-letters currency code for the current record (e.g. USD, EUR). Actually the value of the `currencyCodeField`.
 
