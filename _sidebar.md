@@ -13,7 +13,7 @@
 ### Get Started
 * #### [Available Features](Available-Features)
 * #### [Applets in Nexus Bridge](Applets-in-Nexus-Bridge)
-* #### [Controls/List Columns in Nexus Bridge](Controls-in-Nexus-Bridge)
+* #### [Controls in Nexus Bridge](Controls-in-Nexus-Bridge)
 * #### [Applet PR Files](Applet-PR-Files)
 * #### [Web Templates](Web-Templates)
 * #### [Development Process](Development-Process)
