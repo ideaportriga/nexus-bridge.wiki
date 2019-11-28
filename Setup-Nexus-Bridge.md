@@ -37,5 +37,5 @@
         * imported `N19 BS` business service
         * Application object to which you've added user property
 
-1. That's it! You can also explore lightweight Nexus Bridge library usage [examples](Quick-Start-Examples).
+1. That's it! You can now check the Nexus Bridge [quick start examples](Quick-Start-Examples).
 
