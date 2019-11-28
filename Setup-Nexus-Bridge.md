@@ -24,8 +24,6 @@
 
     * Restart Siebel Client application
 
-    * Type `SiebelAppFacade.NexusBridge` in the Chrome Developer Tools console. You should see a class description in response, meaning that the Nexus Bridge library is loaded successfully.
-
 1. Copy file [`NBDefaultAppletPR.js`](https://raw.githubusercontent.com/ideaportriga/nexus-bridge/master/packages/nexus-bridge/SIEBEL/PUBLIC/NBDefaultAppletPR.js) into your `CUSTOM` folder.
 
 1. (optional) Import a Nexus Bridge Siebel Business Service into your Siebel Application Repository
