@@ -27,6 +27,6 @@ Some prominent attributes of the control:
 
 ## Dynamic Attributes
 
-* `readonly`. Respect the value of this property, and don't try to update the value of `readonly` control; it will not work.
-* `currencyCode`. Returns the 3-letters currency code for the current record (e.g. USD, EUR). Actually the value of the `currencyCodeField`.
+* `currencyCode`. 3-letters currency code (e.g. USD, EUR). 
 
+* `readonly`. Check the value of this property, and don't try to update the value of `readonly` control; it will be checked inside the NexusBridge.
