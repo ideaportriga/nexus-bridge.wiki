@@ -1,4 +1,6 @@
-## Main Control Attributes
+From the perspective of the Nexus Bridge, both, form and list applets, exposes the controls. 
+
+## Main Attributes of Controls
 
 When we are talking about controls' attributes, we could distinguish the two main types:
 * Static Attributes. It means the value never changed during application life-cycle. So these attributes could be retrieved and cached on the application start.
