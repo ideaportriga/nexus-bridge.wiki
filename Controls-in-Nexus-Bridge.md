@@ -27,8 +27,6 @@ This section describes some prominent attributes of the control:
 * `props`. The control's PM properties configured in the Siebel Tools.
 * `iconMap`
 
-*Note. Nexus Bridge works with the `CKEDITOR` control in the same way as with other controls. uiType - JRTCEmbedded*
-
 ## Dynamic Attributes
 
 * `readonly`. Dynamic. It is doubled also as `readOnly`, but it will be removed, so safer to use `readonly`. Respect the value of this property, and don't try to update the value of `readonly` control; it will not work.
