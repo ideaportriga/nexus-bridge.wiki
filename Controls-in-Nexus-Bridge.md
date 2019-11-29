@@ -24,9 +24,9 @@ Some prominent attributes of the control:
 
 * `isPostChanges`. When true, every update triggers the request to the server and changes the Presentation Model.
 
-* `label`. The caption as specified in the Tools.
+* `label`. The control's label as specified in the Tools.
 
-* `maxSize`. The `maxSize` is useful for the text fields to know how many characters the user can enter for this field.
+* `maxSize`. The allowed length of the text field.
 
 * `name`. control/list column name in the Tools. 
 
@@ -36,7 +36,7 @@ Some prominent attributes of the control:
 
 * `required`. [Read here](Applets-in-Nexus-Bridge#Form-and-List-Applets).
 
-* `staticPick`. True when the control has an associated static picklist, it means the available values are never changed. Use the `options` attribute to find the available values.
+* `staticPick`. True when the control exposes the static picklist, it means the available values are never changed and could be found in the `options` attribute.
 
 * `uiType/popupType`. 
 
