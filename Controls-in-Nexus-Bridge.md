@@ -22,7 +22,7 @@ Some prominent attributes of the control:
 
 * `isLOV`. When true, the control exposes dynamic or static picklist, and you can find out the available values calling the `getLOV` method.
 
-* `isPostChanges`. When true, every time when the value of the control is updated, the request is sent to the server and the Presentation Model is changed.
+* `isPostChanges`. When true, every update triggers the request to the server and changes the Presentation Model.
 
 * `label`. The caption as specified in the Tools.
 
