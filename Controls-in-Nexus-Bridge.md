@@ -20,9 +20,9 @@ Some prominent attributes of the control:
 
 * `iconMap`.
 
-* `isLOV`. True when the control exposes dynamic or static picklist, you can call the `getLOV` method for such control to find out the list of available values.
+* `isLOV`. When true, the control exposes dynamic or static picklist, and you can find out the available values calling the `getLOV` method.
 
-* `isPostChanges`. True when update the value of the control triggers request to the server. When the control that has the value of this property is true is updated, the Presentation Model could be changed, and the external application should consume it again. 
+* `isPostChanges`. When true, every time when the value of the control is updated, the request is sent to the server and the Presentation Model is changed.
 
 * `label`. The caption as specified in the Tools.
 
