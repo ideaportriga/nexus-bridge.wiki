@@ -18,7 +18,7 @@
 
          * **Type:** `Application`
 
-         * **Note**: there might be already `PLATFORM INDEPENDENT` record with custom files defined. In this case you will need to reuse it*
+         * **Note**: there might be already `PLATFORM INDEPENDENT` record with custom files defined. In this case you will need to reuse it
 
          
     * add a new record under **Object Expression** with: **Level:** `1`
@@ -30,14 +30,19 @@
     * Restart Siebel Client application
 
 1. (optional) Import a [Nexus Bridge Siebel Business Service](Nexus-Bridge-Siebel-Business-Service) into your Siebel Application Repository:
+
     * Use the Siebel Tools to import the [business service](https://raw.githubusercontent.com/ideaportriga/nexus-bridge/master/packages/nexus-bridge/SIEBEL/SIF/N19%20BS.sif) to your Siebel Repository through menu `Tools > Import from Archive`
+
     * Add a `ClientBusinessService[n]` Application user property to allow calling the `N19 BS` business service in the Open UI. *For example, if you have Siebel Public Sector application - use Siebel/Web Tools to find the `Siebel Public Sector` Application object and add a new User Property record with the following attributes:*
 
         * **Name:** `ClientBusinessService[n]` where [n] is a sequential number [(see Bookshelf)](https://docs.oracle.com/cd/B40099_02/books/ToolsDevRef/ToolsDevRef_UserProps5.html)
+
         * **Value:** `N19 BS`
 
     * Compile (Siebel IP16 and earlier) or deliver (Siebel IP17+):
+
         * imported `N19 BS` business service
+
         * Application object to which you've added user property
 
 1. That's it! You can now check the Nexus Bridge [quick start examples](Quick-Start-Examples).
