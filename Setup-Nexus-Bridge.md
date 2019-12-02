@@ -27,7 +27,7 @@
 
     * Restart Siebel Client application
 
-1. (optional) Import a [Nexus Bridge Siebel Business Service](Nexus-Bridge-Siebel-Business-Service) into your Siebel Application Repository:
+1. (optional) Import a [Nexus Bridge Siebel Business Service](Nexus-Bridge-Siebel-Business-Service) (use the mouse right click and `Save link as...` to download the file) into your Siebel Application Repository:
 
     * Use the Siebel Tools to import the [business service](https://raw.githubusercontent.com/ideaportriga/nexus-bridge/master/packages/nexus-bridge/SIEBEL/SIF/N19%20BS.sif) to your Siebel Repository through menu `Tools > Import from Archive`
 
