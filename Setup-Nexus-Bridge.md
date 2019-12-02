@@ -10,11 +10,15 @@
 
     * under `Administration - Application > Manifest Files` add a new record with **Name:** `siebel/custom/NexusBridge.js`
        
-    * under `Administration - Application > Manifest Administration` add a new record under **UI Objects**: 
+    * under `Administration - Application > Manifest Administration` add a new record under **UI Objects**:
+ 
          * **Name:** `PLATFORM INDEPENDENT`
+
          * **Usage Type:** `Common`
+
          * **Type:** `Application`
-         **Note**: there might be already `PLATFORM INDEPENDENT` record with custom files defined. In this case you will need to reuse it
+         
+**Note**: there might be already `PLATFORM INDEPENDENT` record with custom files defined. In this case you will need to reuse it
 
     * add a new record under **Object Expression** with: **Level:** `1`
      
