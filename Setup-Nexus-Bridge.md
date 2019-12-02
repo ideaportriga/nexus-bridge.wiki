@@ -2,7 +2,7 @@
 
 1. [Go to Packages screen](../../../orgs/ideaportriga/packages). Click on the [`nexus-bridge` package](/ideaportriga/nexus-bridge/packages/64662). Download the archive displayed under the Assets.
 
-1. Unpack the downloaded archive. There is `NexusBridge.js` in `/package/dist`. It is a compiled Nexus Bridge class. But you also can [compile the class](Compiling-Nexus-Bridge) on your own and per your needs.
+1. Unpack the downloaded archive. There is `NexusBridge.js` in `/package/dist`. It is the compiled Nexus Bridge class for IE11. But you also can [compile the class](Compiling-Nexus-Bridge) on your own and per your needs.
 
 1. Copy `NexusBridge.js` to your custom scripts folder e.g. `C:\Siebel\[version]\Client\public\SCRIPTS\siebel\custom\`. 
 
@@ -23,8 +23,6 @@
     * Empty browser cache
 
     * Restart Siebel Client application
-
-1. Copy file [`NBDefaultAppletPR.js`](https://raw.githubusercontent.com/ideaportriga/nexus-bridge/master/packages/nexus-bridge/SIEBEL/PUBLIC/NBDefaultAppletPR.js) into your `CUSTOM` folder.
 
 1. (optional) Import a [Nexus Bridge Siebel Business Service](Nexus-Bridge-Siebel-Business-Service) into your Siebel Application Repository:
     * Use the Siebel Tools to import the [business service](https://raw.githubusercontent.com/ideaportriga/nexus-bridge/master/packages/nexus-bridge/SIEBEL/SIF/N19%20BS.sif) to your Siebel Repository through menu `Tools > Import from Archive`
