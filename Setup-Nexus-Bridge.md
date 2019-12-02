@@ -25,8 +25,6 @@
      
     * add a new record under **Files** with: **Name:** `siebel/custom/NexusBridge.js`
 
-    * Empty browser cache
-
     * Restart Siebel Client application
 
 1. (optional) Import a [Nexus Bridge Siebel Business Service](Nexus-Bridge-Siebel-Business-Service) into your Siebel Application Repository:
