@@ -28,9 +28,9 @@ Some prominent attributes of the control:
 
 * `maxSize`. The allowed length of the text field.
 
-* `name`. control/list column name in the Tools. 
+* `name`. Control/list column name in the Tools. 
 
-* `options`.
+* `options`. Available values for static picklist.
 
 * `props`. The control's PM properties configured in the Siebel Tools.
 
