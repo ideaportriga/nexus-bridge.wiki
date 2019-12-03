@@ -28,6 +28,8 @@ The external application can use the following approach to create the instances 
 
 The created instances of the `Nexus Bridge` is not necessarily needed to be stored in `SiebelAppFacade`.
 
+*As outcome of the Oracle review, the NexusBridge is not allowed to use the GetPModel function and were recommended to use PR for initializing the instance of the Nexus Bridge.*
+
 ## View PR (optional)
 
 * Overrides Init, BindData, BindEvents, and ShowUI, and does not call the methods of superclasses.
