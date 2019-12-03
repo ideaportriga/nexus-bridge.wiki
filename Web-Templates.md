@@ -4,41 +4,30 @@ You can use two approaches:
 
 * Hide the applet div in the Web Template `<div style='display:none;'>`
 
-* Deploy Light Web Temlates
+* Deploy Light Web Templates that does not contain the server-side rendered HTML
 
-## List Applet Light Web Template (optional)
+## List Applet Light Web Template
 
-We need to have something in the template file to avoid the error that the template is empty, so it is:
+Very simple, just empty div, as it is needed to have something in the template file to avoid the error that the template is empty:
+```html
+<div style='display:none;'></div>
+```
+It could be also applied to popup applets.
 
-*This template could be applied also to pick applet, assoc applets, and mvg applets.*
+## Form Applet Light Web Template
 
-## Form Applet Light Web Template (optional)
+For now we need the `form-applet-layout` just to parse the HTML to identify the required controls. When the required controls are available in Presentation Model, we will use the same web template as for list applets.
 
-For now we need the `form-applet-layout` just to parse the HTML to identify the required controls. When the required controls will be available in PM property, we could use the same web template as for list applets (above).
-
-Old syntax:
+IP16 example:
 ```html
 <div style='display:none;'>
   <swe:form-applet-layout></swe:form-applet-layout>
 </div>
 ```
 
-New syntax:
+IP17+ example:
 ```html
 <div style='display:none;'>
   <div od-type="form-applet-layout"/>
 </div>
 ```
-
-### Modifying the Siebel Web Templates (optional)
-
-To modify the existing web templates, wrap the existing web template with the hidden div:
-
-```html
-<div style='display:none;'>
-  .. the code of existing template
-</div>
-```
-
-
-*Note: *
