@@ -1,17 +1,20 @@
 The Nexus Bridge is shipped with the several Applet PR files. You do not need to use these files. However if you use these files you will get:
-* remove the server rendered HTML from the DOM 
-* also get the performance benefits as some jQuery code will not be invoked.
-* popup applets
+* ability to remove the server rendered HTML from the DOM. If you do not use these files, you will need to keep it hidden. 
+* easier usage of the popup applets as the returned object (when promise is resolved) already contains the instances of the Nexus Bridge.
+* the performance improvements as some jQuery code redundant when you build your custom PR will not be invoked
+
+So there are three approaches:
+* Do not use PR files at all
+* Use PR for each used applet (view applet and 
+* Use custom PR only for popup applets
+* 
 
 There are two types of PRs coming with the Nexus Bridge:
-* [Light PRs](../tree/master/packages/nexus-bridge/SIEBEL/PUBLIC)
+* [Light PR files](../tree/master/packages/nexus-bridge/SIEBEL/PUBLIC)
 
-* [Dual PRs](../tree/master/packages/nexus-bridge/SIEBEL/DUALPR)
+* [Dual PR files](../tree/master/packages/nexus-bridge/SIEBEL/DUALPR)
 
-## Light PRs
-
-## Dual PRs
-
+## Light PR files
 
 ## Nexus Bridge Default Applet PR
 
@@ -29,7 +32,9 @@ For the popup applets you need to apply PR that extends the `NBDefaultAppletPR` 
 
 *Note: If you use the popup applets, consider loading the custom PR also Application/Common (load issue after hard reload)*
 
-## Dual PR (optional)
+
+
+## Dual PR files
 
 If you prefer to use the same applets for Siebel views and custom views, you can use the Dual PR approach (files could be found in `/packages/nexus-bridge/SIEBEL/DUALPR`):
 
@@ -46,3 +51,5 @@ If you prefer to use the same applets for Siebel views and custom views, you can
   * NBFormAppletPR.js.
 
   * NBListAppletPR.js.
+
+
