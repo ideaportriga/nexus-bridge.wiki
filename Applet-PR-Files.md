@@ -40,7 +40,7 @@ This file defines three helper functions in prototype:
 
 You do not need to modify this file.
 
-These files do not support displayed jQuery UI, therefore it simple and extends standard `PhysicalRenderer` and could be used also for list applets.
+These files do not support displayed jQuery UI, therefore even it extends standard `PhysicalRenderer`, it could be used also for list applets.
 
 ### Custom Applet Physical Renderer Files
 
