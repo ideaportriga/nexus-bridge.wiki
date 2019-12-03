@@ -38,9 +38,4 @@ To modify the existing web templates, wrap the existing web template with the hi
 </div>
 ```
 
-It also gives minor performance improvements for View loading.
-
-It works for applets and views templates, just take care where to put your web application to have it displayed:
-* View: _sweview > unnamed div > _svf0 > unnamed div > hidden div
-* List and Form applets: S_A[X] >  s_S_A[X]_div > hidden div
 
