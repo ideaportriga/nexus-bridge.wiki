@@ -2,7 +2,7 @@ Server-side rendered HTML could appear for a short time while loading the view; 
 
 You can use two approaches:
 
-* Hide the applet div in the Web Template `<div style='display:none;'>`
+* Hide the applet div in the Web Template wrapping it by `<div style='display:none;'>`
 
 * Deploy Light Web Templates that does not contain the server-side rendered HTML
 
@@ -16,7 +16,7 @@ It could be also applied to popup applets.
 
 ## Form Applet Light Web Template
 
-For now we need the `form-applet-layout` just to parse the HTML to identify the required controls. When the required controls are available in Presentation Model, we will use the same web template as for list applets.
+For now we need the `form-applet-layout` just to parse the HTML to identify the required controls. If you don't need the required controls, you can use the same template as for list applets.
 
 IP16 example:
 ```html
