@@ -3,7 +3,7 @@ The Nexus Bridge is shipped with the several Applet PR files. You do not need to
 There are two types of PRs coming with the Nexus Bridge:
 * [Light PRs](../tree/master/packages/nexus-bridge/SIEBEL/PUBLIC)
 
-* Dual PRs
+* [Dual PRs](../tree/master/packages/nexus-bridge/SIEBEL/DualPR)
 
 ## Light PRs
 
