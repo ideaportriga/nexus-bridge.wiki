@@ -27,10 +27,7 @@ So there are three approaches:
 
 ### Nexus Bridge Default Applet PR
 
-Copy the [NBDefaultAppletPR](https://raw.githubusercontent.com/ideaportriga/nexus-bridge/master/packages/nexus-bridge/SIEBEL/PUBLIC/NBDefaultAppletPR.js) file into your `SIEBEL/CUSTOM` folder. 
-
-
-This file defines three helper functions in prototype:
+[NBDefaultAppletPR](https://raw.githubusercontent.com/ideaportriga/nexus-bridge/master/packages/nexus-bridge/SIEBEL/PUBLIC/NBDefaultAppletPR.js) file defines three helper functions in prototype:
 
 * initializeNexus
 
@@ -40,9 +37,9 @@ This file defines three helper functions in prototype:
 
 You do not need to modify this file.
 
-These files do not support displayed jQuery UI, therefore even it extends standard `PhysicalRenderer`, it could be used also for list applets.
+These files do not support displayed jQuery UI; therefore, even it extends standard `PhysicalRenderer`, it could be used also for list applets.
 
-For view list and form applets the `NBDefaultAppletPR` could be applied without any modifications. However, in this case, your application should take care of removing the Siebel server rendered HTML and initializing the instance of the Nexus Bridge. 
+`NBDefaultAppletPR` file could be applied without any modifications. However, in this case, your application should take care of initializing the instance of the Nexus Bridge and optionally of removing the server rendered HTML from the DOM.
 
 ### Custom Applet PR Files
 
@@ -62,16 +59,18 @@ If you prefer to use the same applets for Siebel views and custom views and do n
 
   * NBDefaultListAppletPR.js - PR for list applet.
 
-* The examples of Applet PR files. You can assign the expression to the this.isOpenUI according to your requirements, e.g. SiebelApp.S_App.GetActiveView().GetName().toUpperCase().indexOf('NEXUS') === -1, and call the helper functions (removeHtml, initializeNexus, destroyNexus) if needed:
+* The examples of Applet PR files: 
 
   * NBFormAppletPR.js.
 
   * NBListAppletPR.js.
 
+In these examples, if the value of `this.isOpenUI` is true, the fully function Open UI is displayed. And if the value is false, the *light* PR approach is applied. You can assign the expression to the `this.isOpenUI` according to your requirements, e.g. SiebelApp.S_App.GetActiveView().GetName().toUpperCase().indexOf('NEXUS') === -1, and call the helper functions (removeHtml, initializeNexus, destroyNexus) as needed.
+
 
 ## Notes
 
-*Note: If the same applet used by the Siebel view and Custom view, the PR could be loaded conditionally using Manifest Expressions that checks a condition, for example the current view name*
+*Note: If the same applet used by the Standard view and Custom view, the PR could be loaded conditionally using Manifest Expressions that checks a condition, for example the current view name*
 
 *Note: If you use the popup applets, consider loading the custom PR also Application/Common (load issue after hard reload)*
 
