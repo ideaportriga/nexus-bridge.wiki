@@ -1,6 +1,6 @@
 The Nexus Bridge is shipped with the several Applet Physical Renderer (PR) files. You do not need to use these files. However, if you use these files, you will get:
 
-* ability to remove the server rendered HTML from the DOM. If you do not use these files, you will need to keep it hidden. 
+* ability to remove the server-side rendered HTML from the DOM. If you do not use these files, you will need to keep it hidden. 
 
 * easier usage of the popup applets as the returned object (when promise is resolved) already contains the instances of the Nexus Bridge.
 
@@ -39,11 +39,11 @@ You do not need to modify this file.
 
 These files do not support displayed jQuery UI; therefore, even it extends standard `PhysicalRenderer`, it could be used also for list applets.
 
-`NBDefaultAppletPR` file could be applied without any modifications. However, in this case, your application should take care of initializing the instance of the Nexus Bridge and optionally of removing the server rendered HTML from the DOM.
+`NBDefaultAppletPR` file could be applied without any modifications. However, in this case, your application should take care of initializing the instance of the Nexus Bridge and optionally of removing the server-side rendered HTML from the DOM.
 
 ### Custom Applet PR Files
 
-Use [NBAppletPR](https://raw.githubusercontent.com/ideaportriga/nexus-bridge/master/packages/nexus-bridge/SIEBEL/PUBLIC/NBAppletPR.js) file as an example of the PR file that you can deploy using Siebel Manifests. It extends the `NBDefaultAppletPR`, creates the instance of the Nexus Bridge, and removes server rendered HTML.  
+Use [NBAppletPR](https://raw.githubusercontent.com/ideaportriga/nexus-bridge/master/packages/nexus-bridge/SIEBEL/PUBLIC/NBAppletPR.js) file as an example of the PR file that you can deploy using Siebel Manifests. It extends the `NBDefaultAppletPR`, creates the instance of the Nexus Bridge, and removes server-side rendered HTML.  
 
 Modify this file per your needs.
 
