@@ -1,4 +1,7 @@
-The Nexus Bridge is shipped with the several Applet PR files. You do not need to use these files. However if you use these files you will be able to remove the server rendered HTML from the DOM and also get the performance benefits as some jQuery code will not be invoked.
+The Nexus Bridge is shipped with the several Applet PR files. You do not need to use these files. However if you use these files you will get:
+* remove the server rendered HTML from the DOM 
+* also get the performance benefits as some jQuery code will not be invoked.
+* popup applets
 
 There are two types of PRs coming with the Nexus Bridge:
 * [Light PRs](../tree/master/packages/nexus-bridge/SIEBEL/PUBLIC)
