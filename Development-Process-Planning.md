@@ -3,7 +3,7 @@
 * Configure View and Applets using the Siebel/Web Tools. Remember to map controls/list columns on applet web template to make it available in Presentation Model. The list columns should be visible in the list.
 
 * Decide how you use the Nexus Bridge. There are two ways:
-    * Use IIFE build as in [Setup Nexus Bridge](Setup-Nexus-Bridge). The Nexus Bridge class is loaded in `SiebelAppFacade.NexusBridge`
+    * Use IIFE build as in [Setup Nexus Bridge](Setup-Nexus-Bridge). The Nexus Bridge class is loaded in `SiebelAppFacade.NexusBridge`.
     * Add the Nexus Bridge as dependency to your application from [NPM](https://www.npmjs.com/package/@ideaportriga/nexus-bridge).
 
 * Decide how you load your custom PR application and where you [create the instances of the Nexus Bridge](Creating-a-Nexus-Bridge-instance). You can do that in applets PRs or view PR. You need an instance of the Nexus Bridge for each used applet.
