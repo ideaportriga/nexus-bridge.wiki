@@ -2,10 +2,13 @@
 
 * Configure View and Applets using the Siebel/Web Tools. Remember to map controls/list columns on applet web template to make it available for Siebel Presentation Model. The list columns should be visible in the list.
 
-* Optionally depending on your approach deploy [applet PR files](Nexus-Bridge-Files-for-the-Open-UI-Framework#custom-applet-physical-renderer-files)
-   - [Instantiate Nexus Bridge helper class](Creating-a-Nexus-Bridge-instance) e.g. as part of the PR or using any other option that's valid per your development approach.
+* Optionally deploy [applet PR files](Applet-PR-Files) and [Web Templates](Web-Templates)
 
-- Build your custom Siebel UI with the help of modern web frameworks. Use the Nexus Bridge classes to display and manipulate the Siebel data and to honor all the existing Siebel business layer logic. 
+* Decide how you load your custom PR 
+
+* [Instantiate Nexus Bridge helper class](Creating-a-Nexus-Bridge-instance) e.g. as part of the PR or using any other option that's valid per your development approach.
+
+- Build your custom Siebel UI with the help of modern web frameworks. Use the instances of the Nexus Bridge to display and manipulate the Siebel data and to honor all the existing Siebel business layer logic. 
 
 ## Good Practices for Siebel Configuration and Web Development
 
