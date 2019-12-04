@@ -12,9 +12,9 @@
 
 * Build your custom PR application.  
 
-## Good Practices for Siebel Configuration and Web Development
+### Some pointers for Siebel Configuration and Web Development
 
-### Siebel
+#### Siebel
 
 * Nexus uses the names of the controls as specified in the Siebel Tools, therefore it is better to specify the names of the controls without spaces. An alternate option that you could consider naming the controls as the underlying business components fields.
 
@@ -26,7 +26,7 @@
 
 * Place the `currency code fields` on the applet web template when working with currency fields.
 
-### Web Development
+#### Web Development
 
 * Always `"close"` the popup applet before manipulating with the data on the originating applet.
 
