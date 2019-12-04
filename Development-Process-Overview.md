@@ -2,9 +2,9 @@
 
 * Configure View and Applets using the Siebel/Web Tools. Remember to map controls/list columns on applet web template to make it available for Siebel Presentation Model. The list columns should be visible in the list.
 
-* Optionally deploy [applet PR files](Applet-PR-Files) and [Web Templates](Web-Templates)
-
 * Decide how you load your custom PR 
+
+* Optionally deploy [applet PR files](Applet-PR-Files) and [Web Templates](Web-Templates)
 
 * [Instantiate Nexus Bridge helper class](Creating-a-Nexus-Bridge-instance) e.g. as part of the PR or using any other option that's valid per your development approach.
 
@@ -20,12 +20,13 @@
   * `HTML Type` - `Text`, not `Field`
   * `Runtime` - `Y`
 
-* Form applets. It is better to make all controls you need visible in `Show Less` mode. The value of the control displayed in `Show More` only, could be set in the `Show Less` mode, but this value will not be saved (disappear after `WriteRecord`)
+* Working with form applets, make all needed controls visible in `Show Less` mode. The value of the control displayed in `Show More` only, could be set in the `Show Less` mode, but this value will not be saved (disappear after `WriteRecord`)
 
-* **Disputable.** Place the `currency code fields` on the applet web template when working with currency fields.
+* Place the `currency code fields` on the applet web template when working with currency fields.
 
 ### Web Development
 
 * Always `"close"` the popup applet before manipulating with the data on the originating applet.
+
 * Prefer working with the not formatted values (number, currency, date).
 
