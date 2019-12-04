@@ -2,7 +2,7 @@
 
 1. [Go to Packages screen](../../../orgs/ideaportriga/packages). Click on the [`nexus-bridge` package](/ideaportriga/nexus-bridge/packages/64662). Download the archive displayed under the Assets.
 
-1. Unpack the downloaded archive. There is `NexusBridge.js` in `/package/dist`. It is the compiled Nexus Bridge class for IE11. But you also can [compile the class](Compiling-Nexus-Bridge) on your own and per your needs.
+1. Unpack the downloaded archive. There is `NexusBridge.js` in `/package/dist`. It is the compiled Nexus Bridge class for IE11. When this file is loaded, the Nexus Bridge class is available in `SiebelAppFacade.NexusBridge`. But you also can [compile the class](Compiling-Nexus-Bridge) on your own and per your needs.
 
 1. Copy `NexusBridge.js` to your custom scripts folder e.g. `C:\Siebel\[version]\Client\public\SCRIPTS\siebel\custom\`. 
 
