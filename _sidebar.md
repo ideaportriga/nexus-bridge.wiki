@@ -16,7 +16,7 @@
 * #### [Controls in Nexus Bridge](Controls-in-Nexus-Bridge)
 * #### [Applet PR Files](Applet-PR-Files)
 * #### [Web Templates](Web-Templates)
-* #### [Development Process](Development-Process)
+* #### [Development Process Overview](Development-Process-Overview)
 * #### [Creating a Nexus Bridge instance](Creating-a-Nexus-Bridge-instance)
 * #### [Localization and Internationalization](Localization-and-Internationalization)
 * #### [Listening to Siebel Presentation Model state changes](Listening-to-Siebel-Presentation-Model-state-changes)
