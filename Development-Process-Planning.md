@@ -2,7 +2,9 @@
 
 * Configure View and Applets using the Siebel/Web Tools. Remember to map controls/list columns on applet web template to make it available in Presentation Model. The list columns should be visible in the list.
 
-* Decide how you load your custom PR application and how you [create the instances of the Nexus Bridge](Creating-a-Nexus-Bridge-instance). You can do that in the applets PRs or in a view PR. You need an instance of the Nexus Bridge for each used applet to display and manipulate the Siebel data.
+* Decide how you use the Nexus Bridge. You can use the UMD build as described in or you can install it as dependency from [npm](https://www.npmjs.com/package/@ideaportriga/nexus-bridge)
+
+* Decide how you load your custom PR application and where you [create the instances of the Nexus Bridge](Creating-a-Nexus-Bridge-instance). You can do that in applets PRs or view PR. You need an instance of the Nexus Bridge for each used applet.
 
 * Optionally deploy [applet PR files](Applet-PR-Files) and [Web Templates](Web-Templates).
 
