@@ -27,20 +27,18 @@ The Nexus Bridge creation settings:
 
 ### Initialization Example
 
-The external application can use the following approach to create the instances of `Nexus Bridge` class for each applet:
+The external application can create the instances of the Nexus Bridge in the following way:
 
 ```js
-  SiebelAppFacade.NB = SiebelAppFacade.NB || {};
+  const nexus = [];
   const appletmap = SiebelApp.S_App.GetActiveView().GetAppletMap();
   for (const applet in appletmap) {
     const pm = appletmap[applet].GetPModel();
-    SiebelAppFacade.NB[appletName] = new SiebelAppFacade.NexusBridge({ pm, convertDates: true });
+    nexus.push(new SiebelAppFacade.NexusBridge({ pm, convertDates: true }));
   }
 ```
 
-The created instances of the `Nexus Bridge` is not necessarily needed to be stored in `SiebelAppFacade`.
-
-*As outcome of the Oracle review, the NexusBridge is not allowed to use the GetPModel function and were recommended to use PR for initializing the instance of the Nexus Bridge.*
+*As outcome of the Oracle review, the Nexus Bridge is not allowed to use the GetPModel function and advised to create the instances of the Nexus Bridge in applet PRs.*
 
 ## View PR (optional)
 
@@ -82,4 +80,4 @@ if (typeof (SiebelAppFacade.DefaultViewPR) === "undefined") {
 }
 ```
 
-*The Nexus Bridge instances are not independent. Standard Siebel functionality is also triggered when you're manipulating Nexus Bridge instances. For example, when one Nexus Bridge instance is in the process of creating a new record, manipulating the another instance could cause the implicit write record of the first instance.*
+*The Nexus Bridge instances are not independent. Standard Siebel functionality is also triggered when you are manipulating the Nexus Bridge instances. For example, when one Nexus Bridge instance is in the process of creating a new record, manipulating the another instance could cause the implicit write record in the first instance.*
