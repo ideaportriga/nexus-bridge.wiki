@@ -1,5 +1,3 @@
-* **LOV** - the `setControlValue` method accepts the displayed value.
-* **Date Formats** - the `setControlValue` method accepts the dates as formatted values.
 * Number Decimal/Grouping Separator
 * Currency. Currency Decimal/Grouping Separator
 * **First day of week**. `SiebelApp.S_App.LocaleObject.GetWeekStartDay()`; 0 means Sunday, and 1 means Monday.
@@ -14,7 +12,7 @@ There are some differences how Siebel represents and store some data types, the 
 
 Nexus returns localization information in `localeData` property.
 
-### Getters
+### The Nexus Bridge methods 
 
 * `getMVF` - only primary is converted, as it is not aware of the controls names, but just of the fields. It could be a gap that needs to be closed later.
 * `getControlsRecordSet` - does conversion.
@@ -22,10 +20,8 @@ Nexus returns localization information in `localeData` property.
 * `getCurrentRecord` - not yet, maybe it should?
 * `getRecordSet` - not yet, maybe it should? 
 * `getRawRecordSet` - not yet, maybe it should? 
+* `setControlValue` - does conversion. Accepts the LOV displayed value. Accepts the dates as formatted values.
 
-### Setters
-
-* `setControlValue` - does conversion.
 
 #### Boolean values
 
