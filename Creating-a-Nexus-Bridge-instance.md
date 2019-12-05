@@ -1,11 +1,28 @@
-Make sure that Nexus Bridge library is loaded and available for application as described in [Nexus-Bridge-Setup](Setup-Nexus-Bridge).
-
 ## Create a new instance of the Nexus Bridge
-The class definition is stored in `SiebelAppFacade.NexusBridge`, and the new instance of the Nexus Bridge could be created using the instance of the applet's Presentation Model: `new SiebelAppFacade.NexusBridge({pm})`.
 
-The class also exported as ES6 class: `export default class Nexus`. 
+You create new instance of the Nexus Bridge is created passing the the applet's Presentation Model: 
 
-Please pay attention to the optional creation settings: [`convertDates`](./Localization-and-Internationalization#date-and-datetime-values), [`returnRawNumbers`](./Localization-and-Internationalization#numbers), and [`returnRawCurrencies`](./Localization-and-Internationalization#currencies).
+
+The way you create the instance of the Nexus Bridge depends on how you included the [Nexus Bridge into your project](Development-Process-Planning):
+* IIFE as done in [Setup Nexus Bridge](Setup-Nexus-Bridge): ```js
+const nexus = new SiebelAppFacade.NexusBridge({pm});
+```
+
+* Dependency
+```js
+import Nexus from '@ideaportriga/nexus-bridge';
+const nexus = new Nexus ({pm});
+```
+
+### The Nexus Bridge Creation Settings
+
+There are optional creation settings: 
+
+* [`convertDates`](./Localization-and-Internationalization#date-and-datetime-values)
+
+* [`returnRawNumbers`](./Localization-and-Internationalization#numbers)
+
+* [`returnRawCurrencies`](./Localization-and-Internationalization#currencies).
 
 *Note: the creation settings are propagated to the Nexus popup instances created by the popup controller, therefore to avoid ambiguousness it is better to create all Nexus instances with the same settings*.
 
