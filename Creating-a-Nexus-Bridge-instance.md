@@ -17,19 +17,13 @@ const nexus = new Nexus ({pm});
 
 ### The Nexus Bridge Creation Settings
 
-There are optional creation settings: 
+The Nexus Bridge creation settings: 
 
 * [`convertDates`](./Localization-and-Internationalization#date-and-datetime-values)
 
 * [`returnRawNumbers`](./Localization-and-Internationalization#numbers)
 
 * [`returnRawCurrencies`](./Localization-and-Internationalization#currencies).
-
-*Note: the creation settings are propagated to the Nexus popup instances created by the popup controller, therefore to avoid ambiguousness it is better to create all Nexus instances with the same settings*.
-
-Each applet configured on the Siebel View is represented by the separate instance of the Nexus Bridge.
-
-The Nexus Bridge instances are not independent. Standard Siebel functionality is also triggered when you're manipulating Nexus Bridge instances. For example, when one Nexus Bridge instance is in the process of creating a new record, manipulating the another instance could cause the implicit write record of the first instance.
 
 ### Initialization Example
 
@@ -88,3 +82,4 @@ if (typeof (SiebelAppFacade.DefaultViewPR) === "undefined") {
 }
 ```
 
+*The Nexus Bridge instances are not independent. Standard Siebel functionality is also triggered when you're manipulating Nexus Bridge instances. For example, when one Nexus Bridge instance is in the process of creating a new record, manipulating the another instance could cause the implicit write record of the first instance.*
