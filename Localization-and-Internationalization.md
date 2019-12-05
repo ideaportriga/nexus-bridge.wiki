@@ -1,14 +1,10 @@
 * **LOV** - the `setControlValue` method accepts the displayed value.
-* *Phone formats*. **Test displaying the extensions numbers**.
 * **Date Formats** - the `setControlValue` method accepts the dates as formatted values.
 * Number Decimal/Grouping Separator
 * Currency. Currency Decimal/Grouping Separator
 * **First day of week**. `SiebelApp.S_App.LocaleObject.GetWeekStartDay()`; 0 means Sunday, and 1 means Monday.
 * **Months and weekdays translated**
 * UTC offset and current time zone
-* *The scenario when OM is ENU, but the employee's preferred locale is different*
-
-Seems with everything mentioned above the `SiebelApp.S_App.LocaleObject` and `SiebelApp.S_App.LocaleObject.m_spProfilePS` helps, and also `SiebelApp.S_App.LocaleObject.GetData('PreLoadLocale')` that calls the `SWE Locale Service` Business Service and seems returns all localization data available in Open UI.
 
 There are some differences how Siebel represents and store some data types, the most prominent is Boolean that stored as Y/N in the database. Other examples are DateTime.
 
