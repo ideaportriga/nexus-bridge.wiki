@@ -1,3 +1,6 @@
+When we work in multilingual 
+* LOV
+* Date
 * Number Decimal/Grouping Separator
 * Currency. Currency Decimal/Grouping Separator
 * **First day of week**. `SiebelApp.S_App.LocaleObject.GetWeekStartDay()`; 0 means Sunday, and 1 means Monday.
@@ -11,6 +14,8 @@ There are some differences how Siebel represents and store some data types, the 
 ### Nexus Locale Data
 
 Nexus returns localization information in `localeData` property.
+
+
 
 ### The Nexus Bridge methods 
 
