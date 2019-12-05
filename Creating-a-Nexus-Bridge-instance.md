@@ -19,11 +19,11 @@ const nexus = new Nexus ({pm});
 
 The Nexus Bridge creation settings: 
 
-* [`convertDates`](./Localization-and-Internationalization#date-and-datetime-values)
+* [`convertDates`](./Conversions#date-and-datetime-values)
 
-* [`returnRawNumbers`](./Localization-and-Internationalization#numbers)
+* [`returnRawNumbers`](./Conversions#numbers)
 
-* [`returnRawCurrencies`](./Localization-and-Internationalization#currencies).
+* [`returnRawCurrencies`](./Conversions#currencies).
 
 ### Initialization Example
 

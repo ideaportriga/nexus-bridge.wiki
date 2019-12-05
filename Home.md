@@ -20,7 +20,8 @@ Wiki describes the Nexus Bridge library, it classes, their methods, and how to u
 * #### [Web Templates](Web-Templates)
 * #### [Development Process Planning](Development-Process-Planning)
 * #### [Creating a Nexus Bridge instance](Creating-a-Nexus-Bridge-instance)
-* #### [Localization and Internationalization](Localization-and-Internationalization)
+* #### [Conversions](Conversions)
+* #### [Multilingual Deployments](Multilingual-Deployments)
 * #### [Listening to Siebel Presentation Model state changes](Listening-to-Siebel-Presentation-Model-state-changes)
 * #### [Class Hierarchy Diagram](Nexus-Bridge-Classes)
 
