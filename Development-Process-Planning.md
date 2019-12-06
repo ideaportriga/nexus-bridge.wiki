@@ -8,6 +8,8 @@
 
 * Decide how you load your custom PR application and where you [create the instances of the Nexus Bridge](Creating-a-Nexus-Bridge-instance). You can do that in applets PRs or view PR. You need an instance of the Nexus Bridge for each used applet.
 
+* Decide how you listen to the Presentation Model [changes](Listening-to-PM-changes).
+
 * Optionally deploy [applet PR files](Applet-PR-Files) and [Web Templates](Web-Templates).
 
 * Build your custom PR application.  
