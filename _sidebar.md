@@ -20,7 +20,7 @@
 * #### [Creating a Nexus Bridge instance](Creating-a-Nexus-Bridge-instance)
 * #### [Conversions](Conversions)
 * #### [Multilingual Deployments](Multilingual-Deployments)
-* #### [Listening to Siebel Presentation Model state changes](Listening-to-Siebel-Presentation-Model-state-changes)
+* #### [Listening to PM changes](Listening-to-PM-changes)
 * #### [Class Hierarchy Diagram](Nexus-Bridge-Classes)
 
 ### API Reference
