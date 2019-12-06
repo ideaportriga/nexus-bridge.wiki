@@ -28,6 +28,8 @@
      * [Getting PM State](Getting-PM-State)
      * [Navigation](Navigation)
      * [Query](Query)
+     *  [Data Manipulations](Data-Manipulation)
+     * [LOV](LOV)
      * [Change Records](change-records)
 * #### [main](main-class)
 * #### [N19popupApplet and N19popupController](N19popupApplet-and-N19popupController)
