@@ -27,6 +27,7 @@ Wiki describes the Nexus Bridge library, it classes, their methods, and how to u
 ## API Reference
 * #### [Nexus Bridge Classes](Nexus-Bridge-Classes)
 * #### [N19baseApplet](N19baseApplet-Class)
+     * [Getting PM State](Getting-PM-State)
      * [Methods for Query](methods-for-query)
      * [Change Records](change-records)
 * #### [main](main-class)
