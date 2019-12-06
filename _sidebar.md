@@ -26,6 +26,7 @@
 * #### [Nexus Bridge Classes](Nexus-Bridge-Classes)
 * #### [N19baseApplet](N19baseApplet-Class)
      * [Getting PM State](Getting-PM-State)
+     * [Navigation](Navigation)
      * [Query](Query)
      * [Change Records](change-records)
 * #### [main](main-class)
