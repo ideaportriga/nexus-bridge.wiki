@@ -6,4 +6,4 @@ There are four main classes:
 
 ![N19 Class Diagram](img/N19Classes.png)
 
-*The Nexus Bridge uses ES6 classes and all methods and . However, the names of some methods are prefixed with an underscore, meaning that these methods could become private or their signatures could be changed in the future.*
+*The Nexus Bridge uses ES6 classes, and all methods and properties are public. Please pay attention that the names of some methods are prefixed with an underscore, meaning that in the next version, such methods could become private or their signatures could be changed.*
