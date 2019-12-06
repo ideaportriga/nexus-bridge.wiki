@@ -28,7 +28,7 @@
      * [Getting PM State](Getting-PM-State)
      * [Navigation](Navigation)
      * [Query](Query)
-     *  [Data Manipulations](Data-Manipulation)
+     * [Data Manipulations](Data-Manipulation)
      * [LOV](LOV)
      * [Change Records](change-records)
 * #### [main](main-class)
