@@ -24,12 +24,13 @@
 
 ### API Reference
 * #### [Nexus Bridge Classes](Nexus-Bridge-Classes)
-* #### [N19baseApplet](N19baseApplet-Class)
+* #### [Base Applet Class](Base-Applet-Class)
      * [Getting PM State](Getting-PM-State)
      * [Navigation](Navigation)
      * [Query](Query)
      * [Data Manipulations](Data-Manipulation)
      * [LOV](LOV)
      * [Change Records](change-records)
-* #### [main](main-class)
-* #### [N19popupApplet and N19popupController](N19popupApplet-and-N19popupController)
+* #### [View Applet](view-applet)
+* #### [Popup Controller](Popup-Controller)
+* #### [Popup Applet](Popup-Applet)
