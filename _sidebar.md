@@ -21,9 +21,9 @@
 * #### [Conversions](Conversions)
 * #### [Multilingual Deployments](Multilingual-Deployments)
 * #### [Listening to PM changes](Listening-to-PM-changes)
-* #### [Class Hierarchy Diagram](Nexus-Bridge-Classes)
 
 ### API Reference
+* #### [Class Hierarchy Diagram](Nexus-Bridge-Classes)
 * #### [N19baseApplet](N19baseApplet-Class)
      * [Methods for Query](methods-for-query)
      * [Change Records](change-records)
