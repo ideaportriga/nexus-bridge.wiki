@@ -1,8 +1,9 @@
-There are four main classes:
-* N19baseApplet - is a quasi-abstract class that contains methods for the Form, List and Popup applets. There are no separate classes for the Form and List applets. This class is more as a wrapper class for the Siebel Presentation Model that allows external applications to manipulate Siebel Data thru the Presentation Model.
-* main - extends the N19baseApplet class and is intended to instantiate the regular Siebel List and Form applets. 
-* N19popupApplet - extends the N19baseApplet class and is intended to instantiate the Popup applets.
-* N19popupController - a singleton class to operate with Popup applets. Each instance of the main class has the n19popupController property that contains the reference to this class.
+* N19baseApplet - a quasi-abstract class that contains common methods for the view and popup applets. 
+* main - extends the N19baseApplet class and is intended to instantiate a view applet (list and form applets). 
+* N19popupApplet - extends the N19baseApplet class and is intended to instantiate a popup applet.
+* N19popupController - a singleton class that the Nexus Bridge uses to work with Siebel popup applets. Each instance of main class has the n19popupController property that contains the reference to the instance of this class.
+* N19localeData - a singleton class that contains the properties that are useful in multilingual Siebel deployments. Each instance of main and N19popupApplet class has the [`localeObject` property](Multilingual-Deployments) that contains the reference to the instance of this class.
+* N19notifications - [pubSub](Listening-to-PM-changes) implementation.
 
 ![N19 Class Diagram](img/N19Classes.png)
 
