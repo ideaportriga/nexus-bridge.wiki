@@ -1,8 +1,8 @@
-The methods that could be used to understand the current PM state and what could be done:
+The methods that could be used to understand the Siebel PM current state and what could be done:
 
-* `canInvokeMethod(method)` - returns true if an asked method could be executed.
+* `canInvokeMethod(method)` - returns true if the method specified by the input parameter could be executed.
 
-* `getControls()` - returns the beautified object of the controls with their dynamic and static attributes, the list should be regenerated when the Siebel Presentation Model is changed because of the possible change of the dynamic properties.
+* `getControls()` - returns the object with the applet's controls with their dynamic and static attributes, the list should be regenerated when the Siebel Presentation Model is changed because of the possible change of the dynamic properties.
 
 * `getRecordSet(addRecordIndex)` and `getRawRecordSet(addRecordIndex)` - return the current set of records displayed in the applet (always copy and also return the Id value). The `getRawRecordSet` method returns not formatted values, the `getRecordSet` returns formatted values. When the list applet is displayed on the view, the methods return the records displayed in the list applet even if the methods are called for the form applet (if the form and the list applets are based on the same business component). If the optional parameter `addRecordIndex` has truthy value, the output contains the zero-based index of the record (`_indx`). *Note: `getRecordSet` returns one empty record in the query mode.*
 
@@ -21,8 +21,6 @@ The methods that could be used to understand the current PM state and what could
 * `getLOV(controlName)` - the wrapper method that checks the type of the control and calls `getDynamicLOV` or `getStaticLOV`. In the case of misconfiguration, assumes the dynamic LOV path.
 
 * `getRowListRowCount()` - returns the amount of the records that the list applet could display (as specified in the Siebel Tools - HTML Number of Rows or default value is taken when the property does not have a value). Could be changed by clicking the Show More/Show Less. For form applets, the returned value is always 1.
-
-* `getNumRows()` - returns the total amount of the records currently fetched from the server. 
 
 * `getCurrentRecordModel(controls, methods)` - returns the *converted* values and the attributes of the controls for the current record in one object, and it also accepts the template object with the names of the controls to be returned. The `methods` input parameter is optional, and contains the object where keys are the methods names; if this parameter is passed, the `getCurrentRecordModel` sets the boolean value for each key that indicates if the method could be invoked. If the falsy JS value is given (false, null, etc.), all available methods/controls will be returned. Send the empty literal object {} to avoid the calculations. The state returned in the `controls` object:
   * 0 - No records displayed
