@@ -27,8 +27,9 @@ The Nexus Bridge creation settings:
 
 ### Initialization Example
 
-The external application can create the instances of the Nexus Bridge in the following way:
+The custom PR application can create the instances of the Nexus Bridge:
 
+**For view applet**
 ```js
   const nexus = [];
   const appletmap = SiebelApp.S_App.GetActiveView().GetAppletMap();
@@ -37,6 +38,9 @@ The external application can create the instances of the Nexus Bridge in the fol
     nexus.push(new SiebelAppFacade.NexusBridge({ pm, convertDates: true }));
   }
 ```
+
+**For popup applet**
+
 
 *As outcome of the Oracle review, the Nexus Bridge is not allowed to use the GetPModel function and advised to create the instances of the Nexus Bridge in applet PRs.*
 
