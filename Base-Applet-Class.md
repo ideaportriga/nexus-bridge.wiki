@@ -1,4 +1,4 @@
-Class name `N19baseApplet`:
+Class `N19baseApplet` has the methods for:
 
 * [Getting PM State](Getting-PM-State)
 
@@ -8,6 +8,4 @@ Class name `N19baseApplet`:
 
 * [Data Manipulation](Data-Manipulation)
 
-* [LOV](LOV)
-
-* [Change Records](change-records)
+* [Getting LOV](LOV)
