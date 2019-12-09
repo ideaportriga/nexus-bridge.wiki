@@ -1,4 +1,5 @@
-All data manipulation methods could change the state of the presentation model.
+Some of available methods that could be used to manipulate with data:
+
 * `newRecord(cb)` returns the Promise. The optional input parameter is a callback function. Calls the `CreateRecord` method.
 * `newRecordSync()`. Calls the `CreateRecord` method.
 * `writeRecord(cb, cberr)` returns the Promise. There are two optional input parameters:
