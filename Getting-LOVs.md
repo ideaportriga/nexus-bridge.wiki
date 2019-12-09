@@ -1,4 +1,4 @@
-Methods that could be used to get the available values of the picklist:
+Methods that could be used to get the available values for the controls that expose the picklists:
 
 * `getDynamicLOV(controlName)` - returns the available values for the dynamic picklist associated to the control, it doesn't return the currently selected value. The Nexus Bridge puts the warning in the console when the method is called for not correct control. Use the method when the `uiType` control attribute is JComboBox and `staticPick` is false; also you can check the value returned by the `isDynamic(control)`. 
 
