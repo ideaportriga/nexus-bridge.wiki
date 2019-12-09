@@ -1,3 +1,9 @@
+* `getDynamicLOV(controlName)` - returns the available displayed values for the dynamic picklist associated to the given control. The Nexus Bridge puts the warning in the console when the method is called for not correct control. Take into account that the method doesn't return the currently selected value.
+
+* `getStaticLOV(controlName)` - returns the available displayed values for the static picklist associated to the given control. If this method doesn't return values when there are no records displayed, for example, when called after query that did not return any values, set the value of the `HTML Type` control property to `Text` in the Siebel Tools. The Nexus Bridge puts the warning in the console when the method is called for not correct control.
+
+* `getLOV(controlName)` - the wrapper method that checks the type of the control and calls `getDynamicLOV` or `getStaticLOV`. In the case of misconfiguration, assumes the dynamic LOV path.
+
 
 ### When to use `getStaticLOV` and `getDynamicLOV`
 
