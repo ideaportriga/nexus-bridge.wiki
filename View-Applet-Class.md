@@ -1,4 +1,4 @@
-It extends the base class and intended to instantiate a view applets.
+Class `main` extends [the base applet class](Base-Applet-Class) and intended to instantiate a view applet.
 
 ## Attributes
 `n19popupController` - this attribute contains the reference to the singleton instance of N19popupController class. 
