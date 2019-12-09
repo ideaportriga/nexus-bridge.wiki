@@ -17,5 +17,5 @@ Some of available methods that could be used to query the business component:
 
 * `queryBySearchExprSync(expr)`. Does the query using the input parameter as search expression. The search expression could be any valid search expression written in Siebel Query Language, e.g. `Status LIKE 'A*' OR Stage LIKE 'A*'`. Note that the fields' names should be used for the `expr` input parameter. Returns the amount of found records.
 
-* `requery(name)` and `refresh(name)` - method to requery and refresh the given business component on the Server. Uses the `N19 BS` Siebel Tools business service.
+* `requery(name)` and `refresh(name)` - methods to requery and refresh the business component on the Server. Uses the [`N19 BS` Siebel business service](Nexus-Bridge-Siebel-Business-Service).
   
