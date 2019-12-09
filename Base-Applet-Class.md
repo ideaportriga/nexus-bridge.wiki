@@ -1,17 +1,16 @@
-Class name `N19baseApplet`
+Class name `N19baseApplet`:
 
-#### [Getting PM State](Getting-PM-State)
+##### [Getting PM State](Getting-PM-State)
 
-#### [Navigation](Navigation)
+##### [Navigation](Navigation)
 
-#### [Query](Query)
+##### [Query](Query)
 
-#### [Data Manipulations](Data-Manipulation)
+##### [Data Manipulations](Data-Manipulation)
 
-#### [LOV](LOV)
+##### [LOV](LOV)
 
-#### [Change Records](change-records)
-
+##### [Change Records](change-records)
 
 ##### Misc
 
