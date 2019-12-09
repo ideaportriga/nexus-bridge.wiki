@@ -60,5 +60,4 @@ The example of the output:
   }
 }
 ```
-For now, only `SSA Primary Field` is converted Y/N => true/false and otherwise. Other fields are not converted.
-
+Only `SSA Primary Field` is converted Y/N => true/false and otherwise (read about [implicit conversions](Conversion)). 
