@@ -6,7 +6,7 @@ At least the following needs to be taken into account when working with multilin
 
 Nexus returns some useful localization information in the `localeData` property.
 
-![Locale Data](img/localeData.png)
+![Locale Data](img/localeData.PNG)
 
 
 The following settins could be helpful when you are working in multilingual deployments:
