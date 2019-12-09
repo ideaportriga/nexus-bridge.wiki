@@ -4,7 +4,7 @@ Class `main` extends [the base applet class](Base-Applet-Class) and intended to 
 
 * `showMvgApplet(name, hide, cb)` and `showPickApplet(name, hide, cb)` open shuttle or pick applet, the input parameters are:
   * name - the name of the control that has the associated popup applet.
-  * hide - optional Boolean parameter. If the value is true, the popup applet will not be displayed. When a value is `true`, the promise is returned.
+  * hide - optional Boolean parameter. If the value is true, the popup applet will not be displayed and the promise will be returned.
   * cb - optional parameter, the function to be executed when a popup applet is instantiated and the promise is resolved.
 
 * `drilldown(controlName)` and `drilldownPromised(controlName)` work also for form applet if the drilldown is configured as described in MOS article 539183.1. The `drilldown` method returns immediately, 
