@@ -10,8 +10,8 @@ Class `main` extends [the base applet class](Base-Applet-Class) and intended to 
   * These methods return the promise, and when it  is resolved, it returns the object with the following keys:
     * `appletName`: the Tools name of the instantiated applet.
     * `assocAppletName`: exists only for the shuttle applet - the Tools name of the association applet.
-    * `popupAppletN19`: the instance of the Nexus Bridge (N19popupApplet) for the instantiated MVG or pick applet. This property is populated only when the popup PR is deployed as written [here](Applet-PR-Files); Otherwise the custom PR application should create the instance of the Nexus Bridge itself. 
-    * `assocAppletN19`: exists only for the shuttle applet - the instance of the Nexus Bridge (N19popupApplet) for the instantiated association applet. This property is populated only when the popup PR is deployed as written [here](Applet-PR-Files); Otherwise the custom PR application should create the instance of the Nexus Bridge itself. 
+    * `popupAppletN19`: the instance of the Nexus Bridge (N19popupApplet) for the instantiated MVG or pick applet. This property is populated only when the popup PR is deployed as written [here](Applet-PR-Files); otherwise the custom PR application should create the instance of the Nexus Bridge itself. 
+    * `assocAppletN19`: exists only for the shuttle applet - the instance of the Nexus Bridge (N19popupApplet) for the instantiated association applet. This property is populated only when the popup PR is deployed as written [here](Applet-PR-Files); otherwise the custom PR application should create the instance of the Nexus Bridge itself. 
     * `applet`
     * `assocApplet` 
 
