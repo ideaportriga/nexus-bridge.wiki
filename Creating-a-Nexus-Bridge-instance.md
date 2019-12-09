@@ -40,8 +40,24 @@ The custom PR application can create the instances of the Nexus Bridge:
   }
 ```
 
-**For popup applet**
+**[Popup applets](Applets-in-Nexus-Bridge#View-Applets-and-Popup-Applets)**
 
+This ES5 code could be used in the PR file deployed for the popup applet. Pay attention that the `CreatePopupNB` is a static method.
+
+```js
+  var pm = this.GetPM();
+  var appletName = pm.Get('GetName');
+  var isPopup = pm.Get('IsPopup');
+  var popupPM = SiebelApp.S_App.GetPopupPM();
+  var isShuttle = popupPM.Get('isPopupMVGAssoc');
+  var mvgAssoc = popupPM.Get('MVGAssocAppletObject');
+  var applet = SiebelApp.S_App.GetActiveView().GetApplet(appletName)
+  var isMvgAssoc = isShuttle && applet && applet === mvgAssoc;
+  SiebelAppFacade.NB[appletName] =
+    SiebelAppFacade.NexusBridge.CreatePopupNB(Object.assign(
+      { pm: pm, isMvgAssoc: isMvgAssoc, isPopup: true }, options
+    ));
+```
 
 *As outcome of the Oracle review, the Nexus Bridge is not allowed to use the GetPModel function and advised to create the instances of the Nexus Bridge in applet PRs.*
 
