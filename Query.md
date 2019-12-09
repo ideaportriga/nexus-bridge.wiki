@@ -1,6 +1,6 @@
 Some of available methods that could be used to query the business component:
 
-* `queryById(id, cb)`. The first parameter is the value of row id of the record to be found. Send the empty string to make the empty query (similar result as ClearToQuery/ExecuteQuery in eScript).
+* `queryById(id, cb)`. The first parameter is the value of row id of the record to be found. Send the empty string to make the "empty" query (similar result as ClearToQuery/ExecuteQuery without search specification in eScript).
 
 * `queryByIdSync(id)`. The input parameter is the value of row id or the array of the row id of the records to be found. Returns the amount of found records.
 
@@ -12,7 +12,8 @@ Some of available methods that could be used to query the business component:
   * nexus.query({Status: 'A*', Stage: 'A*', InfoChanged: true})
   * nexus.query({ClosedDate: '>11/15/2018'}). The date criterion accepts the Siebel formatted date. Do we need to do the date conversion inside the helper class or is it should be done in the external application?
   * nexus.query({'Last Name': 'LIKE A* OR [First Name] LIKE A*'}) - an example of query with the OR condition.
-  * Just passing {} does the empty query. It could be used to refresh the screen (but helper also provides another methods)
+
+Send the empty literal object ({}) to make the "empty" query (similar result as ClearToQuery/ExecuteQuery without search specification in eScript).
 
 * `requery(name)` and `refresh(name)` - method to requery and refresh the given business component on the Server. Uses the `N19 BS` Siebel Tools business service.
   
