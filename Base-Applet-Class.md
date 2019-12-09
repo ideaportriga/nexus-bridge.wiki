@@ -8,4 +8,4 @@ Class `N19baseApplet` has the methods for:
 
 * [Data Manipulation](Data-Manipulation)
 
-* [Getting LOV](LOV)
+* [Getting LOV](Getting-LOVs)
