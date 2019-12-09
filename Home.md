@@ -32,7 +32,6 @@ Wiki describes the Nexus Bridge library, it classes, their methods, and how to u
      * [Query](Query)
      * [Data Manipulations](Data-Manipulation)
      * [LOV](LOV)
-     * [Change Records](change-records)
 * #### [View Applet](view-applet)
 * #### [Popup Controller](Popup-Controller)
 * #### [Popup Applet](Popup-Applet)
