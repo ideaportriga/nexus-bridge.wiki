@@ -29,7 +29,7 @@
      * [Navigation](Navigation)
      * [Query](Query)
      * [Data Manipulations](Data-Manipulation)
-     * [LOV](LOV)
+     * [Getting LOVs](Getting-LOVs)
 * #### [View Applet Class](view-applet-class)
 * #### [Popup Controller](Popup-Controller)
 * #### [Popup Applet](Popup-Applet)
