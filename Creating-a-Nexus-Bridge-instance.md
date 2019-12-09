@@ -4,7 +4,7 @@ You create a new instance of the Nexus Bridge passing the instance of applet's P
 
 The way you create the instance of the Nexus Bridge depends on how you included the [Nexus Bridge into your project](Development-Process-Planning):
 
-* IIFE as done in [Setup Nexus Bridge](Setup-Nexus-Bridge): 
+* IIFE as shown in [Setup Nexus Bridge](Setup-Nexus-Bridge): 
 ```js
 const nexus = new SiebelAppFacade.NexusBridge({pm});
 ```
