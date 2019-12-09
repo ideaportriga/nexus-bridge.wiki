@@ -1,6 +1,6 @@
 Some of available methods that could be used to query the business component:
 
-* `queryById(id, cb)`. The first parameter is the value of row id of the record to be found. Send the empty string or no string to make the empty query (something similar to ClearToQuery/ExecuteQuery).
+* `queryById(id, cb)`. The first parameter is the value of row id or an array of row id of the record(s) to be found. Send the empty string to make the empty query (similar result as ClearToQuery/ExecuteQuery in eScript).
 
 * `queryByIdSync(id)`. Accept the single row id value or the array of the row id to be found. Returns the amount of found records.
 
