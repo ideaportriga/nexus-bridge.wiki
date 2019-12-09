@@ -8,7 +8,7 @@ The methods that could be used to understand the Siebel PM current state and wha
 
 * `getCurrentRecord(raw)` - returns the currently selected record, if the `raw` input parameter is true, the raw recordset is returned.
 
-* `getCurrentRecordModel(controls, methods)` - returns the converted values and attributes of the controls for the current record, optionally it accepts the template object with the names of the controls to be returned. The state returned in the `controls` object:
+* `getCurrentRecordModel(controls, methods)` - returns the converted values and attributes of the controls for the current record, optionally it accepts the template object with the names of the controls to be returned. In addition, the `controls` object has the `state` property:
   * 0 - No records displayed
   * 1 - Record is being created
   * 2 - Record is being edited
