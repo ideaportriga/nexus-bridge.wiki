@@ -1,6 +1,6 @@
 The Nexus Bridge has two classes to work with the popup applets:
 
-* The N19popupController singleton class. The Open UI allows "displaying" only one popup applet, therefore this class is singleton. The ProcessNewPopup Siebel function is reimplemented in this class to skip displaying the modal popup applet. 
+* The N19popupController singleton class. The Open UI allows "displaying" only one popup applet, therefore this class is singleton. The ProcessNewPopup function is overriden in this class to skip displaying the popup applet. The custom PR application does not need to call the methods of this class directly.
 
 * [The Popup Applet Class](popup-applet-class) class that extends the base class.
 
@@ -20,32 +20,3 @@ The current solution was tested with pick, associations, and shuttle applets.
 * Association Applet allows:
   * Navigating and searching in the association applet.
   * Associating the record(s).
-
-This class is a singleton, and the instance is responsible for:
-* overriding the Siebel code that displays the applet UI.
-* resolving the promise with the popup applet information when a popup applet is instantiated. Please take into account that the external application becomes responsible for ["closing" the popup applet](#closing-the-popup-applet)
-* "closing" the previously opened popup applet first if another popup applet is opening. Actually, it is not closing, but destroying the instance of the applet. 
-
-None of the methods are supposed to be called from the external application. The public methods of these class are expected to be called only from the instance of the main class.
-
-#### Methods
-* `canOpenPopup()` returns Boolean. Checks if the instantiation of the popup applet is in progress. 
-* `closePopupApplet(applet)`. The input parameter is the instance of the applet. It is used internally to close the previously instantiated popup applet if another popup applet needs to be instantiated. Also could be called externally from the instance of the main class.
-* `showPopupApplet(hide, cb, pm)` returns Promise when the `hide` input parameter is true. This method instantiates the popup applet. This method should not be called by the external application directly; the external application calls the `showPickApplet` or `showMvgApplet` methods of the main class. Depending on the value of the `hide` parameter takes the Siebel flow to the path when the popup applet is displayed (Siebel original) or when the popup applet is not displayed (custom). The input parameters:
-  * `hide` - optional boolean parameter. If the value is true, the popup applet will not be displayed and the procedure returns the promise (see below).
-  * `cb` - optional parameter, the function to be executed when a popup applet is instantiated and the promise is resolved. The function will be executed only when the `hide` input parameter is true.
-  * `pm` - the presentation model of the underlying applet (form or list) 
-
-* When the promise is resolved, it returns an object with the following properties:
-  * `appletName` - the Siebel Tools name of the instantiated applet.
-  * `popupAppletN19` - the instance of the Nexus Bridge (n19popupApplet) for the instantiated MVG or pick applet.
-  * `assocAppletN19` - this property is optional, and exist only for the shuttle applet - the instance of the Nexus Bridge (n19popupApplet) for the instantiated association applet.
-  * `applet`
-  * `assocApplet` 
-
-* `_openAssocApplet(newRecordFunc, cb)` returns the same Promise as above `{appletName, applet, popupAppletN19}`.
-
-* `IsPopupOpen()`. Static method. It checks if there is already instantiated popup applet.
-* `processNewPopup()`. The function that overrides the Siebel function to skip the popup applet displaying.
-* `ReInitPopup()` and `reInitPopup()`. Static and class's methods. These methods restore the calling the original ProcessNewPopup function. One of these methods should be called if the user navigates to the standard Siebel view from a custom view. Otherwise, there is a chance that the popup applets will not be displayed. Probably in the next version the static method will be removed.
-
