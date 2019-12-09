@@ -11,7 +11,7 @@ Calls the `RefreshBusComp` method on the specified by the `name` input parameter
 
 ## Method Requery
 
-Does the empty query on the specified by the `name` input parameter business component in the active business object. The same result could be achieved by calling the Nexus `query` with empty object - `nexus.query({})`.
+Does the empty query on the specified by the `name` input parameter business component in the active business object. The same result could be achieved by `nexus.query({})` or `nexus.queryById('')`.
 
 ## Method ReturnMVGFields
 
