@@ -1,6 +1,6 @@
 There are two types of conversions done by the Nexus Bridge:
 
-* **Implicit**. Some [Nexus Bridge methods](#The Nexus-Bridge-methods-and-supported-conversions) always convert the the [Boolean values](#Boolean-values).
+* **Implicit**. Most of the Nexus Bridge methods always convert the the [Boolean values](#Boolean-values).
 
 * **Explicit**. The conversion is done only when the instance of the Nexus Bridge was created with some of the following settings:
 
