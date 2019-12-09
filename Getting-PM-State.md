@@ -1,4 +1,4 @@
-The methods that could be used to understand the Siebel PM current state and what could be done:
+Some methods that could be used to understand the Siebel PM current state and what could be done:
 
 * `canInvokeMethod(method)` - returns true if the method specified by the input parameter could be executed.
 
@@ -8,7 +8,7 @@ The methods that could be used to understand the Siebel PM current state and wha
 
 * `getCurrentRecord(raw)` - returns the currently selected record, if the `raw` input parameter is true, the raw recordset is returned.
 
-* `getCurrentRecordModel(controls, methods)` - returns the converted values and attributes of the controls for the current record, optionally it accepts the template object with the names of the controls to be returned. In addition, the `controls` object has the `state` property:
+* `getCurrentRecordModel(controls, methods)` - returns the converted values and attributes of the controls for the current record, optionally it accepts the template object with the names of the controls to be returned. In addition, the `controls` object has the `state` property with the following possible values:
   * 0 - No records displayed
   * 1 - Record is being created
   * 2 - Record is being edited
@@ -20,12 +20,8 @@ The `methods` input parameter also is optional, and contains the object where ke
 
 This methods modifies the input parameters.
 
-* `getRecordSet(addRecordIndex)` and `getRawRecordSet(addRecordIndex)` - return the current set of records displayed in the applet (always copy and also return the Id value). The `getRawRecordSet` method returns not formatted values, the `getRecordSet` returns formatted values. When the list applet is displayed on the view, the methods return the records displayed in the list applet even if the methods are called for the form applet (if the form and the list applets are based on the same business component). If the optional parameter `addRecordIndex` has truthy value, the output contains the zero-based index of the record (`_indx`). *Note: `getRecordSet` returns one empty record in the query mode.*
+* `getRecordSet(addRecordIndex)` and `getRawRecordSet(addRecordIndex)` - return the current set of records displayed in the applet (returned value is copied and also returns the Id value). The `getRawRecordSet` method returns not formatted values, the `getRecordSet` returns formatted values. If the optional parameter `addRecordIndex` has truthy value, the output contains the zero-based index of the record (`_indx`). *Note: `getRecordSet` returns one empty record in the query mode. `getRawRecordSet` still returns the recordset.*
 
-* `getRowListRowCount()` - returns the amount of the records that the list applet could display (as specified in the Siebel Tools - HTML Number of Rows or default value is taken when the property does not have a value). Could be changed by clicking the Show More/Show Less. For form applets, the returned value is always 1.
+* `getSelection()` - returns the zero-based index of the currently selected record; if no records, it returns -1. Please pay attention that the returned value doesn't correspond to the record index in the recordset fetched from the server.
 
-* `getSelection()` - returns the zero-based index of the currently selected record; if no records, it returns -1. Please pay attention that the returned value doesn't correspond to the record index in the recordset fetched from the server:
-  * If the current view is a typical list view (where the list and form applet are based on the same business component), the `getSelection` method for both applets returns the zero-based index of the record selected in the list applet, e.g. if the recordset fetched to 91st record, and this 91st record is displayed in the list applet on the first row and this first record is highlighted => the getSelection method returns **0** for both applets. If the second row is highlighted => the getSelection method returns **1** for both applets.
-  * If the current view is a typical detail view (where the form applet is based on the parent business component, and the list applet is based on the child business component), the getSelection for the parent form applet always returns 0.   
-
-* `getPaginationInfo()` returns `{ start, end, total, hasMore, current }`
+* `getPaginationInfo()` returns `{ start, end, total, hasMore, current }` that could be used to display row counter information.
