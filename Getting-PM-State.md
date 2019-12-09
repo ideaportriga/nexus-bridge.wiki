@@ -8,7 +8,7 @@ The methods that could be used to understand the Siebel PM current state and wha
 
 * `getCurrentRecord(raw)` - returns the currently selected record, if the `raw` input parameter is true, the raw recordset is returned.
 
-* `getCurrentRecordModel(controls, methods)` - returns the *converted* values and the attributes of the controls for the current record in one object, and it also accepts the template object with the names of the controls to be returned. The `methods` input parameter is optional, and contains the object where keys are the methods names; if this parameter is passed, the `getCurrentRecordModel` sets the boolean value for each key that indicates if the method could be invoked. If the falsy JS value is given (false, null, etc.), all available methods/controls will be returned. Send the empty literal object {} to avoid the calculations. The state returned in the `controls` object:
+* `getCurrentRecordModel(controls, methods)` - returns the converted values and attributes of the controls for the current record, optionally it accepts the template object with the names of the controls to be returned. The `methods` input parameter also is optional, and contains the object where keys are methods names; if this parameter is passed, the `getCurrentRecordModel` sets the Boolean value for each key that indicates if the method could be invoked; otherwise all methods specified on the applet's controls will be returned. Send the empty literal object {} to avoid the calculations. The state returned in the `controls` object:
   * 0 - No records displayed
   * 1 - Record is being created
   * 2 - Record is being edited
