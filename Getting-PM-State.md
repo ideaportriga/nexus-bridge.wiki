@@ -1,4 +1,4 @@
-Some of available methods that could be used to understand the Siebel PM current state and what could be done:
+Some of available methods that could be used to learn the Siebel PM current state and what could be done:
 
 * `canInvokeMethod(method)` - returns true if the method specified by the input parameter could be executed.
 
