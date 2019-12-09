@@ -1,11 +1,4 @@
-Class `main` extends [the base applet class](Base-Applet-Class) and intended to instantiate a view applet.
-
-## Attributes
-`n19popupController` - this attribute contains the reference to the singleton instance of N19popupController class. 
-
-## Methods
-
-### Public Methods
+Class `main` extends [the base applet class](Base-Applet-Class) and intended to instantiate a view applet. It 
 * `closePopupApplet()` - calls the method of the popup controller class.
 * `showMvgApplet(name, hide, cb)` and `showPickApplet(name, hide, cb)` - both methods do the same, call the `_showPopupApplet` private method:
   * name - the name of the control that has the associated popup applet. The name as in the Siebel Tools on the applet definition.
