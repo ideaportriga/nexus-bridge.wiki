@@ -29,7 +29,8 @@ The Nexus Bridge creation settings:
 
 The custom PR application can create the instances of the Nexus Bridge:
 
-**(View applets)[Applets-in-Nexus-Bridge#View-Applets-and-Popup-Applets]**
+**[View applets](Applets-in-Nexus-Bridge#View-Applets-and-Popup-Applets)**
+
 ```js
   const nexus = [];
   const appletmap = SiebelApp.S_App.GetActiveView().GetAppletMap();
