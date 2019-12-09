@@ -1,4 +1,4 @@
-The Nexus Bridge is shipped with the several Applet Physical Renderer (PR) files. You do not need to use these files. However, if you use these files, you will get:
+The Nexus Bridge includes several Applet Physical Renderer (PR) files. You do not have to use these files. However, if you use these files, you will get:
 
 * ability to remove the server-side rendered HTML from the DOM. If you do not use these files, you will need to keep it hidden. 
 
@@ -72,5 +72,5 @@ In these examples, if the value of `this.isOpenUI` is true, the fully function O
 
 *Note: If the same applet used by the Standard view and Custom view, the PR could be loaded conditionally using Manifest Expressions that checks a condition, for example the current view name*
 
-*Note: If you use the popup applets, consider loading the custom PR also Application/Common (load issue after hard reload)*
+*Note: If you use the popup applets, consider loading the custom PR also for Application/Common (load issue after hard reload)*
 
