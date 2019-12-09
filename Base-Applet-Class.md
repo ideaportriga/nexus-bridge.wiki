@@ -6,7 +6,7 @@ Class name `N19baseApplet`:
 
 * [Query](Query)
 
-* [Data Manipulations](Data-Manipulation)
+* [Data Manipulation](Data-Manipulation)
 
 * [LOV](LOV)
 
