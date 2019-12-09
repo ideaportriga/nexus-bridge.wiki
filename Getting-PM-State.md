@@ -12,7 +12,7 @@ The methods that could be used to understand the Siebel PM current state and wha
   * 0 - No records displayed
   * 1 - Record is being created
   * 2 - Record is being edited
-  * 3 - Is in query mode. The `id` key in the `controls` object stores the `row id` of the record that was selected before entering the query mode (REMOVED).
+  * 3 - Recordset is in query mode. 
   * 4 - Record is displayed
   * 5 - Record is read-only
 
