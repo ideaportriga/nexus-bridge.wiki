@@ -1,7 +1,7 @@
 * [Base Applet Class](Base-Applet-Class) - a quasi-abstract class that contains common methods for the view and popup applets. 
 * [Main Class](view-applet-class) - extends the N19baseApplet class and is intended to instantiate a view applet (list and form applets). 
-* [Popup Applet Class](Popup-Applet) - extends the N19baseApplet class and is intended to instantiate a popup applet.
-* [Popup Controller Class](Popup-Controller) - a singleton class that the Nexus Bridge uses to work with Siebel popup applets. Each instance of main class has the n19popupController property that contains the reference to the instance of this class.
+* [Popup Applet Class](Popup-Applet-Class) - extends the N19baseApplet class and is intended to instantiate a popup applet.
+* [Popup Controller Class](Popup-Controller-Class) - a singleton class that the Nexus Bridge uses to work with Siebel popup applets. Each instance of main class has the n19popupController property that contains the reference to the instance of this class.
 * N19localeData - a singleton class that contains the properties that are useful in multilingual Siebel deployments. Each instance of main and N19popupApplet class has the [`localeObject` property](Multilingual-Deployments) that contains the reference to the instance of this class.
 * N19notifications - [pubSub](Listening-to-PM-changes) implementation.
 

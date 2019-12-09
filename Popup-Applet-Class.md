@@ -1,12 +1,13 @@
-### Popup Applet Class (n19popupApplet)
+Class `N19popupApplet` extends [the base applet class](Base-Applet-Class) and intended to instantiate a popup applet:
 
-This section describes only the popup specific methods, in addition to the methods mentioned here, all other methods of the class work for the popup applet, e.g. methods for searching, navigation, and data manipulations. 
+* `addRecords(cb)` returns Boolean. Adds a record positioned (or several selected records) in the association applet into the MVG applet.
 
-#### Public Methods
-* `addRecords(cb)` returns Boolean. Adds a record positioned (or several selected records) in the association applet into the MVG applet. 
 * `addAllRecords(cb)` returns Boolean. Adds all record displayed in the association applet into the MVG applet. 
+
 * `deleteRecords(cb)` returns Boolean. Deletes a record positioned in the MVG applet. *Note: the method is not able to delete the primary in visibility MVG, and displays the error message.*
+
 * `deleteAllRecords(cb)` returns Boolean. Deletes all records in the MVG applet. *Note: the method is not able to delete the primary in visibility MVG, and still returns the `true` value.*
+
 * `pickRecord()` return Boolean. Picks the record positioned in the pick applet and closes the pick applet. 
 
 ### Simple Example with Pick Applet
@@ -56,6 +57,7 @@ This is just an example, it does not check if the record is found in the associa
 Please take into the account that when the popup applet is instantiated, the external application becomes responsible for closing the popup applet. With the Nexus Bridge it is possible to update other controls when the popup applet is "open", however it could bring us to data corruption as the Siebel Presentation Model for the originating applet is not updated (e.g. when IsPostChanges control is updated). Therefore the best practice is always explicitly close the popup applet, and don't update the controls on other applets when the popup applet is "open". Maybe it needs to be checked internally in the Nexus Bridge code.
 
 The popup could be implicitly or explicitly closed:
+
 * When the external application explicitly "closes" the instantiated popup applet. It is safer to do before any server involved actions, e.g. the committing the parent record; otherwise, the server could be confused and return the error. 
 * When the external application explicitly "opens" another popup applet.
 * When the external application calls some action that causes the implicit closing the applet, e.g. navigating to another record. However, in such scenario, the external application could assume that the popup applet still instantiated that does not make any sense when a record is changed. But the external application still has references to the instantiated Nexus Bridge class, and this instance still has the references to the instances of the corresponding Siebel Presentation Model and Siebel Applet. However it doesn't work as expected if the applet was already closed, e.g. `GetControls` returns `null`. It is not clear now if it is going to be an issue and if we need to handle it. Therefore no changes at this moment, but the following could be done:

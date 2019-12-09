@@ -31,5 +31,5 @@
      * [Data Manipulations](Data-Manipulation)
      * [Getting LOVs](Getting-LOVs)
 * #### [View Applet Class](view-applet-class)
-* #### [Popup Controller](Popup-Controller)
-* #### [Popup Applet](Popup-Applet)
+* #### [Popup Controller](Popup-Controller-Class)
+* #### [Popup Applet](Popup-Applet-Class)
