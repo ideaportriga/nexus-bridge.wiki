@@ -37,7 +37,7 @@
 
         * **Value:** `N19 BS`
 
-    * Compile (Siebel IP16 and earlier) or deliver (Siebel IP17+):
+    * Compile (Siebel IP16) or deliver (Siebel IP17+):
 
         * imported `N19 BS` business service
 
