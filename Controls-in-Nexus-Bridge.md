@@ -10,7 +10,7 @@ There are two main types of the attributes:
 
 Some prominent attributes of the control: 
 
-* `currencyCodeField`. Returns the currency code field name (as in the Siebel Tools).
+* `currencyCodeField`. Returns the currency code field name (as in the Tools).
 
 * `dataType`. Returns the data type of the underlying business component field.
 
