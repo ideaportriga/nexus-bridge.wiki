@@ -1,4 +1,4 @@
-Some methods that could be used to navigate in the recordset:
+Some of available methods that could be used to navigate in the recordset:
 
 * `nextRecord()` - moves the selection to the next record in the recordset. When needed, the next record is fetched from the server.
 
