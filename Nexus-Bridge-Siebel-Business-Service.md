@@ -19,7 +19,7 @@ You do not need to call this method directly, as it is called by `getMVF` method
 
 This method is useful when you want to display all values in the multi-value field on loading the application or changing the record. 
 
-Another option to get all value in the multi-values is opening the shuttle applet in the background, getting the recordset from the MVG applet, and closing the shuttle applet. However, the business service works faster as the only one round trip to the server is needed, and several multi-value fields are supported in one call.
+Another option to get all values in the multi-value field is opening the shuttle applet in the background, getting the recordset from the MVG applet, and closing the shuttle applet. However, the business service works faster as the only one round trip to the server is needed, and several multi-value fields are supported in one call.
 
 There are three input parameters for the `getMVF` method:
 1. Array of the Row IDs. The current business component and business object are used.
