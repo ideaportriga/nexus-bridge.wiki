@@ -1,6 +1,6 @@
 Compiling the Nexus Bridge is **optional**. 
 
-If you would like to compile `Nexus Bridge` per your requirements, follow the steps below.
+If you would like to compile the Nexus Bridge per your requirements, follow the steps below.
 
 ### Prerequisites
 To compile the project you need [Node.js](https://nodejs.org/en/) to be installed and the Nexus Bridge project to be cloned to your file system.
