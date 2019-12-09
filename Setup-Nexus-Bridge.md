@@ -1,4 +1,4 @@
-**Minimal prerequisites:** Siebel Client and Tools. No server side required for a quick start. *Local Siebel environment paths are used in the guide samples.*
+**Minimal prerequisites:** Siebel Dedicated Client and Siebel Tools. No server side required for a quick start. *Local Siebel environment paths are used in the guide samples.*
 
 1. [Go to Packages screen](../../../orgs/ideaportriga/packages). Click on the [`nexus-bridge` package](/ideaportriga/nexus-bridge/packages/64662). Download the archive displayed under the Assets.
 
