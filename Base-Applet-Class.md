@@ -1,6 +1,6 @@
 Class name `N19baseApplet`
 
-#### [Getting the State](Getting-PM-State)
+#### [Getting PM State](Getting-PM-State)
 
 #### [Navigation](Navigation)
 
