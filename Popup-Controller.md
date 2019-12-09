@@ -1,7 +1,6 @@
-# Popup
-Two classes support the popup applets:
-* The N19popupApplet class that extends the base class.
-* The N19popupController class that intended to be instantiated only once (singleton). The ProcessNewPopup Siebel function is reimplemented in this class to skip displaying the modal popup applet, but keep creating the PM/PR instances. 
+The Nexus Bridge has two classes to work with the popup applets:
+* The N19popupController singleton class. The ProcessNewPopup Siebel function is reimplemented in this class to skip displaying the modal popup applet, but keep creating the PM/PR instances. 
+* [The Popup Applet Class](popup-applet-class) class that extends the base class.
 
 Please take into account that even if we skip displaying the modal dialog, the Siebel limitation that only one popup could be accessed at the same time is still in place. When the external application asks the Nexus Bridge to instantiate the popup applet, the Nexus Bridge will check if the instance of another applet exists; and if the instance is found, it will be forced to close.
 
