@@ -25,3 +25,5 @@ This methods modifies the input parameters.
 * `getSelection()` - returns the zero-based index of the currently selected record; if no records, it returns -1. Please pay attention that the returned value doesn't correspond to the record index in the recordset fetched from the server.
 
 * `getPaginationInfo()` returns `{ start, end, total, hasMore, current }` that could be used to display row counter information.
+
+* `getControlsRecordObjects`
