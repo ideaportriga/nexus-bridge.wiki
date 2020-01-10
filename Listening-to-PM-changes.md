@@ -9,7 +9,7 @@ There are two approaches for getting the state of Siebel Presentation Model (PM)
 
 *Please note that setting the value of the control that is not posting the changes immediately to the server doesn't update the value in Siebel PM.*
 
-* **Using the pubSub pattern:**. Your custom PR application subscribes to the changes in the Siebel PM. There are two methods to use that approach:
+* **Using the pubSub pattern**. Your custom PR application subscribes to the changes in the Siebel PM. There are two methods to use that approach:
   * `subscribe(func)`. Returns the token that could be used as an input parameter for the `unsubscribe` method. The input parameter is a function to be invoked when state of Siebel PM is changed. *If the function is a named function, the token will be the function name, and for the repeated call with the function with the same name, the previous subscription will be canceled.*
   * `unsubscribe(token)`. 
 
