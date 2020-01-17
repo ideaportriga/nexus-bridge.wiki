@@ -20,7 +20,3 @@ Class `main` extends [the base applet class](Base-Applet-Class) and intended to 
 * `gotoView(targetViewName, targetAppletName, id)` and `gotoViewPromised(targetViewName, appletName, id)` take the user to another Siebel view. The `gotoView` method returns immediately, and the `gotoViewPromised` returns the promise that resolved when the view is fully loaded.
 
 * `openAssocApplet(cb)` calls the `NewRecord` method and it makes sense only for child applets in M:M relationships. The method does not check if the applet displays the association applet on the NewRecord method.
-
-* `pickRecordById(controlName, rowId)` instantiates the pick applet, finds the record in the pick applet by the `rowId`, and picks the found record.
-
-* `assocRecordsById(controlName, arr, closeApplet)` instantiates the shuttle applet, finds the records in the assoc applet by row ids in the `arr` input parameter, and associates the found records using the `AddAllRecords` method. The method returns promise. Take into account that amount of the found records could be different than actual added (as some records could be already added before).
