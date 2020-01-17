@@ -1,4 +1,4 @@
-Class `N19baseApplet` has the methods for:
+Class `NexusBaseApplet` has the methods for:
 
 * [Getting PM State](Getting-PM-State)
 

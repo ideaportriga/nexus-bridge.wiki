@@ -1,4 +1,4 @@
-Class `N19popupApplet` extends [the base applet class](Base-Applet-Class) and intended to instantiate a popup applet:
+Class `NexusPopupApplet` extends [the base applet class](Base-Applet-Class) and intended to instantiate a popup applet:
 
 * `addRecords(cb)` returns Boolean. Adds a record positioned (or several selected records) in the association applet into the MVG applet.
 
@@ -19,11 +19,11 @@ const obj = await nexus.showPickApplet('Audit Employee Last Name', true, null);
 if (obj.appletName !== 'Pharma Employee Pick Applet') {
   alert('Pharma Employee Pick Applet is not created');
 }
-const found = await obj.popupAppletN19.query({ 'Last Name': 'Abel' })
+const found = await obj.nexusPopupApplet.query({ 'Last Name': 'Abel' })
 if (found !== 1) {
   alert('Abel is not found');
 } else {
-  obj.popupAppletN19.pickRecord();
+  obj.nexusPopupApplet.pickRecord();
 }
 ```
 
@@ -33,7 +33,7 @@ For child applet in M:M relationship context, the `NewMethod` displays the assoc
 ```js
 nexus.openAssocApplet((obj)=>{
   console.log(`${obj.appletName} opened`);
-  const assoc = obj.popupAppletN19;
+  const assoc = obj.nexusPopupApplet;
   assoc.queryByIdSync('8SIA-78SPE');
   assoc.invokeMethod('AddRecord');
 });

@@ -2,7 +2,7 @@
 
 The Nexus Bridge distinguishes the two types of Siebel applets:
 * View applets - the applets displayed on the Siebel view, currently supported form and list applets (see below). From the Nexus Bridge's point of view, the differences between them are minor, and they could be instantiated by the same class. 
-* Popup applets. The Nexus Bridge uses `N19popupApplet` class to work with popup applets.
+* Popup applets. The Nexus Bridge uses `NexusPopupApplet` class to work with popup applets.
 
 ## Form and List Applets
 

@@ -1,6 +1,6 @@
 The Nexus Bridge has two classes to work with the popup applets:
 
-* The N19popupController singleton class as the Open UI allows "displaying" only one popup applet. The ProcessNewPopup function is overriden in this class to skip displaying the popup applet jQuery UI. The custom PR application does not need to call the methods of this class directly.
+* The NexusPopupController singleton class as the Open UI allows "displaying" only one popup applet. The ProcessNewPopup function is overriden in this class to skip displaying the popup applet jQuery UI. The custom PR application does not need to call the methods of this class directly.
 
 * [The Popup Applet Class](popup-applet-class) class that extends the base class.
 
