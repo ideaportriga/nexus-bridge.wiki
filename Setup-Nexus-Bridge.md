@@ -29,17 +29,17 @@
 
 1. (optional) Import a [Nexus Bridge Siebel Business Service](Nexus-Bridge-Siebel-Business-Service) *(use the mouse right click and `Save link as...` to download the file)* into your Siebel Application Repository:
 
-    * Use the Siebel Tools to import the [business service](https://raw.githubusercontent.com/ideaportriga/nexus-bridge/master/packages/nexus-bridge/SIEBEL/SIF/N19%20BS.sif) to your Siebel Repository through menu `Tools > Import from Archive`
+    * Use the Siebel Tools to import the [business service](https://raw.githubusercontent.com/ideaportriga/nexus-bridge/master/packages/nexus-bridge/SIEBEL/SIF/Nexus%20BS.sif) to your Siebel Repository through menu `Tools > Import from Archive`
 
-    * Add a `ClientBusinessService[n]` Application user property to allow calling the `N19 BS` business service in the Open UI. *For example, if you have Siebel Public Sector application - use Siebel/Web Tools to find the `Siebel Public Sector` Application object and add a new User Property record with the following attributes:*
+    * Add a `ClientBusinessService[n]` Application user property to allow calling the `Nexus BS` business service in the Open UI. *For example, if you have Siebel Public Sector application - use Siebel/Web Tools to find the `Siebel Public Sector` Application object and add a new User Property record with the following attributes:*
 
         * **Name:** `ClientBusinessService[n]` where [n] is a sequential number [(see Bookshelf)](https://docs.oracle.com/cd/B40099_02/books/ToolsDevRef/ToolsDevRef_UserProps5.html)
 
-        * **Value:** `N19 BS`
+        * **Value:** `Nexus BS`
 
     * Compile (Siebel IP16) or deliver (Siebel IP17+):
 
-        * imported `N19 BS` business service
+        * imported `Nexus BS` business service
 
         * Application object to which you've added user property
 
