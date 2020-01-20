@@ -13,6 +13,8 @@ The difference between the **list** and **form** applets from the Nexus Bridge p
   * The PM `GetRecordSet` method for form applets returns also the `Id` property even if this field is not exposed on the applet web template. The Nexus Bridge `getRecordSet` method always return the `Id` property.
   * Form applet PM returns the output of the `GetRecordSet`/`GetRawRecordSet` by reference. The Nexus Bridge returns values for the corresponding methods.
   * Form applet PM returns not formatted values in the output of the `GetRecordSet` method. The Nexus Bridge returns formatted values.
+
+The known differences are handled inside NB (only notifications difference is not handled), but some other changes could be found in future. Therefore better to prefer the list applet as the most common and most used option. 
    
 ### Siebel Tree Applets
 
