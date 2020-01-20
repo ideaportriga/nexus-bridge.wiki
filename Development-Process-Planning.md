@@ -18,7 +18,9 @@
 
 #### Siebel
 
-* Prefer to use the list applets, as // TODO: 
+* Creating Siebel views to be used with custom PR application, do not place the different applets (especially form applets) for the same business component. Such layout complicates the development, slows down the performance, and don't give any benefits. *Nexus user Siebel Notifications to react to the changes, however when changes are done on the form applet to get propagated it to the list applet, the NotifyObject should be used in addition.* 
+
+* Prefer to use the list applets, as there are some differences between form and list applets. The known differences are handled by Nexus Bridge, but some other could be found in future.
 
 * However if you decided to operate with form applets, make all needed controls visible in `Show Less` mode. The value of the control displayed in `Show More` only, could be set in the `Show Less` mode, but this value will not be saved (disappear after `WriteRecord`)
 
@@ -31,8 +33,6 @@
   * `Runtime` - `Y`
 
 * Place the `currency code fields` on the applet web template when working with currency fields.
-
-* Nexus user Siebel Notifications to react to the changes, // TODO: 
 
 #### Web Development
 
