@@ -24,9 +24,13 @@
   * `HTML Type` - `Text`, not `Field`
   * `Runtime` - `Y`
 
-* Working with form applets, make all needed controls visible in `Show Less` mode. The value of the control displayed in `Show More` only, could be set in the `Show Less` mode, but this value will not be saved (disappear after `WriteRecord`)
+* However if you decided to operate with form applets, make all needed controls visible in `Show Less` mode. The value of the control displayed in `Show More` only, could be set in the `Show Less` mode, but this value will not be saved (disappear after `WriteRecord`)
+
+* Operating with list applets, make all needed controls displayed in list by default.
 
 * Place the `currency code fields` on the applet web template when working with currency fields.
+
+* Nexus user Siebel Notifications to react to the changes, 
 
 #### Web Development
 
