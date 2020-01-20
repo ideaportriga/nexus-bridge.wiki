@@ -25,6 +25,8 @@ The Nexus Bridge creation settings:
 
 * [`returnRawCurrencies`](./Conversions#currencies).
 
+* `debug`
+
 ### Initialization Examples
 
 The custom PR application can create the instances of the Nexus Bridge:
