@@ -1,6 +1,6 @@
 Some of available methods that could be used to query the business component:
 
-* `query(obj, cb)`. The query method accepts the objects where keys are controls' names, and values are search criterion written in Siebel Query Language:
+* `query(obj, cb, checkQueryMode)`. The query method accepts the objects where keys are controls' names, and values are search criterion written in Siebel Query Language:
   * nexus.query({Status: 'A*', Stage: 'A*'})
   * nexus.query({Status: 'A*', Stage: 'A*', 'Sub Status': 'IS NOT NULL'})
   * nexus.query({Status: 'A*', Stage: 'A*', InfoChanged: true})
@@ -11,11 +11,11 @@ Some of available methods that could be used to query the business component:
 
     Returns promise, and the resolved promise returns the amount of the records in the result recordset. 
 
-* `queryById(id, cb)`. The first parameter is the value of row id of the record to be found. Send the empty string to make the "empty" query (similar result as ClearToQuery/ExecuteQuery without search specification in eScript). Returns promise, and the resolved promise returns the amount of the records in the result recordset. 
+* `queryById(id, cb, checkQueryMode)`. The first parameter is the value of row id of the record to be found. Send the empty string to make the "empty" query (similar result as ClearToQuery/ExecuteQuery without search specification in eScript). Returns promise, and the resolved promise returns the amount of the records in the result recordset. 
 
-* `queryByIdSync(id)`. The input parameter is the value of row id or the array of the row id of the records to be found. Returns the amount of found records.
+* `queryByIdSync(id, checkQueryMode)`. The input parameter is the value of row id or the array of the row id of the records to be found. Returns the amount of found records.
 
-* `queryBySearchExprSync(expr)`. Does the query using the input parameter as search expression. The search expression could be any valid search expression written in Siebel Query Language, e.g. `Status LIKE 'A*' OR Stage LIKE 'A*'`. Note that the fields' names should be used for the `expr` input parameter. Returns the amount of found records.
+* `queryBySearchExprSync(expr, checkQueryMode)`. Does the query using the input parameter as search expression. The search expression could be any valid search expression written in Siebel Query Language, e.g. `Status LIKE 'A*' OR Stage LIKE 'A*'`. Note that the fields' names should be used for the `expr` input parameter. Returns the amount of found records.
 
 * `requery(name)` and `refresh(name)` - methods to requery and refresh the business component on the Server. Uses the [`Nexus BS` Siebel business service](Nexus-Bridge-Siebel-Business-Service).
 
