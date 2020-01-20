@@ -18,19 +18,21 @@
 
 #### Siebel
 
+* Prefer to use the list applets, as // TODO: 
+
+* However if you decided to operate with form applets, make all needed controls visible in `Show Less` mode. The value of the control displayed in `Show More` only, could be set in the `Show Less` mode, but this value will not be saved (disappear after `WriteRecord`)
+
+* Operating with list applets, make all needed list columns displayed in list by default.
+
 * Nexus uses the names of the controls as specified in the Siebel Tools, therefore it is better to specify the names of the controls without spaces. An alternate option that you could consider naming the controls as the underlying business components fields.
 
 * Ensure that the applets' controls and list columns that expose the picklists have the following attributes:
   * `HTML Type` - `Text`, not `Field`
   * `Runtime` - `Y`
 
-* However if you decided to operate with form applets, make all needed controls visible in `Show Less` mode. The value of the control displayed in `Show More` only, could be set in the `Show Less` mode, but this value will not be saved (disappear after `WriteRecord`)
-
-* Operating with list applets, make all needed list columns displayed in list by default.
-
 * Place the `currency code fields` on the applet web template when working with currency fields.
 
-* Nexus user Siebel Notifications to react to the changes, 
+* Nexus user Siebel Notifications to react to the changes, // TODO: 
 
 #### Web Development
 
