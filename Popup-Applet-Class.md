@@ -26,6 +26,7 @@ if (found !== 1) {
   obj.nexusPopupApplet.pickRecord();
 }
 ```
+*This example assumes that PR files for popup applets deployed*
 
 ### Simple Example with Association Applet
 For child applet in M:M relationship context, the `NewMethod` displays the association applet, and the `CreateRecord` creates a new record that will be associated on commit. There is a simple example of association the record using the standalone association applet.
@@ -38,6 +39,7 @@ nexus.openAssocApplet((obj)=>{
   assoc.invokeMethod('AddRecord');
 });
 ```
+*This example assumes that PR files for popup applets deployed*
 
 This is just an example, it does not check if the record is found in the association applet or if the record is already associated. If the record is associated, the `The selected record has already been added to the list. Please add another record or close the pop-up list and continue. (SBL-DAT-00357)` error message is displayed. The same method could be used to associate several records at once.
 
