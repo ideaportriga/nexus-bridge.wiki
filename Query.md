@@ -15,7 +15,7 @@ Some of available methods that could be used to query the business component:
 
 * `queryByIdSync(id, checkQueryMode)`. The input parameter is the value of row id or the array of the row id of the records to be found. Returns the amount of found records.
 
-* `queryBySearchExprSync(expr, checkQueryMode)`. Does the query using the input parameter as search expression. The search expression could be any valid search expression written in Siebel Query Language, e.g. `Status LIKE 'A*' OR Stage LIKE 'A*'`. Note that the fields' names should be used for the `expr` input parameter. Returns the amount of found records.
+* `queryBySearchExprSync(expr, checkQueryMode)` and `queryBySearchExpr(expr, checkQueryMode)`. Does the query using the input parameter as search expression. The search expression could be any valid search expression written in Siebel Query Language, e.g. `Status LIKE 'A*' OR Stage LIKE 'A*'`. Note that the fields' names should be used for the `expr` input parameter. Returns the amount of found records.
 
 * `requery(name)` and `refresh(name)` - methods to requery and refresh the business component on the Server. Uses the [`Nexus BS` Siebel business service](Nexus-Bridge-Siebel-Business-Service).
 
