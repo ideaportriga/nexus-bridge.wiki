@@ -4,6 +4,8 @@ Some of available methods that could be used to learn the Siebel PM current stat
 
 * `getControls()` - returns the object of applet's controls with their dynamic and static attributes.
 
+* `getListColumns()` - returns the object of list applet's list columns with their dynamic and static attributes (output similar to the output of `getControls`).
+
 * `getControlsRecordSet(addRecordIndex)` - the same as `getRecordSet(addRecordIndex)`, but the objects' keys are controls' names (not fields' names as in the output of the `getRecordSet` method). The method converts the values and always returns the `Id` value.
 
 * `getCurrentRecord(raw)` - returns the currently selected record, if the `raw` input parameter is true, the raw recordset is returned.
