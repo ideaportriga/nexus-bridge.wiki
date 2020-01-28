@@ -20,6 +20,8 @@ Some prominent attributes of the control:
 
 * `iconMap`.
 
+* `isListColumn`. 
+
 * `isLOV`. When true, the control exposes dynamic or static picklist, and you can find out the available values calling the `getLOV` method.
 
 * `isPostChanges`. When true, every update triggers the request to the server and changes the Presentation Model.
