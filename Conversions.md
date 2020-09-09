@@ -38,6 +38,7 @@ The Boolean value are presented in Siebel as **Y** and **N**, or NULL. When the 
 * The values are not converted when used as search criteria.
 * Both record sets, raw and formatted, return the values in the user's timezone. 
 * Your application can get the raw/formatted values and the displayed format checking the displayedFormat property of the control. 
+* Please consider that you need to set the correct field type on the business component (DTYPE_DATE, DTYPE_DATETIME, and DTYPE_UTCDATETIME). Otherwise, OpenUI creates text control, and the conversion will not be applied. Also the control should have the Runtime property set to True.
 
 #### Numbers
 
