@@ -38,6 +38,8 @@
 
 #### Web Development
 
+* Do not build your logic on `GetProfileAttr` usage in your JavaScript code, as each invocation `SiebelApp.S_App.GetProfileAttr` sends the synchronous request to Siebel. if you use the profile attributes and need to get them in a row, consider using the custom business service to get all needed values in one call.
+
 * Always `"close"` the popup applet before manipulating the data on the originating applet.
 
 * Prefer working with the not formatted values (number, currency, date).
