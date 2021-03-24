@@ -28,7 +28,7 @@
 
 * Nexus uses the names of the controls as specified in the Siebel Tools, therefore it is better to specify the names of the controls without spaces. An alternate option that you could consider naming the controls as the underlying business components fields.
 
-* If the web application supposed to manipulate with the Siebel methods (especially with the custom methods) ensure that the buttons for these methods are placed on the web template.
+* If the web application supposed to manipulate with the Siebel methods (especially with the custom methods) ensure that the buttons for these methods are placed on the web template. Otherwise, the redundant CanInvokeMethod requests could be sent to Siebel.
 
 * Ensure that the applets' controls and list columns that expose the picklists have the following attributes:
   * `HTML Type` - `Text`, not `Field`
