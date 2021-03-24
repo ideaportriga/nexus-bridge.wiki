@@ -20,9 +20,11 @@
 
 * Creating Siebel views to be used with custom PR application, do not place the different applets (especially form applets) for the same business component. Prefer to use the list applets, as there are some differences between form and list applets. The known differences are already handled by Nexus Bridge, but some others could be found in the future. 
 
-* However if you decided to operate with form applets, make all needed controls visible in `Show Less` mode. The value of the control displayed in `Show More` only, could be set in the `Show Less` mode, but this value will not be saved (disappear after `WriteRecord`)
+* However if you decided to work with form applets, make all needed controls visible in `Show Less` mode. The value of the control displayed in `Show More` only, could be set in the `Show Less` mode, but this value will not be saved (disappear after `WriteRecord`)
 
-* Operating with list applets, make all needed list columns displayed in the list by default.
+* Working with list applets, make all needed list columns displayed in the list by default.
+
+* Place on the applet web-template only the controls you need to operate with.
 
 * Nexus uses the names of the controls as specified in the Siebel Tools, therefore it is better to specify the names of the controls without spaces. An alternate option that you could consider naming the controls as the underlying business components fields.
 
