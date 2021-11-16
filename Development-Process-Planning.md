@@ -36,6 +36,8 @@
 
 * Place the `currency code fields` on the applet web template when working with currency fields.
 
+* Better to user `Runtime` option to ensure that the control/list column get the correct control type (important for dates to ensure the correct conversion)
+
 #### Web Development
 
 * Do not build your logic on `GetProfileAttr` usage in your JavaScript code, as each invocation `SiebelApp.S_App.GetProfileAttr` sends the synchronous request to Siebel. if you use the profile attributes and need to get them in a row, consider using the custom business service to get all needed values in one call.
