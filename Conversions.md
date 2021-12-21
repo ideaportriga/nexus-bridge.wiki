@@ -30,6 +30,8 @@ There are two types of conversions done by the Nexus Bridge:
 
 The Boolean value are presented in Siebel as **Y** and **N**, or NULL. When the Boolean field exposed as a checkbox control, the user can set the value only to **Y** or **N**; and NULL looks the same as **N**. The same logic is applied for conversion.
 
+For Boolean fields use controls with HTML Type Checkbox to get the Boolean values converted.
+
 #### Date and DateTime values
 
 * Nexus does not include any additional libraries that can help with date and datetime conversion. 
