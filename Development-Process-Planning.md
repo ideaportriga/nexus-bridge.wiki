@@ -36,7 +36,7 @@
 
 * Place the `currency code fields` on the applet web template when working with currency fields.
 
-* Better to user `Runtime` option to ensure that the control/list column get the correct control type (important for dates to ensure the correct conversion)
+* Better to user `Runtime` option to ensure that the control/list column get the correct control type (important for dates to ensure the correct conversion).
 
 #### Web Development
 
