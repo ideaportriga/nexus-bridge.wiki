@@ -33,3 +33,6 @@
 * #### [View Applet Class](view-applet-class)
 * #### [Popup Controller](Popup-Controller-Class)
 * #### [Popup Applet](Popup-Applet-Class)
+
+### OpenUI known issues
+* ### [AttachPMBinding for UpdateQuickPickInfo](update-quick-pick-info)
