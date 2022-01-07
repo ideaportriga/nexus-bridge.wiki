@@ -35,4 +35,4 @@
 * #### [Popup Applet](Popup-Applet-Class)
 
 ### OpenUI known issues
-* #### [AttachPMBinding for UpdateQuickPickInfo](update-quick-pick-info)
+* #### [AttachPMBinding for UpdateQuickPickInfo](UpdateQuickPickInfo)
