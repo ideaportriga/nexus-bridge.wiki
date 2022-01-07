@@ -4,6 +4,6 @@ The Nexus Bridge is an open-source JavaScript library, which helps developers to
 
 In this Wiki we call the applications built using the Nexus Bridge and modern JavaScript frameworks as custom PR applications.
 
-Visit [the Nexus Bridge home page](https://pro.ideaportriga.com/offers/siebel-nexus19) to watch videos of custom PR applications.
+Visit [the Nexus Bridge home page](https://pro.ideaportriga.com/siebel/nexus-bridge) to learn more.
 
 ![Nexus Bridge](img/nexus.png)
