@@ -24,7 +24,7 @@
 
 * Working with list applets, make all needed list columns displayed in the list by default.
 
-* Place on the applet web-template only the controls you need to operate with.
+* Place on the applet web-template only the controls you need to operate with. However, you need to have the `PositionOnRow` control on the list applet (144); otherwise, calling the canInvokeMethod for the `PositionOnRow` method sends the request to the Siebel server.
 
 * Nexus uses the names of the controls as specified in the Siebel Tools, therefore it is better to specify the names of the controls without spaces. An alternate option that you could consider naming the controls as the underlying business components fields.
 
