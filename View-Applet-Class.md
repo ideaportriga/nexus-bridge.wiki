@@ -2,8 +2,8 @@ Class `main` extends [the base applet class](Base-Applet-Class) and intended to 
 
 * `closePopupApplet()`.
 
-* `showMvgApplet(name, hide, cb)` and `showPickApplet(name, hide, cb)` open shuttle or pick applet, the input parameters are:
-  * name - the name of the control that has the associated popup applet.
+* `showPopup(name, hide, cb)`, `showMvgApplet(name, hide, cb)`, and `showPickApplet(name, hide, cb)` open shuttle or pick applet, the input parameters are:
+  * name - the name of the control that has the associated popup applet. For `showPopup` the control should have type Button.
   * hide - optional Boolean parameter. If the value is true, the popup applet will not be displayed and the promise will be returned.
   * cb - optional parameter, the function to be executed when a popup applet is instantiated and the promise is resolved.
 
