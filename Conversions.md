@@ -22,7 +22,7 @@ There are two types of conversions done by the Nexus Bridge:
 
 * `getRecordSet` - returned values are not converted. 
 
-* `getRawRecordSet` - returned values are not converted.
+* `getRawRecordSet` - returned values are not converted by NexusBridge, bet `pm.Get('GetRawRecordSet')` used there already returns not formatted values.
 
 * `setControlValue` - does implicit conversion and also explicit when required.
 
