@@ -21,4 +21,4 @@ Class `main` extends [the base applet class](Base-Applet-Class) and intended to 
 
 * `openAssocApplet(cb)` calls the `NewRecord` method and it makes sense only for child applets in M:M relationships. The method does not check if the applet displays the association applet on the NewRecord method.
 
-* `showExportApplet(hide, cb)` opens the SWE Export Applet
+* `showExportApplet(hide, cb)` opens the SWE Export Applet.
