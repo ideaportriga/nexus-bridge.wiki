@@ -20,3 +20,5 @@ Class `main` extends [the base applet class](Base-Applet-Class) and intended to 
 * `gotoView(targetViewName, targetAppletName, id)` and `gotoViewPromised(targetViewName, appletName, id)` take the user to another Siebel view. The `gotoView` method returns immediately, and the `gotoViewPromised` returns the promise that resolved when the view is fully loaded.
 
 * `openAssocApplet(cb)` calls the `NewRecord` method and it makes sense only for child applets in M:M relationships. The method does not check if the applet displays the association applet on the NewRecord method.
+
+* `showExportApplet(hide, cb)` opens the SWE Export Applet
