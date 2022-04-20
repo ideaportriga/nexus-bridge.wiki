@@ -17,7 +17,7 @@ Class `main` extends [the base applet class](Base-Applet-Class) and intended to 
 
 * `drilldown(controlName)` and `drilldownPromised(controlName)` work also for form applet if the drilldown is configured as described in MOS article 539183.1. The `drilldown` method returns immediately, and the `drilldownPromised` returns the promise that resolved when the view is fully loaded. Do not use the `drilldownPromised` method does not work for downloading the attachments (as another view is not loaded, and the promise is never resolved).
 
-* `gotoView(targetViewName, targetAppletName, id)` and `gotoViewPromised(targetViewName, appletName, id)` take the user to another Siebel view. The `gotoView` method returns immediately, and the `gotoViewPromised` returns the promise that resolved when the view is fully loaded. There are also the same static methods GotoView and GotoViewPromised.
+* `gotoView(targetViewName, targetAppletName, id)` and `gotoViewPromised(targetViewName, appletName, id)` take the user to another Siebel view. The `gotoView` method returns immediately, and the `gotoViewPromised` returns the promise that resolved when the view is fully loaded. There are also the same static methods `GotoView` and `GotoViewPromised`.
 
 * `openAssocApplet(cb)` calls the `NewRecord` method and it makes sense only for child applets in M:M relationships. The method does not check if the applet displays the association applet on the NewRecord method.
 
