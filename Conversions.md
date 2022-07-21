@@ -6,7 +6,7 @@ There are two types of conversions done by the Nexus Bridge:
 
 	* [`convertDates`](#date-and-datetime-values)
 
-	* [`returnRawNumbers`](#numbers)
+	* [`returnRawNumbers`](#numbers) and [`returnRawIntegers`](#numbers)
 
 	* [`returnRawCurrencies`](#currencies)
 
@@ -44,7 +44,7 @@ For Boolean fields use controls with HTML Type Checkbox to get the Boolean value
 
 #### Numbers
 
-* When the `returnRawNumbers` property of the `settings` object was `true` on the class instantiation, not formatted values are returned by the Nexus Bridge methods that supports explicit conversion. 
+* When the `returnRawNumbers` / `returnRawIntegers` property of the `settings` object was `true` on the class instantiation, not formatted number and integer values are returned by the Nexus Bridge methods that supports explicit conversion. 
 
 * When your application needs to format raw values, it can check the [`localeObject`](Multilingual-Deployments) Nexus Bridge property to find the numbers decimal and grouping separators.
 
