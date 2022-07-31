@@ -36,6 +36,8 @@
 
 * Place the `currency code fields` on the applet web template when working with currency fields.
 
+* If you use `returnRawCurrencies`, ensure that all currency fields have Currency Code Field specified. Otherwise, Nexus Bridge still returns formatted values. 
+
 * Better to user `Runtime` option to ensure that the control/list column get the correct control type (important for dates to ensure the correct conversion).
 
 * For Boolean fields use controls with HTML Type Checkbox to get the Boolean values converted.
