@@ -54,6 +54,7 @@ For Boolean fields use controls with HTML Type Checkbox to get the Boolean value
 
 * When your application needs to format raw values, it can check the [`localeObject`](Multilingual-Deployments) Nexus Bridge property to find the currency decimal and grouping separators. Also it can check the `currencyCodeField` control property to learn where to find the Currency Code (EUR, USD, etc.) for the value in this control. 
 
+* Ensure that all used currency fields have Currency Code Field specified. Otherwise, the value will not be converted.
 
 #### Phones
 
