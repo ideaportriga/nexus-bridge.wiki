@@ -1,14 +1,14 @@
 ### Overview
 * [What is Nexus Bridge](overview)
-* #### [Oracle Support](Oracle-Support-for-the-Nexus-Bridge-approach)
-* #### [License (MIT)](/ideaportriga/siebel-nexus-bridge/blob/master/LICENSE)
-* #### [Contributing](/ideaportriga/siebel-nexus-bridge/blob/master/CONTRIBUTING.md)
+* [Oracle Support](Oracle-Support-for-the-Nexus-Bridge-approach)
+* [License (MIT)](/ideaportriga/siebel-nexus-bridge/blob/master/LICENSE)
+* [Contributing](/ideaportriga/siebel-nexus-bridge/blob/master/CONTRIBUTING.md)
 
 ### Setup
-* #### [Setup Nexus Bridge](Setup-Nexus-Bridge)
+* [Setup Nexus Bridge](Setup-Nexus-Bridge)
      * [Nexus Bridge Siebel Business Service](Nexus-Bridge-Siebel-Business-Service)
      * [Compiling Nexus Bridge](Compiling-Nexus-Bridge)
-* #### [Quick Start Examples](Quick-Start-Examples)
+* [Quick Start Examples](Quick-Start-Examples)
 
 ### Get Started
 * #### [Available Features](Available-Features)
