@@ -1,6 +1,6 @@
 ## Overview
 * #### [What is Nexus Bridge](wiki/Overview)
-* #### [Oracle Support](Oracle-Support-for-the-Nexus-Bridge-approach)
+* #### [Oracle Support](wiki/Oracle-Support-for-the-Nexus-Bridge-approach)
 * #### [License (MIT)](/ideaportriga/siebel-nexus-bridge/blob/master/LICENSE)
 * #### [Contributing](/ideaportriga/siebel-nexus-bridge/blob/master/CONTRIBUTING.md)
 
