@@ -18,7 +18,7 @@ Some of available methods that could be used to manipulate with data:
 
 * `setControlValue(name, value)` method that updates the "shadowed" control to trigger updating the business component. When the control is immediate post, it sends the request to the server, and the PM state is updated. 
 
-* `invokeMethod(method)` - returns true if the method was successfully executed. 
+* `invokeMethod(method, {async, cb})` - if async is false, the method returns true if the method was successfully executed. If async is true, it returns the promise.  
   
 * `savePref(name, value)` - saves the parameter into the user preference file (spf-file). The stored value could be retrieved using `readPref(name)`. The stored value is bounded to the current view and the current applet.
 
