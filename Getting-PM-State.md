@@ -30,4 +30,4 @@ This methods modifies the input parameters.
 
 * `getControlsRecordObjects`
 
-* `saveUserPref(userPrefName, userPrefValue)` and `getUserPref(userPrefName)` The value is saved into the user's spf-file, the value is persisted between sessions.
+* `saveUserPref(userPrefName, userPrefValue)` and `getUserPref(userPrefName)` The value is saved into the user's spf-file, this value is persisted between sessions.
