@@ -1,6 +1,6 @@
 **Minimal prerequisites:** Siebel Dedicated Client and Siebel Tools. No server side required for a quick start. *Local Siebel environment paths are used in the guide samples.*
 
-1. [Go to Packages screen](../../../orgs/ideaportriga/packages). Click on the [nexus-bridge package](/ideaportriga/nexus-bridge/releases/latest). Download the archive displayed under the Assets.
+1. [Download the archive](https://registry.npmjs.org/@ideaportriga/nexus-bridge/-/nexus-bridge-2.3.12.tgz).
 
 1. Unpack the downloaded archive. There is `NexusBridge.js` in `/package/dist`. It is the compiled Nexus Bridge class for IE11. When this file is loaded, the Nexus Bridge class is available in `SiebelAppFacade.NexusBridge`. But you also can [compile the class](Compiling-Nexus-Bridge) on your own and per your needs.
 
