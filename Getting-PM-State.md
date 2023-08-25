@@ -29,3 +29,5 @@ This methods modifies the input parameters.
 * `getPaginationInfo()` returns `{ start, end, total, hasMore, current }` that could be used to display row counter information. `hasMore` returns the value of the `IsNumRowsKnown` PM property. To check if it makes sense to go to the next record set in the list applet, check `canInvokeMethod('GotoNextSet')`. 
 
 * `getControlsRecordObjects`
+
+* `saveUserPref(userPrefName, userPrefValue)` and `getUserPref(userPrefName)` The value is saved into the user's spf-file, the value is persisted between sessions.
