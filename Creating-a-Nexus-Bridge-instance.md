@@ -21,7 +21,7 @@ The Nexus Bridge creation settings:
 
 * [`convertDates`](./Conversions#date-and-datetime-values)
 
-* [`returnRawNumbers`](./Conversions#numbers)
+* [`returnRawNumbers\returnRawIntegers`](./Conversions#numbers)
 
 * [`returnRawCurrencies`](./Conversions#currencies).
 
